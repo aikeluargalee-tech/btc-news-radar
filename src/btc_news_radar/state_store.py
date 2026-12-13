@@ -70,6 +70,10 @@ def load_validators(path: Path) -> dict:
     return _load(path, {"validators": dict}, {"schema_version": SCHEMA_VERSION, "validators": {}})["validators"]
 
 
+def load_events(path: Path) -> list[dict]:
+    return _load(path, {"events": list}, {"schema_version": SCHEMA_VERSION, "events": []})["events"]
+
+
 def save_archive(path: Path, items: list[dict]) -> None:
     clean = [{k: v for k, v in it.items() if not k.startswith("_")} for it in items]
     atomic_write_json(path, {"schema_version": SCHEMA_VERSION, "items": clean})
@@ -82,3 +86,7 @@ def save_state(path: Path, seen: dict, baselined: list[str]) -> None:
 
 def save_validators(path: Path, validators: dict) -> None:
     atomic_write_json(path, {"schema_version": SCHEMA_VERSION, "validators": dict(sorted(validators.items()))})
+
+
+def save_events(path: Path, events: list[dict]) -> None:
+    atomic_write_json(path, {"schema_version": SCHEMA_VERSION, "events": events})

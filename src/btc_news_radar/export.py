@@ -8,11 +8,18 @@ from pathlib import Path
 
 from btc_news_radar import SCHEMA_VERSION, __version__, state_store
 from btc_news_radar.config import Config
+from btc_news_radar.events import CREDIBILITY_CLASSES, URGENCY_LEVELS, build_and_update_events
 from btc_news_radar.health import SourceRecord, status_message, summarise
 from btc_news_radar.normalise import iso_z, parse_iso_z
 
 SORTED_BY = "published_at_utc, else first_seen_at_utc (newest first)"
-PUBLIC_FILES = ("latest_news.json", "news_archive.json", "collector_status.json", "source_health.json")
+PUBLIC_FILES = (
+    "latest_news.json",
+    "news_archive.json",
+    "collector_status.json",
+    "source_health.json",
+    "news_events.json",
+)
 
 
 def _runtime_path(config: Config) -> Path:
@@ -50,12 +57,29 @@ def _workflow_run_url() -> str | None:
 
 
 def build_site_data(config: Config, report: dict, source_dicts, archive_items: list[dict],
-                    generated_at: datetime | None = None) -> dict:
-    """Write the four public JSON files into site/data/. Returns the documents (for tests)."""
+                    generated_at: datetime | None = None, events: list[dict] | None = None) -> dict:
+    """Write the public JSON files into site/data/. Returns the documents (for tests)."""
     gen = generated_at or datetime.now(timezone.utc)
     gen_s = iso_z(gen)
     rs = config.settings.raw["retention"]
     sources = [r.to_public() if isinstance(r, SourceRecord) else r for r in source_dicts]
+
+    if events is None:
+        prev_events = state_store.load_events(config.events_state_path) if config.events_state_path.exists() else []
+        event_list = build_and_update_events(archive_items, prev_events, gen)
+    else:
+        event_list = list(events)
+
+    by_urgency = {u: 0 for u in URGENCY_LEVELS}
+    by_credibility = {c: 0 for c in CREDIBILITY_CLASSES}
+    for ev in event_list:
+        u = ev.get("urgency")
+        if u in by_urgency:
+            by_urgency[u] += 1
+        c = ev.get("credibility_class")
+        if c in by_credibility:
+            by_credibility[c] += 1
+    active_events = sum(1 for ev in event_list if ev.get("lifecycle_state") != "RESOLVED_QUIET")
 
     items = sorted((_public_item(i) for i in archive_items),
                    key=lambda i: (_sort_time(i), i["first_seen_at_utc"], i["item_id"]), reverse=True)
@@ -103,6 +127,11 @@ def build_site_data(config: Config, report: dict, source_dicts, archive_items: l
         "collector_status.json": status_doc,
         "source_health.json": {
             "schema_version": SCHEMA_VERSION, "generated_at_utc": gen_s, "sources": sources},
+        "news_events.json": {
+            "schema_version": SCHEMA_VERSION, "generated_at_utc": gen_s,
+            "collector_status": overall, "event_count": len(event_list),
+            "active_count": active_events, "by_urgency": by_urgency,
+            "by_credibility": by_credibility, "events": event_list},
     }
     for name, doc in docs.items():
         state_store.atomic_write_json(config.site_data_dir / name, doc)
@@ -112,6 +141,7 @@ def build_site_data(config: Config, report: dict, source_dicts, archive_items: l
 def build_from_disk(config: Config) -> dict:
     """Rebuild site/data from the committed archive plus the latest run report (if any)."""
     archive = state_store.load_archive(config.archive_path)
+    events = state_store.load_events(config.events_state_path) if config.events_state_path.exists() else None
     loaded = read_run_report(config)
     if loaded is None:
         # No collection has run in this environment: say so honestly rather than inventing health.
@@ -123,6 +153,6 @@ def build_from_disk(config: Config) -> dict:
         report = {"run_at_utc": None, "last_successful_cycle_at_utc": None, "new_items_count": 0,
                   "fetched_items_count": 0, "duplicate_items_count": 0, **summary}
         report["overall_status"] = "FAILED"
-        return build_site_data(config, report, records, archive)
+        return build_site_data(config, report, records, archive, events=events)
     report, sources = loaded
-    return build_site_data(config, report, sources, archive)
+    return build_site_data(config, report, sources, archive, events=events)

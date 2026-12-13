@@ -18,6 +18,8 @@ CATEGORIES = [
     "EXCHANGE_COUNTERPARTY",
     "STABLECOIN_LIQUIDITY",
     "CUSTODY_CYBERSECURITY",
+    "PROTOCOL_QUANTUM_SECURITY",
+    "WHALE_TREASURY_FLOWS",
     "GEOPOLITICAL_SYSTEMIC",
     "CRYPTO_INDUSTRY",
     "GENERAL_UNCLASSIFIED",
@@ -91,6 +93,10 @@ class Config:
     @property
     def validators_path(self) -> Path:
         return self.root / "data" / "state" / "source_validators.json"
+
+    @property
+    def events_state_path(self) -> Path:
+        return self.root / "data" / "state" / "event_lifecycle.json"
 
     @property
     def site_data_dir(self) -> Path:

@@ -102,6 +102,13 @@ GitHub → **Actions** → **Refresh and deploy** → **Run workflow** → **Run
 | `https://<owner>.github.io/btc-news-radar/data/news_archive.json` | all retained items (≤ 90 days, ≤ 3,000 items) |
 | `https://<owner>.github.io/btc-news-radar/data/collector_status.json` | overall status, counts, last successful cycle |
 | `https://<owner>.github.io/btc-news-radar/data/source_health.json` | one record per source |
+| `https://<owner>.github.io/btc-news-radar/data/news_events.json` | V1.1 deterministic P0–P3 triaged events & lifecycle states |
+
+### V1.1 additions (deterministic triage & expanded official feeds)
+
+* **New risk categories:** `PROTOCOL_QUANTUM_SECURITY` and `WHALE_TREASURY_FLOWS` alongside expanded institutional forced-selling keywords.
+* **Verified feeds added:** Bitcoin Core releases, Bitcoin Optech, NIST post-quantum news, CISA cybersecurity advisories, Coinbase Status, Kraken Status, plus Google News protocol/quantum and treasury/forced-selling streams.
+* **Event triage & lifecycle (`src/btc_news_radar/events.py`):** groups related items into canonical events persisted in `data/state/event_lifecycle.json`, assigns deterministic urgency (`P0_CRITICAL`..`P3_INFO`), provenance (`T1_OFFICIAL`, `T2_ESTABLISHED`, `T3_DISCOVERY_UNCORROBORATED`), and tracks `DETECTED` -> `TRACKING` -> `CORROBORATED` -> `RESOLVED_QUIET` (after 48h without updates). Zero social scraping, zero paid AI calls, zero impact on CORTEX-BTC.
 
 Every document carries `"schema_version": "1.0"`. Field definitions: [docs/DATA_CONTRACT.md](docs/DATA_CONTRACT.md);
 machine-checkable schema: [docs/schemas/btc_news_radar_v1.schema.json](docs/schemas/btc_news_radar_v1.schema.json).

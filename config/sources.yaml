@@ -160,3 +160,84 @@ sources:
     poll_interval_minutes: 15
     category_hints: [GEOPOLITICAL_SYSTEMIC]
     summary_max_chars: 0
+
+  # --- V1.1 High-Signal Official, Protocol/Quantum, Exchange Status & Institutional Flow Feeds ---
+  - id: bitcoin_core_releases
+    name: "Bitcoin Core — Announcements & Releases"
+    tier: T1
+    type: OFFICIAL_RSS
+    url: "https://bitcoincore.org/en/rss.xml"
+    enabled: true
+    poll_interval_minutes: 60
+    category_hints: [PROTOCOL_QUANTUM_SECURITY]
+    summary_max_chars: 350
+
+  - id: bitcoin_optech
+    name: "Bitcoin Optech — Protocol & Security Newsletter"
+    tier: T2
+    type: PUBLISHER_RSS
+    url: "https://bitcoinops.org/feed.xml"
+    enabled: true
+    poll_interval_minutes: 60
+    category_hints: [PROTOCOL_QUANTUM_SECURITY]
+    summary_max_chars: 350
+
+  - id: nist_news
+    name: "NIST — Standards & Post-Quantum Cryptography News"
+    tier: T1
+    type: OFFICIAL_RSS
+    url: "https://www.nist.gov/news-events/news/rss.xml"
+    enabled: true
+    poll_interval_minutes: 60
+    category_hints: [PROTOCOL_QUANTUM_SECURITY, CUSTODY_CYBERSECURITY]
+    summary_max_chars: 350
+
+  - id: cisa_advisories
+    name: "CISA — Cybersecurity Advisories"
+    tier: T1
+    type: OFFICIAL_RSS
+    url: "https://www.cisa.gov/cybersecurity-advisories/all.xml"
+    enabled: true
+    poll_interval_minutes: 30
+    category_hints: [CUSTODY_CYBERSECURITY, PROTOCOL_QUANTUM_SECURITY]
+    summary_max_chars: 350
+
+  - id: coinbase_status
+    name: "Coinbase — Exchange & Custody Incident Status"
+    tier: T1
+    type: OFFICIAL_RSS
+    url: "https://status.coinbase.com/history.rss"
+    enabled: true
+    poll_interval_minutes: 15
+    category_hints: [EXCHANGE_COUNTERPARTY]
+    summary_max_chars: 350
+
+  - id: kraken_status
+    name: "Kraken — Exchange Incident Status"
+    tier: T1
+    type: OFFICIAL_RSS
+    url: "https://status.kraken.com/history.rss"
+    enabled: true
+    poll_interval_minutes: 15
+    category_hints: [EXCHANGE_COUNTERPARTY]
+    summary_max_chars: 350
+
+  - id: gn_btc_protocol_quantum
+    name: "Google News — Bitcoin protocol, CVEs & quantum risk"
+    tier: T3
+    type: GOOGLE_NEWS_RSS
+    query: "(Bitcoin OR cryptography) (\"consensus bug\" OR CVE OR BIP OR \"chain split\" OR \"quantum computing\" OR \"post-quantum\" OR ECDSA)"
+    enabled: true
+    poll_interval_minutes: 30
+    category_hints: [PROTOCOL_QUANTUM_SECURITY]
+    summary_max_chars: 0
+
+  - id: gn_btc_treasury_forced_selling
+    name: "Google News — Bitcoin treasury flows & forced selling"
+    tier: T3
+    type: GOOGLE_NEWS_RSS
+    query: "Bitcoin (\"Mt Gox\" OR \"DOJ\" OR \"seized bitcoin\" OR \"treasury reserve\" OR \"forced selling\" OR \"miner capitulation\" OR \"sovereign\" sell)"
+    enabled: true
+    poll_interval_minutes: 15
+    category_hints: [WHALE_TREASURY_FLOWS, ETF_INSTITUTIONAL]
+    summary_max_chars: 0
