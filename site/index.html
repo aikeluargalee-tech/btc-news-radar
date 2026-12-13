@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="robots" content="noindex">
+  <title>BTC News Radar</title>
+  <link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <h1>BTC NEWS RADAR</h1>
+      <p class="tagline">News &amp; source-health reader. Collection only — not analysis, not trading signals.</p>
+      <section id="status-box" class="status" aria-live="polite" aria-label="Collector status">
+        <p class="muted">Loading status…</p>
+      </section>
+      <p class="notice">Scheduled refresh is best-effort; not a real-time feed.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div id="load-errors" class="load-errors" hidden role="alert"></div>
+
+    <section aria-labelledby="news-h">
+      <h2 id="news-h">News</h2>
+      <div class="tabs" role="tablist">
+        <button id="tab-latest" role="tab" class="tab active" aria-selected="true">Latest (newest 100)</button>
+        <button id="tab-archive" role="tab" class="tab" aria-selected="false">Archive (all retained)</button>
+      </div>
+
+      <form class="filters" onsubmit="return false" aria-label="Filters">
+        <label>Category <select id="f-category"></select></label>
+        <label>Tier <select id="f-tier"></select></label>
+        <label>Source <select id="f-source"></select></label>
+        <label>Time window <select id="f-window"></select></label>
+        <label class="grow">Search title &amp; summary <input id="f-query" type="search" placeholder="e.g. ETF, Fed, exchange" autocomplete="off"></label>
+        <button type="button" id="f-reset" class="btn">Reset filters</button>
+      </form>
+
+      <p id="list-note" class="muted" aria-live="polite">Loading…</p>
+      <ul id="news-list" class="news"></ul>
+      <button type="button" id="show-more" class="btn" hidden>Show more</button>
+    </section>
+
+    <section aria-labelledby="src-h">
+      <h2 id="src-h">Source monitor</h2>
+      <p class="muted">Freshness above describes the collector's own refresh. Each feed's last success is shown here so a stale publisher is not hidden.</p>
+      <div id="source-list" class="sources"></div>
+    </section>
+
+    <section aria-labelledby="about-h" class="about">
+      <h2 id="about-h">About this radar</h2>
+      <ul>
+        <li>The collector gathers feed metadata (headline, link, timestamps, a short snippet). It does <strong>not</strong> verify claims.</li>
+        <li>Google News is a discovery source: its items are leads, not primary confirmation. Syndicated copies are not independent confirmation.</li>
+        <li>Categories are rule-based keyword hints, not AI analysis and not trading signals. Nothing here is a recommendation to buy, sell or hold.</li>
+        <li>The source list is incomplete. It does not represent all X posts or the full news universe; X remains a manual research channel.</li>
+        <li>Scheduled GitHub Actions runs may be delayed or missed. Times are shown in Malaysia time (UTC+08:00); the data files use UTC.</li>
+        <li>"Baseline" marks items loaded on a source's first run; they were not necessarily published just now.</li>
+      </ul>
+      <p class="muted">Machine-readable data: <a href="data/latest_news.json">latest_news.json</a> · <a href="data/news_archive.json">news_archive.json</a> · <a href="data/collector_status.json">collector_status.json</a> · <a href="data/source_health.json">source_health.json</a></p>
+    </section>
+  </main>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

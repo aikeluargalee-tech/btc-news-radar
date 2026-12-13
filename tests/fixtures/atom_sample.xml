@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Fixture Atom Feed</title>
+  <id>urn:uuid:fixture-atom</id>
+  <updated>2026-12-11T10:00:00Z</updated>
+  <entry>
+    <title>Stablecoin issuer publishes reserves report</title>
+    <link href="https://example.test/atom/stablecoin-reserves"/>
+    <id>urn:uuid:atom-entry-1</id>
+    <updated>2026-12-11T10:00:00+08:00</updated>
+    <author><name>Reporter One</name></author>
+    <summary>Monthly attestation released.</summary>
+  </entry>
+  <entry>
+    <title>Atom entry without date</title>
+    <link href="https://example.test/atom/no-date"/>
+    <id>urn:uuid:atom-entry-2</id>
+  </entry>
+</feed>

@@ -1,0 +1,146 @@
+# BTC News Radar - refresh the collected news and publish the dashboard.
+#
+# One workflow, two jobs:
+#   1. refresh  - run ONE collection cycle, commit changed JSON state (only if it changed), build the site.
+#   2. deploy   - publish that same run's site artifact to GitHub Pages.
+#
+# The schedule is best-effort (GitHub may delay or skip runs). Nothing here is real-time.
+name: Refresh and deploy
+
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"   # every 15 minutes, UTC, staggered away from minute 0
+  workflow_dispatch:                # manual "Run workflow" button
+  push:
+    branches: [main]                # code/config changes: re-test and redeploy
+    paths-ignore:
+      - "data/**"                   # state commits made by this workflow must not retrigger it
+
+# Read-only by default; individual jobs widen only what they need.
+permissions:
+  contents: read
+
+# Never let two runs modify state or publish at the same time. A running refresh is never cancelled.
+concurrency:
+  group: refresh-and-deploy
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write               # only this job may commit the persistent JSON state
+    outputs:
+      artifact_ready: ${{ steps.ready.outputs.value }}
+    steps:
+      # actions/checkout v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+
+      # actions/setup-python v7.1.0
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: "3.12"
+
+      - name: Install pinned dependencies
+        run: python -m pip install .
+
+      - name: Validate configuration
+        run: python -m btc_news_radar check-config
+
+      - name: Fetch previously published status (best effort)
+        # Lets failed sources keep their "last success" time without committing timestamps to Git.
+        run: |
+          mkdir -p site/data
+          base="https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}/data"
+          for f in source_health.json collector_status.json; do
+            curl -fsSL --max-time 20 -o "site/data/$f" "$base/$f" || rm -f "site/data/$f"
+          done
+          ls -la site/data || true
+
+      - name: Run one collection cycle
+        id: collect
+        env:
+          BTC_NEWS_RADAR_CONTACT: ${{ vars.BTC_NEWS_RADAR_CONTACT }}
+        run: |
+          set +e
+          python -m btc_news_radar run-once
+          code=$?
+          set -e
+          echo "exit_code=$code" >> "$GITHUB_OUTPUT"
+          # 0 = ok/degraded, 2 = no source reachable (output is still valid and truthful).
+          # Anything else (e.g. 3 = fatal config/state error) fails the job immediately.
+          if [ "$code" -ne 0 ] && [ "$code" -ne 2 ]; then exit "$code"; fi
+
+      - name: Commit persistent state (only if it changed)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -z "$(git status --porcelain -- data)" ]; then
+            echo "No persistent changes; nothing to commit."
+          else
+            git add data
+            git commit -m "chore(data): update collected news state"
+            # No force-push. One safe rebase-and-retry if the remote moved.
+            git push || { git pull --rebase origin "$GITHUB_REF_NAME" && git push; }
+          fi
+
+      - name: Build site data
+        run: python -m btc_news_radar build-site-data
+
+      - name: Check site contents
+        run: |
+          for f in index.html assets/app.js assets/app.css data/latest_news.json data/news_archive.json data/collector_status.json data/source_health.json; do
+            test -s "site/$f" || { echo "::error::site/$f is missing"; exit 1; }
+          done
+
+      - name: Workflow summary
+        run: |
+          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          s = json.load(open("site/data/collector_status.json", encoding="utf-8"))
+          print("## BTC News Radar refresh")
+          print(f"- Overall status: **{s['overall_status']}**")
+          print(f"- Sources healthy/degraded/failed: {s['healthy_sources_count']}/{s['degraded_sources_count']}/{s['failed_sources_count']}")
+          print(f"- New items: {s['new_items_count']} (fetched {s['fetched_items_count']}, duplicates {s['duplicate_items_count']})")
+          print(f"- Last successful cycle (UTC): {s['last_successful_cycle_at_utc']}")
+          print("- Scheduled refresh is best-effort; not a real-time feed.")
+          PY
+
+      # actions/upload-pages-artifact v5.0.0
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9
+        with:
+          path: site
+
+      - name: Mark artifact ready
+        id: ready
+        run: echo "value=true" >> "$GITHUB_OUTPUT"
+
+      - name: Fail visibly if no source could be reached
+        if: steps.collect.outputs.exit_code == '2'
+        run: |
+          echo "::error::No source could be retrieved in this cycle. The dashboard is still published, showing FAILED."
+          exit 1
+
+  deploy:
+    needs: refresh
+    # Publish even when the collector reported "all sources failed" (the dashboard must show that truthfully),
+    # but never when the artifact was not produced.
+    if: ${{ !cancelled() && needs.refresh.outputs.artifact_ready == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write                  # deploy to GitHub Pages
+      id-token: write               # verify the deployment source
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      # actions/deploy-pages v5.0.1
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346
+
+      - name: Show Pages URL
+        run: echo "Dashboard URL - ${{ steps.deployment.outputs.page_url }}" >> "$GITHUB_STEP_SUMMARY"

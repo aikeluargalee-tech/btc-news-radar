@@ -1,0 +1,52 @@
+# BTC News Radar - global settings (editable). Public file: never put secrets here.
+schema_version: "1.0"
+
+http:
+  # Descriptive, truthful User-Agent. If you set the environment variable
+  # BTC_NEWS_RADAR_CONTACT (e.g. an email or URL) it is appended as a contact.
+  # No contact identity is invented here.
+  user_agent: "BTCNewsRadar/1.0 (+https://github.com/btc-news-radar; personal news-feed collector)"
+  connect_timeout_seconds: 10
+  read_timeout_seconds: 15
+  max_response_bytes: 3000000
+  max_attempts: 3                # 1 try + up to 2 retries (transient errors only)
+  backoff_base_seconds: 1.0
+  backoff_max_seconds: 20.0
+  max_retry_after_seconds: 60    # a longer Retry-After than this is not waited for
+  max_workers: 3                 # limited concurrency
+  stagger_seconds: 0.5           # delay between request starts
+
+collection:
+  baseline_items_per_source: 20  # first run per source: keep only newest N, mark as backfill
+  default_summary_max_chars: 350
+  max_items_per_fetch: 200       # safety cap on entries read from a single feed
+
+retention:
+  archive_days: 90
+  archive_max_items: 3000
+  seen_id_days: 120
+  seen_id_max: 20000
+  latest_items: 100
+
+freshness:                       # dashboard thresholds (minutes since last successful refresh)
+  fresh_minutes: 30
+  stale_minutes: 60
+
+clustering:                      # conservative related-story matching (never deletes anything)
+  min_tokens: 5
+  min_jaccard: 0.8
+  lookback_items: 600
+
+# Rule-based topic hints. Heuristic keyword matching only - NOT analysis, NOT signals.
+# A phrase matches as a whole word/phrase, case-insensitive.
+categories:
+  BTC_MARKET: ["bitcoin price", "btc price", "bitcoin falls", "bitcoin rises", "bitcoin drops", "bitcoin surges", "bitcoin slides", "bitcoin hits", "btc", "bitcoin", "halving", "bitcoin miners", "hash rate", "hashrate"]
+  ETF_INSTITUTIONAL: ["etf", "etfs", "spot bitcoin etf", "blackrock", "ishares", "fidelity", "grayscale", "inflows", "outflows", "institutional", "treasury reserve", "microstrategy", "strategy inc", "asset manager"]
+  MACRO_POLICY: ["federal reserve", "fomc", "fed", "interest rate", "interest rates", "rate cut", "rate hike", "monetary policy", "powell", "treasury yields", "treasury market", "quantitative tightening", "balance sheet", "liquidity", "us dollar", "dollar index", "central bank"]
+  MACRO_DATA_RELEASE: ["consumer price index", "cpi", "inflation", "employment situation", "nonfarm payrolls", "payrolls", "unemployment rate", "jobs report", "pce", "producer price index", "ppi", "gdp", "jolts", "retail sales"]
+  REGULATION_LEGAL: ["sec", "cftc", "regulation", "regulator", "lawsuit", "court", "ruling", "enforcement", "legislation", "senate", "congress", "sanctions", "indictment", "settlement", "compliance", "license"]
+  EXCHANGE_COUNTERPARTY: ["exchange", "insolvency", "bankruptcy", "withdrawals", "withdrawal", "halts withdrawals", "suspends withdrawals", "proof of reserves", "reserves", "outage", "delisting", "binance", "coinbase", "kraken", "okx", "bybit", "counterparty"]
+  STABLECOIN_LIQUIDITY: ["stablecoin", "stablecoins", "usdt", "tether", "usdc", "circle", "depeg", "de-peg", "redemption", "redemptions", "issuer", "banking access", "pegged"]
+  CUSTODY_CYBERSECURITY: ["hack", "hacked", "exploit", "exploited", "breach", "stolen", "theft", "vulnerability", "custody", "custodian", "private keys", "phishing", "ransomware", "drained"]
+  GEOPOLITICAL_SYSTEMIC: ["war", "sanction", "sanctions", "geopolitical", "banking crisis", "bank run", "bank failure", "sovereign debt", "debt ceiling", "tariff", "tariffs", "conflict", "financial crisis", "contagion", "recession"]
+  CRYPTO_INDUSTRY: ["crypto", "cryptocurrency", "blockchain", "ethereum", "solana", "defi", "token", "tokens", "altcoin", "web3", "nft", "layer 2"]

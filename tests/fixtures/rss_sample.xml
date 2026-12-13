@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Fixture RSS Feed</title>
+    <link>https://example.test/</link>
+    <description>Test fixture</description>
+    <item>
+      <title>Federal Reserve announces FOMC statement on interest rates</title>
+      <link>https://Example.test/news/fomc-statement?utm_source=rss&amp;utm_medium=feed&amp;id=42#top</link>
+      <guid isPermaLink="false">guid-fomc-1</guid>
+      <pubDate>Wed, 10 Dec 2026 19:00:00 -0500</pubDate>
+      <description>&lt;p&gt;The Committee decided to &lt;b&gt;maintain&lt;/b&gt; the target range.&lt;/p&gt;</description>
+      <category>Monetary Policy</category>
+    </item>
+    <item>
+      <title>Spot Bitcoin ETF sees record inflows</title>
+      <link>https://example.test/news/etf-inflows</link>
+      <guid>guid-etf-1</guid>
+      <pubDate>Thu, 11 Dec 2026 08:30:00 GMT</pubDate>
+      <description>Fund flows data.</description>
+    </item>
+    <item>
+      <title>Item with no publication date</title>
+      <link>https://example.test/news/no-date</link>
+      <guid>guid-nodate-1</guid>
+    </item>
+    <item>
+      <title>Exchange halts withdrawals after reported hack</title>
+      <link>https://example.test/news/exchange-hack</link>
+      <guid>guid-hack-1</guid>
+      <pubDate>Fri, 12 Dec 2026 01:00:00 +0800</pubDate>
+    </item>
+  </channel>
+</rss>

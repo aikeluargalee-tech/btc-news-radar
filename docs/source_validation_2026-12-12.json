@@ -1,0 +1,154 @@
+{
+ "checked_at_utc": "2026-12-12T06:24:24Z",
+ "results": [
+  {
+   "source_id": "fed_all_releases",
+   "tier": "T1",
+   "enabled": true,
+   "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+   "http_status": 200,
+   "content_type": "text/xml",
+   "status": "HEALTHY",
+   "feed_title": "FRB: Press Release - All Releases",
+   "entries": 20
+  },
+  {
+   "source_id": "fed_monetary_policy",
+   "tier": "T1",
+   "enabled": true,
+   "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
+   "http_status": 200,
+   "content_type": "text/xml",
+   "status": "HEALTHY",
+   "feed_title": "FRB: Press Release - Monetary Policy",
+   "entries": 15
+  },
+  {
+   "source_id": "bls_latest_numbers",
+   "tier": "T1",
+   "enabled": true,
+   "url": "https://www.bls.gov/feed/bls_latest.rss",
+   "http_status": 403,
+   "content_type": null,
+   "status": "SOURCE_BLOCKED",
+   "error": "Access refused by source (HTTP 403); not bypassed"
+  },
+  {
+   "source_id": "sec_press_releases",
+   "tier": "T1",
+   "enabled": true,
+   "url": "https://www.sec.gov/news/pressreleases.rss",
+   "http_status": 200,
+   "content_type": "application/rss+xml; charset=utf-8",
+   "status": "HEALTHY",
+   "feed_title": "Press Releases",
+   "entries": 25
+  },
+  {
+   "source_id": "cftc_press_releases",
+   "tier": "T1",
+   "enabled": false,
+   "url": "https://www.cftc.gov/RSS/RSSGP/rssgp.xml",
+   "status": "DISABLED_PENDING_REVALIDATION"
+  },
+  {
+   "source_id": "coindesk_all",
+   "tier": "T2",
+   "enabled": true,
+   "url": "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml",
+   "http_status": 200,
+   "content_type": "application/xml",
+   "status": "HEALTHY",
+   "feed_title": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+   "entries": 25
+  },
+  {
+   "source_id": "theblock_all",
+   "tier": "T2",
+   "enabled": true,
+   "url": "https://www.theblock.co/rss.xml",
+   "http_status": 200,
+   "content_type": "text/xml; charset=UTF-8",
+   "status": "HEALTHY",
+   "feed_title": "The Block",
+   "entries": 20
+  },
+  {
+   "source_id": "gn_btc_breaking",
+   "tier": "T3",
+   "enabled": true,
+   "url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en",
+   "http_status": 200,
+   "content_type": "application/xml; charset=utf-8",
+   "status": "HEALTHY",
+   "feed_title": "\"Bitcoin OR BTC\" - Google News",
+   "entries": 100
+  },
+  {
+   "source_id": "gn_btc_etf_institutional",
+   "tier": "T3",
+   "enabled": true,
+   "url": "https://news.google.com/rss/search?q=%22Bitcoin%20ETF%22%20OR%20%22spot%20Bitcoin%20ETF%22%20OR%20%22institutional%20Bitcoin%22%20OR%20%22Bitcoin%20ETF%20inflows%22%20OR%20%22Bitcoin%20ETF%20outflows%22&hl=en-US&gl=US&ceid=US:en",
+   "http_status": 200,
+   "content_type": "application/xml; charset=utf-8",
+   "status": "HEALTHY",
+   "feed_title": "\"\"Bitcoin ETF\" OR \"spot Bitcoin ETF\" OR \"institutional Bitcoin\" OR \"Bitcoin ETF inflows\" OR \"Bitcoin ETF outflows\"\" - Google News",
+   "entries": 100
+  },
+  {
+   "source_id": "gn_crypto_exchange_risk",
+   "tier": "T3",
+   "enabled": true,
+   "url": "https://news.google.com/rss/search?q=crypto%20exchange%20%28insolvency%20OR%20bankruptcy%20OR%20%22withdrawals%20suspended%22%20OR%20hack%20OR%20exploit%20OR%20%22proof%20of%20reserves%22%20OR%20outage%29&hl=en-US&gl=US&ceid=US:en",
+   "http_status": 200,
+   "content_type": "application/xml; charset=utf-8",
+   "status": "HEALTHY",
+   "feed_title": "\"crypto exchange (insolvency OR bankruptcy OR \"withdrawals suspended\" OR hack OR exploit OR \"proof of reserves\" OR outage)\" - Google News",
+   "entries": 100
+  },
+  {
+   "source_id": "gn_crypto_regulation",
+   "tier": "T3",
+   "enabled": true,
+   "url": "https://news.google.com/rss/search?q=%28Bitcoin%20OR%20crypto%29%20%28regulation%20OR%20SEC%20OR%20CFTC%20OR%20%22court%20ruling%22%20OR%20lawsuit%20OR%20legislation%29&hl=en-US&gl=US&ceid=US:en",
+   "http_status": 200,
+   "content_type": "application/xml; charset=utf-8",
+   "status": "HEALTHY",
+   "feed_title": "\"(Bitcoin OR crypto) (regulation OR SEC OR CFTC OR \"court ruling\" OR lawsuit OR legislation)\" - Google News",
+   "entries": 100
+  },
+  {
+   "source_id": "gn_macro_fed",
+   "tier": "T3",
+   "enabled": true,
+   "url": "https://news.google.com/rss/search?q=%22Federal%20Reserve%22%20OR%20FOMC%20OR%20%22interest%20rates%22%20OR%20inflation%20OR%20%22jobs%20report%22%20OR%20%22Treasury%20yields%22%20OR%20%22dollar%20liquidity%22&hl=en-US&gl=US&ceid=US:en",
+   "http_status": 200,
+   "content_type": "application/xml; charset=utf-8",
+   "status": "HEALTHY",
+   "feed_title": "\"\"Federal Reserve\" OR FOMC OR \"interest rates\" OR inflation OR \"jobs report\" OR \"Treasury yields\" OR \"dollar liquidity\"\" - Google News",
+   "entries": 100
+  },
+  {
+   "source_id": "gn_stablecoin_liquidity",
+   "tier": "T3",
+   "enabled": true,
+   "url": "https://news.google.com/rss/search?q=stablecoin%20%28depeg%20OR%20redemption%20OR%20reserves%20OR%20issuer%20OR%20%22banking%20access%22%20OR%20liquidity%29&hl=en-US&gl=US&ceid=US:en",
+   "http_status": 200,
+   "content_type": "application/xml; charset=utf-8",
+   "status": "HEALTHY",
+   "feed_title": "\"stablecoin (depeg OR redemption OR reserves OR issuer OR \"banking access\" OR liquidity)\" - Google News",
+   "entries": 100
+  },
+  {
+   "source_id": "gn_geopolitical_financial",
+   "tier": "T3",
+   "enabled": true,
+   "url": "https://news.google.com/rss/search?q=geopolitical%20OR%20sanctions%20OR%20%22banking%20crisis%22%20OR%20%22bank%20failure%22%20OR%20%22sovereign%20debt%22%20financial%20markets&hl=en-US&gl=US&ceid=US:en",
+   "http_status": 200,
+   "content_type": "application/xml; charset=utf-8",
+   "status": "HEALTHY",
+   "feed_title": "\"geopolitical OR sanctions OR \"banking crisis\" OR \"bank failure\" OR \"sovereign debt\" financial markets\" - Google News",
+   "entries": 100
+  }
+ ]
+}

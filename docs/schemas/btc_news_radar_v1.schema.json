@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BTC News Radar public data contract, schema_version 1.0",
+  "$defs": {
+    "utc_ts": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"},
+    "utc_ts_or_null": {"type": ["string", "null"], "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"},
+    "category": {"enum": ["BTC_MARKET", "ETF_INSTITUTIONAL", "MACRO_POLICY", "MACRO_DATA_RELEASE", "REGULATION_LEGAL", "EXCHANGE_COUNTERPARTY", "STABLECOIN_LIQUIDITY", "CUSTODY_CYBERSECURITY", "GEOPOLITICAL_SYSTEMIC", "CRYPTO_INDUSTRY", "GENERAL_UNCLASSIFIED"]},
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema_version", "item_id", "source", "source_item_id", "title", "summary", "publisher", "author", "original_url", "canonical_url", "published_at_raw", "published_at_utc", "first_seen_at_utc", "fetched_at_utc", "feed_categories", "category_candidates", "matched_keywords", "category_origin", "related_cluster_id", "is_backfill", "first_run_baseline", "verification_status", "ai_review_status", "parse_status"],
+      "properties": {
+        "schema_version": {"const": "1.0"},
+        "item_id": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$"},
+        "source": {
+          "type": "object", "additionalProperties": false,
+          "required": ["source_id", "name", "tier", "type", "feed_url"],
+          "properties": {"source_id": {"type": "string"}, "name": {"type": "string"}, "tier": {"enum": ["T1", "T2", "T3"]},
+                         "type": {"enum": ["OFFICIAL_RSS", "PUBLISHER_RSS", "GOOGLE_NEWS_RSS"]}, "feed_url": {"type": "string"}}
+        },
+        "source_item_id": {"type": ["string", "null"]},
+        "title": {"type": ["string", "null"]},
+        "summary": {"type": ["string", "null"], "maxLength": 1000},
+        "publisher": {"type": ["string", "null"]},
+        "author": {"type": ["string", "null"]},
+        "original_url": {"type": ["string", "null"]},
+        "canonical_url": {"type": ["string", "null"]},
+        "published_at_raw": {"type": ["string", "null"]},
+        "published_at_utc": {"$ref": "#/$defs/utc_ts_or_null"},
+        "first_seen_at_utc": {"$ref": "#/$defs/utc_ts"},
+        "fetched_at_utc": {"$ref": "#/$defs/utc_ts"},
+        "feed_categories": {"type": "array", "items": {"type": "string"}},
+        "category_candidates": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/category"}},
+        "matched_keywords": {"type": "array", "items": {"type": "string"}},
+        "category_origin": {"const": "rule_based_heuristic"},
+        "related_cluster_id": {"type": ["string", "null"]},
+        "is_backfill": {"type": "boolean"},
+        "first_run_baseline": {"type": "boolean"},
+        "verification_status": {"const": "NOT_VERIFIED_BY_COLLECTOR"},
+        "ai_review_status": {"const": "NOT_REVIEWED"},
+        "parse_status": {"enum": ["PARSED"]}
+      }
+    },
+    "latest_news": {
+      "type": "object",
+      "required": ["schema_version", "generated_at_utc", "collector_status", "last_successful_cycle_at_utc", "sorted_by", "items"],
+      "properties": {
+        "schema_version": {"const": "1.0"}, "generated_at_utc": {"$ref": "#/$defs/utc_ts"},
+        "collector_status": {"enum": ["HEALTHY", "DEGRADED", "FAILED"]},
+        "last_successful_cycle_at_utc": {"$ref": "#/$defs/utc_ts_or_null"},
+        "sorted_by": {"type": "string"}, "item_count": {"type": "integer"},
+        "items": {"type": "array", "maxItems": 100, "items": {"$ref": "#/$defs/item"}}
+      }
+    },
+    "news_archive": {
+      "type": "object",
+      "required": ["schema_version", "generated_at_utc", "retention_days", "item_count", "items"],
+      "properties": {
+        "schema_version": {"const": "1.0"}, "generated_at_utc": {"$ref": "#/$defs/utc_ts"},
+        "retention_days": {"type": "integer"}, "item_count": {"type": "integer"}, "sorted_by": {"type": "string"},
+        "items": {"type": "array", "items": {"$ref": "#/$defs/item"}}
+      }
+    },
+    "collector_status": {
+      "type": "object",
+      "required": ["schema_version", "generated_at_utc", "workflow_run_url", "overall_status", "last_attempt_at_utc", "last_successful_cycle_at_utc", "new_items_count", "fetched_items_count", "duplicate_items_count", "enabled_sources_count", "healthy_sources_count", "degraded_sources_count", "failed_sources_count", "stale_warning", "message"],
+      "properties": {
+        "schema_version": {"const": "1.0"}, "generated_at_utc": {"$ref": "#/$defs/utc_ts"},
+        "workflow_run_url": {"type": ["string", "null"]},
+        "overall_status": {"enum": ["HEALTHY", "DEGRADED", "FAILED"]},
+        "last_attempt_at_utc": {"$ref": "#/$defs/utc_ts_or_null"},
+        "last_successful_cycle_at_utc": {"$ref": "#/$defs/utc_ts_or_null"},
+        "new_items_count": {"type": "integer", "minimum": 0}, "fetched_items_count": {"type": "integer", "minimum": 0},
+        "duplicate_items_count": {"type": "integer", "minimum": 0}, "enabled_sources_count": {"type": "integer", "minimum": 0},
+        "healthy_sources_count": {"type": "integer", "minimum": 0}, "degraded_sources_count": {"type": "integer", "minimum": 0},
+        "failed_sources_count": {"type": "integer", "minimum": 0},
+        "stale_warning": {"type": "boolean"}, "message": {"type": "string"}
+      }
+    },
+    "source_health": {
+      "type": "object",
+      "required": ["schema_version", "generated_at_utc", "sources"],
+      "properties": {
+        "schema_version": {"const": "1.0"}, "generated_at_utc": {"$ref": "#/$defs/utc_ts"},
+        "sources": {"type": "array", "items": {
+          "type": "object",
+          "required": ["source_id", "name", "tier", "enabled", "last_attempt_at_utc", "last_success_at_utc", "last_http_status", "status", "items_fetched", "new_items", "error_code", "error_message"],
+          "properties": {
+            "source_id": {"type": "string"}, "name": {"type": "string"}, "tier": {"enum": ["T1", "T2", "T3"]},
+            "enabled": {"type": "boolean"},
+            "last_attempt_at_utc": {"$ref": "#/$defs/utc_ts_or_null"}, "last_success_at_utc": {"$ref": "#/$defs/utc_ts_or_null"},
+            "last_http_status": {"type": ["integer", "null"]},
+            "status": {"enum": ["HEALTHY", "UNCHANGED_304", "DEGRADED", "FAILED_NETWORK", "FAILED_HTTP", "SOURCE_BLOCKED", "SOURCE_FORMAT_ERROR", "PARSE_FAILED", "DISABLED_PENDING_REVALIDATION", "DISABLED", "NOT_CHECKED"]},
+            "items_fetched": {"type": "integer"}, "new_items": {"type": "integer"},
+            "error_code": {"type": ["string", "null"]}, "error_message": {"type": ["string", "null"]}
+          }
+        }}
+      }
+    }
+  }
+}

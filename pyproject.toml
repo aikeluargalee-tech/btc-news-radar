@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "btc-news-radar"
+version = "1.0.0"
+description = "BTC News Radar - one-shot public news-feed collector (collection only, no analysis, no trading)."
+requires-python = ">=3.11"
+readme = "README.md"
+# Exact pins: this is the single dependency list used by the workflow and by local installs.
+dependencies = [
+    "requests==2.34.2",
+    "feedparser==6.0.14",
+    "PyYAML==6.0.4",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.2.0",
+    "jsonschema==4.26.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

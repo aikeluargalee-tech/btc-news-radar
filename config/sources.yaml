@@ -1,0 +1,162 @@
+# BTC News Radar - source registry (editable).
+# Each source: id, name, tier (T1/T2/T3), type, url (or query for GOOGLE_NEWS_RSS),
+# enabled, poll_interval_minutes, category_hints, summary_max_chars.
+#
+# Types: OFFICIAL_RSS | PUBLISHER_RSS | GOOGLE_NEWS_RSS
+# summary_max_chars: 0 disables the snippet for that source (the headline and link are still kept).
+# Google News summaries are disabled: they only repeat the headline and publisher.
+#
+# To disable a source set `enabled: false`. To park a source whose feed could not be verified,
+# also set `status_note: DISABLED_PENDING_REVALIDATION`.
+schema_version: "1.0"
+
+sources:
+  # ---- T1: official / primary ------------------------------------------------
+  - id: fed_all_releases
+    name: "Federal Reserve — press releases"
+    tier: T1
+    type: OFFICIAL_RSS
+    url: "https://www.federalreserve.gov/feeds/press_all.xml"
+    enabled: true
+    poll_interval_minutes: 15
+    category_hints: [MACRO_POLICY]
+    summary_max_chars: 350
+
+  - id: fed_monetary_policy
+    name: "Federal Reserve — monetary policy releases"
+    tier: T1
+    type: OFFICIAL_RSS
+    url: "https://www.federalreserve.gov/feeds/press_monetary.xml"
+    enabled: true
+    poll_interval_minutes: 15
+    category_hints: [MACRO_POLICY]
+    summary_max_chars: 350
+
+  - id: bls_latest_numbers
+    name: "US Bureau of Labor Statistics — latest numbers"
+    tier: T1
+    type: OFFICIAL_RSS
+    url: "https://www.bls.gov/feed/bls_latest.rss"
+    enabled: true
+    poll_interval_minutes: 15
+    category_hints: [MACRO_DATA_RELEASE]
+    summary_max_chars: 350
+    # BLS refuses requests without an identifying contact in the User-Agent (HTTP 403 seen live).
+    # Set BTC_NEWS_RADAR_CONTACT (see README). We do not bypass the block or invent a contact.
+    needs_contact_user_agent: true
+
+  - id: sec_press_releases
+    name: "US SEC — press releases"
+    tier: T1
+    type: OFFICIAL_RSS
+    url: "https://www.sec.gov/news/pressreleases.rss"
+    enabled: true
+    poll_interval_minutes: 15
+    category_hints: [REGULATION_LEGAL]
+    summary_max_chars: 350
+    # SEC fair-access guidance asks for a User-Agent that identifies the requester.
+    # Set the BTC_NEWS_RADAR_CONTACT variable (see README) if SEC blocks the default one.
+    needs_contact_user_agent: true
+
+  - id: cftc_press_releases
+    name: "US CFTC — press releases"
+    tier: T1
+    type: OFFICIAL_RSS
+    url: "https://www.cftc.gov/RSS/RSSGP/rssgp.xml"
+    enabled: false
+    status_note: DISABLED_PENDING_REVALIDATION
+    poll_interval_minutes: 15
+    category_hints: [REGULATION_LEGAL]
+    summary_max_chars: 350
+
+  # ---- T2: established publishers --------------------------------------------
+  - id: coindesk_all
+    name: "CoinDesk"
+    tier: T2
+    type: PUBLISHER_RSS
+    url: "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml"
+    enabled: true
+    poll_interval_minutes: 15
+    category_hints: [BTC_MARKET, CRYPTO_INDUSTRY]
+    summary_max_chars: 350
+
+  - id: theblock_all
+    name: "The Block"
+    tier: T2
+    type: PUBLISHER_RSS
+    url: "https://www.theblock.co/rss.xml"
+    enabled: true
+    poll_interval_minutes: 15
+    category_hints: [CRYPTO_INDUSTRY]
+    summary_max_chars: 350
+
+  # ---- T3: Google News RSS discovery (leads, not proof) ----------------------
+  - id: gn_btc_breaking
+    name: "Google News — Bitcoin developments"
+    tier: T3
+    type: GOOGLE_NEWS_RSS
+    query: "Bitcoin OR BTC"
+    enabled: true
+    poll_interval_minutes: 15
+    category_hints: [BTC_MARKET]
+    summary_max_chars: 0
+
+  - id: gn_btc_etf_institutional
+    name: "Google News — Bitcoin ETF & institutional"
+    tier: T3
+    type: GOOGLE_NEWS_RSS
+    query: "\"Bitcoin ETF\" OR \"spot Bitcoin ETF\" OR \"institutional Bitcoin\" OR \"Bitcoin ETF inflows\" OR \"Bitcoin ETF outflows\""
+    enabled: true
+    poll_interval_minutes: 15
+    category_hints: [ETF_INSTITUTIONAL]
+    summary_max_chars: 0
+
+  - id: gn_crypto_exchange_risk
+    name: "Google News — Crypto exchange risk"
+    tier: T3
+    type: GOOGLE_NEWS_RSS
+    query: "crypto exchange (insolvency OR bankruptcy OR \"withdrawals suspended\" OR hack OR exploit OR \"proof of reserves\" OR outage)"
+    enabled: true
+    poll_interval_minutes: 15
+    category_hints: [EXCHANGE_COUNTERPARTY]
+    summary_max_chars: 0
+
+  - id: gn_crypto_regulation
+    name: "Google News — Crypto regulation & legal"
+    tier: T3
+    type: GOOGLE_NEWS_RSS
+    query: "(Bitcoin OR crypto) (regulation OR SEC OR CFTC OR \"court ruling\" OR lawsuit OR legislation)"
+    enabled: true
+    poll_interval_minutes: 15
+    category_hints: [REGULATION_LEGAL]
+    summary_max_chars: 0
+
+  - id: gn_macro_fed
+    name: "Google News — Fed, rates & macro"
+    tier: T3
+    type: GOOGLE_NEWS_RSS
+    query: "\"Federal Reserve\" OR FOMC OR \"interest rates\" OR inflation OR \"jobs report\" OR \"Treasury yields\" OR \"dollar liquidity\""
+    enabled: true
+    poll_interval_minutes: 15
+    category_hints: [MACRO_POLICY]
+    summary_max_chars: 0
+
+  - id: gn_stablecoin_liquidity
+    name: "Google News — Stablecoins & liquidity"
+    tier: T3
+    type: GOOGLE_NEWS_RSS
+    query: "stablecoin (depeg OR redemption OR reserves OR issuer OR \"banking access\" OR liquidity)"
+    enabled: true
+    poll_interval_minutes: 15
+    category_hints: [STABLECOIN_LIQUIDITY]
+    summary_max_chars: 0
+
+  - id: gn_geopolitical_financial
+    name: "Google News — Geopolitical & financial-system stress"
+    tier: T3
+    type: GOOGLE_NEWS_RSS
+    query: "geopolitical OR sanctions OR \"banking crisis\" OR \"bank failure\" OR \"sovereign debt\" financial markets"
+    enabled: true
+    poll_interval_minutes: 15
+    category_hints: [GEOPOLITICAL_SYSTEMIC]
+    summary_max_chars: 0
