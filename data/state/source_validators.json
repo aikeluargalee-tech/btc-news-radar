@@ -12,31 +12,31 @@
    "etag": "W/\"30949e822405083874232fdf4fc4b46c\""
   },
   "coindesk_all": {
-   "etag": "W/\"Eq7d3I0KwGXfTPNOSWyJ4x9Nthb\"",
-   "last_modified": "Thu, 17 Dec 2026 16:11:38 GMT"
+   "etag": "W/\"OEEPxkmmhs0d2XpnQ3xKvTf2dTd\"",
+   "last_modified": "Thu, 17 Dec 2026 20:44:33 GMT"
   },
   "fed_all_releases": {
-   "etag": "W/\"46fc4b73f8edd1:0\"",
-   "last_modified": "Thu, 17 Dec 2026 16:00:20 GMT"
+   "etag": "W/\"c1cf326b658edd1:0\"",
+   "last_modified": "Thu, 17 Dec 2026 20:30:13 GMT"
   },
   "fed_monetary_policy": {
    "etag": "W/\"5878667ff88dd1:0\"",
    "last_modified": "Wed, 09 Dec 2026 19:00:03 GMT"
   },
   "kraken_status": {
-   "etag": "W/\"b2c5cdb7380368fdbe2135ed05d7bf7f\""
+   "etag": "W/\"b0b094af01d82c26ee58215034602b3b\""
   },
   "nist_news": {
-   "etag": "\"1797526326-gzip\"",
-   "last_modified": "Thu, 17 Dec 2026 16:52:06 GMT"
+   "etag": "\"1797541587-gzip\"",
+   "last_modified": "Thu, 17 Dec 2026 21:06:27 GMT"
   },
   "sec_press_releases": {
-   "etag": "\"1797526330\"",
-   "last_modified": "Thu, 17 Dec 2026 16:52:10 GMT"
+   "etag": "\"1797540704\"",
+   "last_modified": "Thu, 17 Dec 2026 20:51:44 GMT"
   },
   "theblock_all": {
-   "etag": "W/\"8973c578f42f9b4e97a8a6f8bfbb888a\"",
-   "last_modified": "Thu, 17 Dec 2026 16:50:34 GMT"
+   "etag": "W/\"2e7d5ef8d1f6f214b76d7d443c0657b1\"",
+   "last_modified": "Thu, 17 Dec 2026 20:22:00 GMT"
   }
  }
 }
