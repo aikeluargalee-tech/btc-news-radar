@@ -111,6 +111,1468 @@
   },
   {
    "schema_version": "1.0",
+   "item_id": "sha256:31008ddf25dafd61f5c12349e8f143c511a25b78d9be5340d43835910e814326",
+   "source": {
+    "source_id": "gn_crypto_regulation",
+    "name": "Google News — Crypto regulation & legal",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28Bitcoin%20OR%20crypto%29%20%28regulation%20OR%20SEC%20OR%20CFTC%20OR%20%22court%20ruling%22%20OR%20lawsuit%20OR%20legislation%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMirwFBVV95cUxPQjlqdFZnWlkzQkxWMDVDR25pRFVqOFJFeG1aa1pwVjdpbnhoNGpxRVhmWmFkYVFkdXNLek9oZjhSTE9XZmJuOFpxLXB3bzk0b0tUSURjaTFXb2R6UGpYRVI4Tm1sQVgzaGxDUEI1a1N3M3VtOVRwaDNYUVRsNkNrc2VmUVN5WmJJWmpqblV4TWtWZmFYQ2t1amwwbGJLNjJPZ0lJckhsOVdCMUN3ZjBn",
+   "title": "Can Crypto’s Washington Strategy Survive the Senate’s New Leadership? - PYMNTS.com",
+   "summary": null,
+   "publisher": "PYMNTS.com",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQjlqdFZnWlkzQkxWMDVDR25pRFVqOFJFeG1aa1pwVjdpbnhoNGpxRVhmWmFkYVFkdXNLek9oZjhSTE9XZmJuOFpxLXB3bzk0b0tUSURjaTFXb2R6UGpYRVI4Tm1sQVgzaGxDUEI1a1N3M3VtOVRwaDNYUVRsNkNrc2VmUVN5WmJJWmpqblV4TWtWZmFYQ2t1amwwbGJLNjJPZ0lJckhsOVdCMUN3ZjBn?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQjlqdFZnWlkzQkxWMDVDR25pRFVqOFJFeG1aa1pwVjdpbnhoNGpxRVhmWmFkYVFkdXNLek9oZjhSTE9XZmJuOFpxLXB3bzk0b0tUSURjaTFXb2R6UGpYRVI4Tm1sQVgzaGxDUEI1a1N3M3VtOVRwaDNYUVRsNkNrc2VmUVN5WmJJWmpqblV4TWtWZmFYQ2t1amwwbGJLNjJPZ0lJckhsOVdCMUN3ZjBn?oc=5",
+   "published_at_raw": "Fri, 18 Dec 2026 00:12:00 GMT",
+   "published_at_utc": "2026-12-18T00:12:00Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "REGULATION_LEGAL",
+    "CRYPTO_INDUSTRY"
+   ],
+   "matched_keywords": [
+    "senate",
+    "crypto"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:67e6632acce522b1358e30b7926bce36f6da9b0ce026b6c379086d4816c7b2e2",
+   "source": {
+    "source_id": "gn_btc_breaking",
+    "name": "Google News — Bitcoin developments",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMitgFBVV95cUxNODVBZl8yUUtPZ2hiUE1iaWEyVjRjZ2Y5c0FQSUFOa1Qza3VBX3Axdkp1QzQzZ2I0UDFuZ2FCcmdBZ2lqUlBaSUZnN2RSS2JzdmNROFB5Y1V0NEZtbzFqYVQzNVZ1cS1odUJWOV9XaVJocTkxeUxnR1pyUnNzTXo0dHVBSXMycGQ2STNVeFFvQzJQN3F1SGJpQmNydmZ6OEszNmo3MjZSeXB0bHJpYzRJWC1nbnNsUQ",
+   "title": "BTC price range on Dec 17, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
+   "summary": null,
+   "publisher": "Robinhood",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNODVBZl8yUUtPZ2hiUE1iaWEyVjRjZ2Y5c0FQSUFOa1Qza3VBX3Axdkp1QzQzZ2I0UDFuZ2FCcmdBZ2lqUlBaSUZnN2RSS2JzdmNROFB5Y1V0NEZtbzFqYVQzNVZ1cS1odUJWOV9XaVJocTkxeUxnR1pyUnNzTXo0dHVBSXMycGQ2STNVeFFvQzJQN3F1SGJpQmNydmZ6OEszNmo3MjZSeXB0bHJpYzRJWC1nbnNsUQ?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNODVBZl8yUUtPZ2hiUE1iaWEyVjRjZ2Y5c0FQSUFOa1Qza3VBX3Axdkp1QzQzZ2I0UDFuZ2FCcmdBZ2lqUlBaSUZnN2RSS2JzdmNROFB5Y1V0NEZtbzFqYVQzNVZ1cS1odUJWOV9XaVJocTkxeUxnR1pyUnNzTXo0dHVBSXMycGQ2STNVeFFvQzJQN3F1SGJpQmNydmZ6OEszNmo3MjZSeXB0bHJpYzRJWC1nbnNsUQ?oc=5",
+   "published_at_raw": "Fri, 18 Dec 2026 00:04:37 GMT",
+   "published_at_utc": "2026-12-18T00:04:37Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET",
+    "CRYPTO_INDUSTRY"
+   ],
+   "matched_keywords": [
+    "btc price",
+    "btc",
+    "crypto"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": "cluster:a9649ae587cb5e0d",
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:52b7b0b56da35a2909328db612bcdd46a55b8412a142fffbc51528f409b82524",
+   "source": {
+    "source_id": "gn_btc_breaking",
+    "name": "Google News — Bitcoin developments",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMirwFBVV95cUxOanlib2xZN3I3dVRENTJfaW1QRmxSd2pCVTVkem9oRll1WTVIZUNBd1hNdXhvQ1pNREtuQzZmOThWQnp5QWhNTWxmbWcwWmdiQmxReWtQVXo1SUZBVzB3RHJDeWxsTGw5a0RnWHltTnJUZnhOVkJNWDBpWXMwWEIzU3Z2X25xTVFPMUlNYUp0Sk11M2o0VUpKWlJ0SF9fTXdIX1dkbkZxMHZqa09vWU9R",
+   "title": "BTC price at 8 PM EST on Dec 17, 2026 - Robinhood",
+   "summary": null,
+   "publisher": "Robinhood",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOanlib2xZN3I3dVRENTJfaW1QRmxSd2pCVTVkem9oRll1WTVIZUNBd1hNdXhvQ1pNREtuQzZmOThWQnp5QWhNTWxmbWcwWmdiQmxReWtQVXo1SUZBVzB3RHJDeWxsTGw5a0RnWHltTnJUZnhOVkJNWDBpWXMwWEIzU3Z2X25xTVFPMUlNYUp0Sk11M2o0VUpKWlJ0SF9fTXdIX1dkbkZxMHZqa09vWU9R?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOanlib2xZN3I3dVRENTJfaW1QRmxSd2pCVTVkem9oRll1WTVIZUNBd1hNdXhvQ1pNREtuQzZmOThWQnp5QWhNTWxmbWcwWmdiQmxReWtQVXo1SUZBVzB3RHJDeWxsTGw5a0RnWHltTnJUZnhOVkJNWDBpWXMwWEIzU3Z2X25xTVFPMUlNYUp0Sk11M2o0VUpKWlJ0SF9fTXdIX1dkbkZxMHZqa09vWU9R?oc=5",
+   "published_at_raw": "Fri, 18 Dec 2026 00:04:37 GMT",
+   "published_at_utc": "2026-12-18T00:04:37Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET"
+   ],
+   "matched_keywords": [
+    "btc price",
+    "btc"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": "cluster:9ad2261d9db77b07",
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:59ad71684614b01eb6918bbe9be76c290239c513a476fa8733f47ed2142b9c8a",
+   "source": {
+    "source_id": "gn_btc_breaking",
+    "name": "Google News — Bitcoin developments",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMivAFBVV95cUxPc1AzZkhGemw4Ti14WUtSclVhMTVmTVllSlAyNGhsNEZFcEc1WUNDQ3plaFBiMC1HdWNvWmxGcGs4U3dxQ2lHNHhWb2g3MDcxeVh2Y2ZXdzVNWldSU0FuTjgwOW53dk5JcVpoTXhhbnJhRjlnMGQxU0NJemhEV1JnVXlvZXM3V0l3NlFRaUxmM1lZTHFLMmdBYlRjTjhaUVQ1RFlwV1RNVDFUZzNLMlE1OHhNbmtlVHRkUDBaQw",
+   "title": "Is Bitcoin Still Digital Gold After Falling Nearly 50% in 2026? - 24/7 Wall St.",
+   "summary": null,
+   "publisher": "24/7 Wall St.",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc1AzZkhGemw4Ti14WUtSclVhMTVmTVllSlAyNGhsNEZFcEc1WUNDQ3plaFBiMC1HdWNvWmxGcGs4U3dxQ2lHNHhWb2g3MDcxeVh2Y2ZXdzVNWldSU0FuTjgwOW53dk5JcVpoTXhhbnJhRjlnMGQxU0NJemhEV1JnVXlvZXM3V0l3NlFRaUxmM1lZTHFLMmdBYlRjTjhaUVQ1RFlwV1RNVDFUZzNLMlE1OHhNbmtlVHRkUDBaQw?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc1AzZkhGemw4Ti14WUtSclVhMTVmTVllSlAyNGhsNEZFcEc1WUNDQ3plaFBiMC1HdWNvWmxGcGs4U3dxQ2lHNHhWb2g3MDcxeVh2Y2ZXdzVNWldSU0FuTjgwOW53dk5JcVpoTXhhbnJhRjlnMGQxU0NJemhEV1JnVXlvZXM3V0l3NlFRaUxmM1lZTHFLMmdBYlRjTjhaUVQ1RFlwV1RNVDFUZzNLMlE1OHhNbmtlVHRkUDBaQw?oc=5",
+   "published_at_raw": "Fri, 18 Dec 2026 00:01:00 GMT",
+   "published_at_utc": "2026-12-18T00:01:00Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET"
+   ],
+   "matched_keywords": [
+    "bitcoin"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:2b38f0cff9f6ce1ec67129ce8cd4779fd14bda70b4d4a002ca62de6ef9b520d3",
+   "source": {
+    "source_id": "gn_btc_protocol_quantum",
+    "name": "Google News — Bitcoin protocol, CVEs & quantum risk",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28Bitcoin%20OR%20cryptography%29%20%28%22consensus%20bug%22%20OR%20CVE%20OR%20BIP%20OR%20%22chain%20split%22%20OR%20%22quantum%20computing%22%20OR%20%22post-quantum%22%20OR%20ECDSA%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMijwFBVV95cUxQZjhfcXJScGE1anNxNkpNQXpTNXp5ZXJ0NlFUY2pkSGh0bkRsdVM1MFRsMjlyUnJfd3ViVzJpSGlIbUdVaV9NbkZrdDF3eVh0X0xLMk5yRUlUZXJ1X1FPVzVTUXZyMzRTNTZMRUFMNGtwenk0Z3hiZUMwOWE0Zm5KTVZ4eDQ5VFV2dk5zei1uNA",
+   "title": "Red Hat launches free post-quantum readiness review - SecurityBrief Australia",
+   "summary": null,
+   "publisher": "SecurityBrief Australia",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZjhfcXJScGE1anNxNkpNQXpTNXp5ZXJ0NlFUY2pkSGh0bkRsdVM1MFRsMjlyUnJfd3ViVzJpSGlIbUdVaV9NbkZrdDF3eVh0X0xLMk5yRUlUZXJ1X1FPVzVTUXZyMzRTNTZMRUFMNGtwenk0Z3hiZUMwOWE0Zm5KTVZ4eDQ5VFV2dk5zei1uNA?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZjhfcXJScGE1anNxNkpNQXpTNXp5ZXJ0NlFUY2pkSGh0bkRsdVM1MFRsMjlyUnJfd3ViVzJpSGlIbUdVaV9NbkZrdDF3eVh0X0xLMk5yRUlUZXJ1X1FPVzVTUXZyMzRTNTZMRUFMNGtwenk0Z3hiZUMwOWE0Zm5KTVZ4eDQ5VFV2dk5zei1uNA?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 23:59:00 GMT",
+   "published_at_utc": "2026-12-17T23:59:00Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "PROTOCOL_QUANTUM_SECURITY"
+   ],
+   "matched_keywords": [
+    "quantum",
+    "post-quantum"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:b083806dbe10af5f68227b462c90a809bb1930eec8198096037fbda2fd120293",
+   "source": {
+    "source_id": "gn_macro_fed",
+    "name": "Google News — Fed, rates & macro",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%22Federal%20Reserve%22%20OR%20FOMC%20OR%20%22interest%20rates%22%20OR%20inflation%20OR%20%22jobs%20report%22%20OR%20%22Treasury%20yields%22%20OR%20%22dollar%20liquidity%22&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMidEFVX3lxTE4ydHFHM3BqSmtmNHV6X0ZWcDgyMHZtZW5MMVA4UzI2QWQ3eks1ZmRVNUYwY2EwVDl1YlJHYnJIS3JwUXc0UzJadkNvTTZpNkZMX2JVLTlRdTlYTjRLLUFqaDFFYmJhQkt6TThJc0h6eUFNcUZ5",
+   "title": "Japan's core consumer inflation jumps in November - Idaho Statesman",
+   "summary": null,
+   "publisher": "Idaho Statesman",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4ydHFHM3BqSmtmNHV6X0ZWcDgyMHZtZW5MMVA4UzI2QWQ3eks1ZmRVNUYwY2EwVDl1YlJHYnJIS3JwUXc0UzJadkNvTTZpNkZMX2JVLTlRdTlYTjRLLUFqaDFFYmJhQkt6TThJc0h6eUFNcUZ5?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4ydHFHM3BqSmtmNHV6X0ZWcDgyMHZtZW5MMVA4UzI2QWQ3eks1ZmRVNUYwY2EwVDl1YlJHYnJIS3JwUXc0UzJadkNvTTZpNkZMX2JVLTlRdTlYTjRLLUFqaDFFYmJhQkt6TThJc0h6eUFNcUZ5?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 23:45:00 GMT",
+   "published_at_utc": "2026-12-17T23:45:00Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "MACRO_DATA_RELEASE"
+   ],
+   "matched_keywords": [
+    "inflation"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:e0479f14b343c0a25cdd793b7022e429523a3a141b09ae6f3ead376477f345af",
+   "source": {
+    "source_id": "gn_macro_fed",
+    "name": "Google News — Fed, rates & macro",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%22Federal%20Reserve%22%20OR%20FOMC%20OR%20%22interest%20rates%22%20OR%20inflation%20OR%20%22jobs%20report%22%20OR%20%22Treasury%20yields%22%20OR%20%22dollar%20liquidity%22&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMisAFBVV95cUxQZW1MZG5TX3M5Z1RQZllwMmVvTGl5NFd5c196Snc2dGliMmhMZ2xDLTNQU19oNkhWb21yb3lGSm1pMDVZNG9FYk1FdzE3NVZCbGZQS0NBTHpWQWVRNVNwQVNPTHFQVXl0dTJQa2laV254LVZVdmF3WGdxT25LVWhxM2ZHczhka2hpUFo3ZHVIWmpZVjJUWEVhM1Rfd3VWZDFxU0hScE9aS2w5ZkNCMHFnaQ",
+   "title": "Japan’s Inflation Picks Up on Electricity Costs Ahead of BOJ - Bloomberg.com",
+   "summary": null,
+   "publisher": "Bloomberg.com",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZW1MZG5TX3M5Z1RQZllwMmVvTGl5NFd5c196Snc2dGliMmhMZ2xDLTNQU19oNkhWb21yb3lGSm1pMDVZNG9FYk1FdzE3NVZCbGZQS0NBTHpWQWVRNVNwQVNPTHFQVXl0dTJQa2laV254LVZVdmF3WGdxT25LVWhxM2ZHczhka2hpUFo3ZHVIWmpZVjJUWEVhM1Rfd3VWZDFxU0hScE9aS2w5ZkNCMHFnaQ?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZW1MZG5TX3M5Z1RQZllwMmVvTGl5NFd5c196Snc2dGliMmhMZ2xDLTNQU19oNkhWb21yb3lGSm1pMDVZNG9FYk1FdzE3NVZCbGZQS0NBTHpWQWVRNVNwQVNPTHFQVXl0dTJQa2laV254LVZVdmF3WGdxT25LVWhxM2ZHczhka2hpUFo3ZHVIWmpZVjJUWEVhM1Rfd3VWZDFxU0hScE9aS2w5ZkNCMHFnaQ?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 23:41:13 GMT",
+   "published_at_utc": "2026-12-17T23:41:13Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "MACRO_DATA_RELEASE"
+   ],
+   "matched_keywords": [
+    "inflation"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:412fc335537533c2d831955d0459d2ce188cb0fee562c89fdf5c281e9a0e4f08",
+   "source": {
+    "source_id": "gn_macro_fed",
+    "name": "Google News — Fed, rates & macro",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%22Federal%20Reserve%22%20OR%20FOMC%20OR%20%22interest%20rates%22%20OR%20inflation%20OR%20%22jobs%20report%22%20OR%20%22Treasury%20yields%22%20OR%20%22dollar%20liquidity%22&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMie0FVX3lxTE5UYUJXT1l2bE9HMk1WbHNIaTA1cHJRUEVvMzJ5TlBfUTd5ckFaUkk2MkFjcDlDY3BVVnZtM0lVYVBKa3VzUFVSZWRjcGhfSDVXRWU3Q0swcU1fNF9uNHZudnJpRHFiTUVVclI5ZUV2eERvTWtjVGFqbk9Ta9IBgAFBVV95cUxPeEVrd3VTUmhscVJpYnkxVHdXYm5HVDlQWF9pMlpwSERJSi1hNFFsOXl0UVBMVDdUNWdpUnh1RTRxaXZTNlpNWnV0SVRWNmxvZnNQQ3RNTV9XS2ppNWJWRXhuTmJ3X0ZLMWQ3MjRJMFFBTkVRM2hPb3owREVXbXZ4Yg",
+   "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision - CNBC",
+   "summary": null,
+   "publisher": "CNBC",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UYUJXT1l2bE9HMk1WbHNIaTA1cHJRUEVvMzJ5TlBfUTd5ckFaUkk2MkFjcDlDY3BVVnZtM0lVYVBKa3VzUFVSZWRjcGhfSDVXRWU3Q0swcU1fNF9uNHZudnJpRHFiTUVVclI5ZUV2eERvTWtjVGFqbk9Ta9IBgAFBVV95cUxPeEVrd3VTUmhscVJpYnkxVHdXYm5HVDlQWF9pMlpwSERJSi1hNFFsOXl0UVBMVDdUNWdpUnh1RTRxaXZTNlpNWnV0SVRWNmxvZnNQQ3RNTV9XS2ppNWJWRXhuTmJ3X0ZLMWQ3MjRJMFFBTkVRM2hPb3owREVXbXZ4Yg?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UYUJXT1l2bE9HMk1WbHNIaTA1cHJRUEVvMzJ5TlBfUTd5ckFaUkk2MkFjcDlDY3BVVnZtM0lVYVBKa3VzUFVSZWRjcGhfSDVXRWU3Q0swcU1fNF9uNHZudnJpRHFiTUVVclI5ZUV2eERvTWtjVGFqbk9Ta9IBgAFBVV95cUxPeEVrd3VTUmhscVJpYnkxVHdXYm5HVDlQWF9pMlpwSERJSi1hNFFsOXl0UVBMVDdUNWdpUnh1RTRxaXZTNlpNWnV0SVRWNmxvZnNQQ3RNTV9XS2ppNWJWRXhuTmJ3X0ZLMWQ3MjRJMFFBTkVRM2hPb3owREVXbXZ4Yg?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 23:38:20 GMT",
+   "published_at_utc": "2026-12-17T23:38:20Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "MACRO_DATA_RELEASE"
+   ],
+   "matched_keywords": [
+    "inflation"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:194c177b7e9a52d049b85b7687b84a436dd0e302869bf9937d35b6f278db1c43",
+   "source": {
+    "source_id": "gn_btc_breaking",
+    "name": "Google News — Bitcoin developments",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMi1AFBVV95cUxPQVZFNGQ5eXZDd3BrMUhGM1FEU0stMVRoVzJLR2tWX0tRdXB1XzhJWmpzcjNOb3RoOFNaSmJpWko2YkdyWjBYcUxkbzRBRGtRN3hqWjcyR0F1S2hTN2FOMTZ6LUdOcXZSSEg2RkNobWMtbnFkaWNYb2lKak5WU1oweExma2pDV24yVDY3dFRIME1lNWlxQ3FTbDZWLVpKT0lrbjh3R2RIRmZQa1FSeWNKdXdhbldaNFVRSnpQQVhmYkZ5QnRHeFZZVC1senZKRTFJSDRVUA",
+   "title": "Zcash Just Added Opt-In Quantum Protection Before Bitcoin. How Far Behind Is BTC? - 24/7 Wall St.",
+   "summary": null,
+   "publisher": "24/7 Wall St.",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQVZFNGQ5eXZDd3BrMUhGM1FEU0stMVRoVzJLR2tWX0tRdXB1XzhJWmpzcjNOb3RoOFNaSmJpWko2YkdyWjBYcUxkbzRBRGtRN3hqWjcyR0F1S2hTN2FOMTZ6LUdOcXZSSEg2RkNobWMtbnFkaWNYb2lKak5WU1oweExma2pDV24yVDY3dFRIME1lNWlxQ3FTbDZWLVpKT0lrbjh3R2RIRmZQa1FSeWNKdXdhbldaNFVRSnpQQVhmYkZ5QnRHeFZZVC1senZKRTFJSDRVUA?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQVZFNGQ5eXZDd3BrMUhGM1FEU0stMVRoVzJLR2tWX0tRdXB1XzhJWmpzcjNOb3RoOFNaSmJpWko2YkdyWjBYcUxkbzRBRGtRN3hqWjcyR0F1S2hTN2FOMTZ6LUdOcXZSSEg2RkNobWMtbnFkaWNYb2lKak5WU1oweExma2pDV24yVDY3dFRIME1lNWlxQ3FTbDZWLVpKT0lrbjh3R2RIRmZQa1FSeWNKdXdhbldaNFVRSnpQQVhmYkZ5QnRHeFZZVC1senZKRTFJSDRVUA?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 23:37:00 GMT",
+   "published_at_utc": "2026-12-17T23:37:00Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET",
+    "PROTOCOL_QUANTUM_SECURITY"
+   ],
+   "matched_keywords": [
+    "btc",
+    "bitcoin",
+    "quantum"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:b221894a388bfb16646039cf551ae4c74595fbd3e5d1e7958685abc1125e603f",
+   "source": {
+    "source_id": "gn_macro_fed",
+    "name": "Google News — Fed, rates & macro",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%22Federal%20Reserve%22%20OR%20FOMC%20OR%20%22interest%20rates%22%20OR%20inflation%20OR%20%22jobs%20report%22%20OR%20%22Treasury%20yields%22%20OR%20%22dollar%20liquidity%22&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMiqgFBVV95cUxONG9jUTE5c1YzTWI1c3AzWVM1QzFIVVNrQW5na2ZHamZuZGhTaVU2aEUzQWkycE1IQkxiUEZILTQyem91dUVfSWJnOFZySHhxY0dab3JtdkZ0a2lEMkxRaGpjalRFMHBzcFdQRmxBQ1hYeTEtNWRoZ2Fkbk9KREVfSE04NFJTUzhvSkFNUEJkckZBTjFNYjYxNDNkbld3d0NnMDloamhyV2xKQQ",
+   "title": "US Treasury Buys Back $25 Billion in Debt as 10-Year Treasury Yields Approach 5% - Coinpaper",
+   "summary": null,
+   "publisher": "Coinpaper",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONG9jUTE5c1YzTWI1c3AzWVM1QzFIVVNrQW5na2ZHamZuZGhTaVU2aEUzQWkycE1IQkxiUEZILTQyem91dUVfSWJnOFZySHhxY0dab3JtdkZ0a2lEMkxRaGpjalRFMHBzcFdQRmxBQ1hYeTEtNWRoZ2Fkbk9KREVfSE04NFJTUzhvSkFNUEJkckZBTjFNYjYxNDNkbld3d0NnMDloamhyV2xKQQ?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONG9jUTE5c1YzTWI1c3AzWVM1QzFIVVNrQW5na2ZHamZuZGhTaVU2aEUzQWkycE1IQkxiUEZILTQyem91dUVfSWJnOFZySHhxY0dab3JtdkZ0a2lEMkxRaGpjalRFMHBzcFdQRmxBQ1hYeTEtNWRoZ2Fkbk9KREVfSE04NFJTUzhvSkFNUEJkckZBTjFNYjYxNDNkbld3d0NnMDloamhyV2xKQQ?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 23:28:06 GMT",
+   "published_at_utc": "2026-12-17T23:28:06Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "MACRO_POLICY"
+   ],
+   "matched_keywords": [
+    "treasury yields"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:5f557d845d975471c4a54cdbfa203716ac8e093e47d4f66097d51c5714f05b14",
+   "source": {
+    "source_id": "gn_crypto_regulation",
+    "name": "Google News — Crypto regulation & legal",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28Bitcoin%20OR%20crypto%29%20%28regulation%20OR%20SEC%20OR%20CFTC%20OR%20%22court%20ruling%22%20OR%20lawsuit%20OR%20legislation%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMiuAFBVV95cUxOMHJDOUhxVTlVZFQxOU5ZUHFPSXhIQlRPQS1WOV9JY2VSMkxFdmlHVjhoUUxYeDNnNnVaRUZqdFZNd0QtdVNWRDBUblRfUDA0RXQ2TUdWWWRSM1NYSnVBbDJBbE55bVA2SVA2dXg1ZUVKbmRmRnFGWXEwTldjTmRQYnV1c3R3ejhrVHlWdmV0YXZ4MkotUVQ3RUJ5Y2RTcXhyZnBmMG5JRmlmV1MwZmpwdzdOLXJzR203",
+   "title": "DOJ Hits Jack Dorsey's Block With $964 Million Criminal Resolution - Bitcoin News",
+   "summary": null,
+   "publisher": "Bitcoin News",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMHJDOUhxVTlVZFQxOU5ZUHFPSXhIQlRPQS1WOV9JY2VSMkxFdmlHVjhoUUxYeDNnNnVaRUZqdFZNd0QtdVNWRDBUblRfUDA0RXQ2TUdWWWRSM1NYSnVBbDJBbE55bVA2SVA2dXg1ZUVKbmRmRnFGWXEwTldjTmRQYnV1c3R3ejhrVHlWdmV0YXZ4MkotUVQ3RUJ5Y2RTcXhyZnBmMG5JRmlmV1MwZmpwdzdOLXJzR203?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMHJDOUhxVTlVZFQxOU5ZUHFPSXhIQlRPQS1WOV9JY2VSMkxFdmlHVjhoUUxYeDNnNnVaRUZqdFZNd0QtdVNWRDBUblRfUDA0RXQ2TUdWWWRSM1NYSnVBbDJBbE55bVA2SVA2dXg1ZUVKbmRmRnFGWXEwTldjTmRQYnV1c3R3ejhrVHlWdmV0YXZ4MkotUVQ3RUJ5Y2RTcXhyZnBmMG5JRmlmV1MwZmpwdzdOLXJzR203?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 23:15:20 GMT",
+   "published_at_utc": "2026-12-17T23:15:20Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET"
+   ],
+   "matched_keywords": [
+    "bitcoin"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:588f4accdbcde3f6ae39fd496390d1eef6841e5d6bdc0e3bf09769330a17dd69",
+   "source": {
+    "source_id": "gn_crypto_regulation",
+    "name": "Google News — Crypto regulation & legal",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28Bitcoin%20OR%20crypto%29%20%28regulation%20OR%20SEC%20OR%20CFTC%20OR%20%22court%20ruling%22%20OR%20lawsuit%20OR%20legislation%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMimwFBVV95cUxQdW9qbkRYYjdBdDFubzJXZVpmVGVCNkJSOENFOXFvbWRGc3hpaTlRV2ZrcEFxTndiQ0lhenNFWlF3SUkyNVZnYjBGaVg2RTBSZkdzTVR1VVpOUXhJQk9iNW1rVy1KU19rWXA4ZzBpUzgzbHdvREoxVEFQTVhxTGN2ZHNmdXFLc2phbncwS1gyQjE1SmpIQ21JOGYxdw",
+   "title": "Aave Rallies Toward $100 as SEC Staff Clarifies Crypto Lending Rules - Coinpaper",
+   "summary": null,
+   "publisher": "Coinpaper",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdW9qbkRYYjdBdDFubzJXZVpmVGVCNkJSOENFOXFvbWRGc3hpaTlRV2ZrcEFxTndiQ0lhenNFWlF3SUkyNVZnYjBGaVg2RTBSZkdzTVR1VVpOUXhJQk9iNW1rVy1KU19rWXA4ZzBpUzgzbHdvREoxVEFQTVhxTGN2ZHNmdXFLc2phbncwS1gyQjE1SmpIQ21JOGYxdw?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdW9qbkRYYjdBdDFubzJXZVpmVGVCNkJSOENFOXFvbWRGc3hpaTlRV2ZrcEFxTndiQ0lhenNFWlF3SUkyNVZnYjBGaVg2RTBSZkdzTVR1VVpOUXhJQk9iNW1rVy1KU19rWXA4ZzBpUzgzbHdvREoxVEFQTVhxTGN2ZHNmdXFLc2phbncwS1gyQjE1SmpIQ21JOGYxdw?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 23:14:18 GMT",
+   "published_at_utc": "2026-12-17T23:14:18Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "REGULATION_LEGAL",
+    "CRYPTO_INDUSTRY"
+   ],
+   "matched_keywords": [
+    "sec",
+    "crypto"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:34a62c4c96a0690961ba02b575309c92c903bb82241a5445e3db7bc5c546442a",
+   "source": {
+    "source_id": "gn_btc_breaking",
+    "name": "Google News — Bitcoin developments",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMi6gFBVV95cUxNcTdwMXFKVWlhaHJHZkJEdk1Xc2lKWEcydFNTSlJZMEROT1AwV2dRaHZ3Q0hUdnNqNU5NMU5USmJGTHhLQ1FhSW9HcUUwUlFtZGc5ZVFaRk9UQ2FIR1Jvb2I4cnpEQUcwN3U4SC1sc2lUOHZMZElCNk10NVhVY0tIOWt4Wk5GRE5lMVBqWENXa3BqbTFuT1dpSVBTcUlJdmpmWEpTU0hZbFo4TWJTcWdsd0JxRWMwUFhOU19yelBuRy1EUlduZnFETG1EVHNJLXRQLU9DQnFjN3I0TmNCTi04dk5JdHpQejJ0MFE",
+   "title": "Prediction: Could Bitcoin Fall to $25,000 Before It Reaches $100,000 Again? - The Globe and Mail",
+   "summary": null,
+   "publisher": "The Globe and Mail",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcTdwMXFKVWlhaHJHZkJEdk1Xc2lKWEcydFNTSlJZMEROT1AwV2dRaHZ3Q0hUdnNqNU5NMU5USmJGTHhLQ1FhSW9HcUUwUlFtZGc5ZVFaRk9UQ2FIR1Jvb2I4cnpEQUcwN3U4SC1sc2lUOHZMZElCNk10NVhVY0tIOWt4Wk5GRE5lMVBqWENXa3BqbTFuT1dpSVBTcUlJdmpmWEpTU0hZbFo4TWJTcWdsd0JxRWMwUFhOU19yelBuRy1EUlduZnFETG1EVHNJLXRQLU9DQnFjN3I0TmNCTi04dk5JdHpQejJ0MFE?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcTdwMXFKVWlhaHJHZkJEdk1Xc2lKWEcydFNTSlJZMEROT1AwV2dRaHZ3Q0hUdnNqNU5NMU5USmJGTHhLQ1FhSW9HcUUwUlFtZGc5ZVFaRk9UQ2FIR1Jvb2I4cnpEQUcwN3U4SC1sc2lUOHZMZElCNk10NVhVY0tIOWt4Wk5GRE5lMVBqWENXa3BqbTFuT1dpSVBTcUlJdmpmWEpTU0hZbFo4TWJTcWdsd0JxRWMwUFhOU19yelBuRy1EUlduZnFETG1EVHNJLXRQLU9DQnFjN3I0TmNCTi04dk5JdHpQejJ0MFE?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 23:05:20 GMT",
+   "published_at_utc": "2026-12-17T23:05:20Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET"
+   ],
+   "matched_keywords": [
+    "bitcoin"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:234da67d02385e065bf56824438c0f38c335edbec681b527d0f804f50c39e208",
+   "source": {
+    "source_id": "gn_btc_breaking",
+    "name": "Google News — Bitcoin developments",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMilgFBVV95cUxOM21rbUY0aWZwbEpIMnhBeHdxeS0zMlVVbXVMTHBwTFBpa1FSS055N05JY3h4WGhKbFhsa0xWczBpakplNUhDN3loMlUyWE1QZElZMlNkcGhwNnFXQTB2QlNyMTZldDlKZUN4YmNNX3cyd1JUakkxaXFEVFAtR1hZZUVzNzJ6YjJXWWFVVUtfZlV5VXRGcHc",
+   "title": "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development - Yahoo Finance",
+   "summary": null,
+   "publisher": "Yahoo Finance",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM21rbUY0aWZwbEpIMnhBeHdxeS0zMlVVbXVMTHBwTFBpa1FSS055N05JY3h4WGhKbFhsa0xWczBpakplNUhDN3loMlUyWE1QZElZMlNkcGhwNnFXQTB2QlNyMTZldDlKZUN4YmNNX3cyd1JUakkxaXFEVFAtR1hZZUVzNzJ6YjJXWWFVVUtfZlV5VXRGcHc?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM21rbUY0aWZwbEpIMnhBeHdxeS0zMlVVbXVMTHBwTFBpa1FSS055N05JY3h4WGhKbFhsa0xWczBpakplNUhDN3loMlUyWE1QZElZMlNkcGhwNnFXQTB2QlNyMTZldDlKZUN4YmNNX3cyd1JUakkxaXFEVFAtR1hZZUVzNzJ6YjJXWWFVVUtfZlV5VXRGcHc?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 23:04:06 GMT",
+   "published_at_utc": "2026-12-17T23:04:06Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET",
+    "REGULATION_LEGAL",
+    "CRYPTO_INDUSTRY"
+   ],
+   "matched_keywords": [
+    "bitcoin surges",
+    "bitcoin",
+    "sec",
+    "crypto",
+    "ethereum",
+    "defi"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": "cluster:da6eb1324cbec323",
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:ae5cae9219aec511b2a1d5d949666c3daab52d35c41203878114de0bbc0140b9",
+   "source": {
+    "source_id": "gn_crypto_regulation",
+    "name": "Google News — Crypto regulation & legal",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28Bitcoin%20OR%20crypto%29%20%28regulation%20OR%20SEC%20OR%20CFTC%20OR%20%22court%20ruling%22%20OR%20lawsuit%20OR%20legislation%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMiwgFBVV95cUxNMVVWUm9sUFdjSVJEcFJCd0FBTExGZDAyRDJMcVhjY0VIMV9yZVY4cUxjT3U5TEZjRklsRExtYnRIVHFnb2FqSkdMX3hiR3gyQ2NVYlVfWWdQTEkwZEZqX0hvZVVQWWZLN2tkT2JxSDVVTHdiMm9pMUYyS2R6ekQyaWZYeGdLb3ZtVEk4UWl5VzZSWnBGUHB4MW1wYnJjUUJuQUFqeUJVMnNONVdrR0xzaDRWZnYtaWZWb1ZfV3dSTkhyUQ",
+   "title": "SEC Staff Clarifies Securities Rules for Onchain Lending Pools, but Legal Risks Remain - Bitcoin News",
+   "summary": null,
+   "publisher": "Bitcoin News",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMVVWUm9sUFdjSVJEcFJCd0FBTExGZDAyRDJMcVhjY0VIMV9yZVY4cUxjT3U5TEZjRklsRExtYnRIVHFnb2FqSkdMX3hiR3gyQ2NVYlVfWWdQTEkwZEZqX0hvZVVQWWZLN2tkT2JxSDVVTHdiMm9pMUYyS2R6ekQyaWZYeGdLb3ZtVEk4UWl5VzZSWnBGUHB4MW1wYnJjUUJuQUFqeUJVMnNONVdrR0xzaDRWZnYtaWZWb1ZfV3dSTkhyUQ?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMVVWUm9sUFdjSVJEcFJCd0FBTExGZDAyRDJMcVhjY0VIMV9yZVY4cUxjT3U5TEZjRklsRExtYnRIVHFnb2FqSkdMX3hiR3gyQ2NVYlVfWWdQTEkwZEZqX0hvZVVQWWZLN2tkT2JxSDVVTHdiMm9pMUYyS2R6ekQyaWZYeGdLb3ZtVEk4UWl5VzZSWnBGUHB4MW1wYnJjUUJuQUFqeUJVMnNONVdrR0xzaDRWZnYtaWZWb1ZfV3dSTkhyUQ?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 23:00:12 GMT",
+   "published_at_utc": "2026-12-17T23:00:12Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET",
+    "REGULATION_LEGAL"
+   ],
+   "matched_keywords": [
+    "bitcoin",
+    "sec"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:dc45f5a498ef336d281e0a9b155fe884fac7dbf91195c5cd3a717fa0e31e068f",
+   "source": {
+    "source_id": "gn_stablecoin_liquidity",
+    "name": "Google News — Stablecoins & liquidity",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=stablecoin%20%28depeg%20OR%20redemption%20OR%20reserves%20OR%20issuer%20OR%20%22banking%20access%22%20OR%20liquidity%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMikgFBVV95cUxNajNiOXBjUVZiVTJrbzRDTW1uMlhfMVJxcG9VY1l0eVp0QXVPd045UzNHdGVLeGx3UUdtaVhPZWNObjZOeGt1WnRDZnVLakpVTU5qdGk5cjhRZnplUEI2b2d4WWlOb1hwcDVEejloTVhtRDE2eldGTl9TR3NRTHV2NVVmMDY5Z1g4YWpEUmFBYmR6UQ",
+   "title": "UBS Launches GENIUS Act Stablecoin Reserve Fund for 2027 - OneSafe",
+   "summary": null,
+   "publisher": "OneSafe",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNajNiOXBjUVZiVTJrbzRDTW1uMlhfMVJxcG9VY1l0eVp0QXVPd045UzNHdGVLeGx3UUdtaVhPZWNObjZOeGt1WnRDZnVLakpVTU5qdGk5cjhRZnplUEI2b2d4WWlOb1hwcDVEejloTVhtRDE2eldGTl9TR3NRTHV2NVVmMDY5Z1g4YWpEUmFBYmR6UQ?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNajNiOXBjUVZiVTJrbzRDTW1uMlhfMVJxcG9VY1l0eVp0QXVPd045UzNHdGVLeGx3UUdtaVhPZWNObjZOeGt1WnRDZnVLakpVTU5qdGk5cjhRZnplUEI2b2d4WWlOb1hwcDVEejloTVhtRDE2eldGTl9TR3NRTHV2NVVmMDY5Z1g4YWpEUmFBYmR6UQ?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 22:54:39 GMT",
+   "published_at_utc": "2026-12-17T22:54:39Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "STABLECOIN_LIQUIDITY"
+   ],
+   "matched_keywords": [
+    "stablecoin"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:9edec8a82c8f1ce7051b41c1dd436ae20679b2dd2ff3c9845380c988d55ee529",
+   "source": {
+    "source_id": "gn_btc_breaking",
+    "name": "Google News — Bitcoin developments",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMikgFBVV95cUxNei1SSHU3a1drcTd3ajhrZEI5Mk9BNUE1eDNLakNwcEIxU0NnZFBNRV9BbUZLU19zSzRCNTduSkd6eWRRaWo5emVhSUU5cEZCVmJjb3pZUXdaV0lxNUFnQkF6WkRMb1BaSlMtSTZKMG9mRGQ2Tjh6bjhhWlBuVE04d29Lb0N5ekFndnk4WGhvTXNJQQ",
+   "title": "Bitcoin’s Waystone Proposal Drops the P-521 Tripwire - The Defiant",
+   "summary": null,
+   "publisher": "The Defiant",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNei1SSHU3a1drcTd3ajhrZEI5Mk9BNUE1eDNLakNwcEIxU0NnZFBNRV9BbUZLU19zSzRCNTduSkd6eWRRaWo5emVhSUU5cEZCVmJjb3pZUXdaV0lxNUFnQkF6WkRMb1BaSlMtSTZKMG9mRGQ2Tjh6bjhhWlBuVE04d29Lb0N5ekFndnk4WGhvTXNJQQ?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNei1SSHU3a1drcTd3ajhrZEI5Mk9BNUE1eDNLakNwcEIxU0NnZFBNRV9BbUZLU19zSzRCNTduSkd6eWRRaWo5emVhSUU5cEZCVmJjb3pZUXdaV0lxNUFnQkF6WkRMb1BaSlMtSTZKMG9mRGQ2Tjh6bjhhWlBuVE04d29Lb0N5ekFndnk4WGhvTXNJQQ?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 22:50:02 GMT",
+   "published_at_utc": "2026-12-17T22:50:02Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET"
+   ],
+   "matched_keywords": [
+    "bitcoin"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:40dd9efcc00a84cec20bada273f4bbebb0f0351f3cd1c833e5a9d5167b60c01a",
+   "source": {
+    "source_id": "gn_macro_fed",
+    "name": "Google News — Fed, rates & macro",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%22Federal%20Reserve%22%20OR%20FOMC%20OR%20%22interest%20rates%22%20OR%20inflation%20OR%20%22jobs%20report%22%20OR%20%22Treasury%20yields%22%20OR%20%22dollar%20liquidity%22&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMisAFBVV95cUxNdmtYa0QtYWFWZ2M0aUxCOVJ5TmNLY2xxR2tNcXlkbUFwLWcwZ2lnV3laOGl1NmtVUFNYM1kzbEZfN1Y2Q09ISEJJT1haQklIS0tKa3VmV2MyXzkyanVSRlM5LS16QnhPT1FMTDliN2hWR0JfYUNCZkdtLVMwVEVvNHI0V0RJbHFoQnFLaVJpbEx4OUZWOGh4RmkwRkdEUHROZFVRNWpLZ1E3SG5IZTVPVA",
+   "title": "ECB raises its inflation forecast more than its rates, and Euro gains - FXStreet",
+   "summary": null,
+   "publisher": "FXStreet",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdmtYa0QtYWFWZ2M0aUxCOVJ5TmNLY2xxR2tNcXlkbUFwLWcwZ2lnV3laOGl1NmtVUFNYM1kzbEZfN1Y2Q09ISEJJT1haQklIS0tKa3VmV2MyXzkyanVSRlM5LS16QnhPT1FMTDliN2hWR0JfYUNCZkdtLVMwVEVvNHI0V0RJbHFoQnFLaVJpbEx4OUZWOGh4RmkwRkdEUHROZFVRNWpLZ1E3SG5IZTVPVA?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdmtYa0QtYWFWZ2M0aUxCOVJ5TmNLY2xxR2tNcXlkbUFwLWcwZ2lnV3laOGl1NmtVUFNYM1kzbEZfN1Y2Q09ISEJJT1haQklIS0tKa3VmV2MyXzkyanVSRlM5LS16QnhPT1FMTDliN2hWR0JfYUNCZkdtLVMwVEVvNHI0V0RJbHFoQnFLaVJpbEx4OUZWOGh4RmkwRkdEUHROZFVRNWpLZ1E3SG5IZTVPVA?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 22:45:00 GMT",
+   "published_at_utc": "2026-12-17T22:45:00Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "MACRO_DATA_RELEASE"
+   ],
+   "matched_keywords": [
+    "inflation"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:b00f4738a0d00c29f8bbe4ae3191bb34c5298ff8d5d38b7165e05f57b3e54bae",
+   "source": {
+    "source_id": "gn_btc_breaking",
+    "name": "Google News — Bitcoin developments",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMi1gFBVV95cUxNcjJHTGpwanJ4eGpUU2hKYk56Yk9ZQ2lwQ090X19FalM2QXo1WkN6S0Q2bExlVVhPWm1WNHhrTWJZeG15SklIZFFadlRORTlGSElseFpzX1o5eXZiNkZqT3VJSXdOUXVPMjNBTDhYck44a2JNZnZwZWxxQ0p5UlJLSlFyUzl0ZFZJVVRPN1VaakhSUV9iRmptUnVsbUJUQ05GcXh1T3k1SWhBbHNtY2Z2WDBtT0ViTTFSUUFibDF0R2NrZndKTmswQTdOeTVGc0NvZWxzOXFn",
+   "title": "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development - The Motley Fool",
+   "summary": null,
+   "publisher": "The Motley Fool",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcjJHTGpwanJ4eGpUU2hKYk56Yk9ZQ2lwQ090X19FalM2QXo1WkN6S0Q2bExlVVhPWm1WNHhrTWJZeG15SklIZFFadlRORTlGSElseFpzX1o5eXZiNkZqT3VJSXdOUXVPMjNBTDhYck44a2JNZnZwZWxxQ0p5UlJLSlFyUzl0ZFZJVVRPN1VaakhSUV9iRmptUnVsbUJUQ05GcXh1T3k1SWhBbHNtY2Z2WDBtT0ViTTFSUUFibDF0R2NrZndKTmswQTdOeTVGc0NvZWxzOXFn?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcjJHTGpwanJ4eGpUU2hKYk56Yk9ZQ2lwQ090X19FalM2QXo1WkN6S0Q2bExlVVhPWm1WNHhrTWJZeG15SklIZFFadlRORTlGSElseFpzX1o5eXZiNkZqT3VJSXdOUXVPMjNBTDhYck44a2JNZnZwZWxxQ0p5UlJLSlFyUzl0ZFZJVVRPN1VaakhSUV9iRmptUnVsbUJUQ05GcXh1T3k1SWhBbHNtY2Z2WDBtT0ViTTFSUUFibDF0R2NrZndKTmswQTdOeTVGc0NvZWxzOXFn?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 22:44:06 GMT",
+   "published_at_utc": "2026-12-17T22:44:06Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET",
+    "REGULATION_LEGAL",
+    "CRYPTO_INDUSTRY"
+   ],
+   "matched_keywords": [
+    "bitcoin surges",
+    "bitcoin",
+    "sec",
+    "crypto",
+    "ethereum",
+    "defi"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": "cluster:da6eb1324cbec323",
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:33c439b10ca89790f53d8eaa0f0638999c34333b3350ac45c27569ee5f4e3f88",
+   "source": {
+    "source_id": "gn_btc_breaking",
+    "name": "Google News — Bitcoin developments",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMirgFBVV95cUxQVHRKc2Nrc0ZNLWlacW14UUR0dHpGRS1zdm91V0txb3laS2F1bk00TjdQMWtHZ0R3a2puVlF5ak1mWmRqMHU5Q1Z2ZXZmY0ZVM0FsY0dvVy1XXzl2VWU4ckVjb0xlSjBqMnlpNU8tNUdubGlSS0dOQ0w3ZFNDZGhsYnNMeWtldlM3MzktSm9YLXZZSVlKZ3pQeW94N2pjbEFGVTZSc084ZnZVVnhvZFE",
+   "title": "Daniel Holbrook: Why Distressed Real Estate Capital Could Flow Into Bitcoin - Bitcoin Magazine",
+   "summary": null,
+   "publisher": "Bitcoin Magazine",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVHRKc2Nrc0ZNLWlacW14UUR0dHpGRS1zdm91V0txb3laS2F1bk00TjdQMWtHZ0R3a2puVlF5ak1mWmRqMHU5Q1Z2ZXZmY0ZVM0FsY0dvVy1XXzl2VWU4ckVjb0xlSjBqMnlpNU8tNUdubGlSS0dOQ0w3ZFNDZGhsYnNMeWtldlM3MzktSm9YLXZZSVlKZ3pQeW94N2pjbEFGVTZSc084ZnZVVnhvZFE?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVHRKc2Nrc0ZNLWlacW14UUR0dHpGRS1zdm91V0txb3laS2F1bk00TjdQMWtHZ0R3a2puVlF5ak1mWmRqMHU5Q1Z2ZXZmY0ZVM0FsY0dvVy1XXzl2VWU4ckVjb0xlSjBqMnlpNU8tNUdubGlSS0dOQ0w3ZFNDZGhsYnNMeWtldlM3MzktSm9YLXZZSVlKZ3pQeW94N2pjbEFGVTZSc084ZnZVVnhvZFE?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 22:27:14 GMT",
+   "published_at_utc": "2026-12-17T22:27:14Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET"
+   ],
+   "matched_keywords": [
+    "bitcoin"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:a24ebbe4c382f005fcb8d595285de5c97528a90d9d27743f63a5b203be4ea1f6",
+   "source": {
+    "source_id": "gn_macro_fed",
+    "name": "Google News — Fed, rates & macro",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%22Federal%20Reserve%22%20OR%20FOMC%20OR%20%22interest%20rates%22%20OR%20inflation%20OR%20%22jobs%20report%22%20OR%20%22Treasury%20yields%22%20OR%20%22dollar%20liquidity%22&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMiswFBVV95cUxOWnA5aGUyVTQ3S05sOGNwaE9ocEk0WWhtcmlVYmtQTnl5M0ZsZW9HVnpnXy1NUkFYaHhhMVV0Z2RmdXUtUmZ1N09TQjluejExeFFWY3U2dFRicXMwWkRROFY1MUMwZ1FOVTVGdHh4TmVJUTVEQ2NtMXlDTGhHZ3RfRktUVkpvX0RhZm1GdFBHYjBIX1Mwdl9oY0FUNHJ4ckVjNlY5TjZ6Q0lwN09GdzhoRFhmOA",
+   "title": "Federal Reserve Proposes Automatic Indexing for Banking Regulation Thresholds - FF News",
+   "summary": null,
+   "publisher": "FF News",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWnA5aGUyVTQ3S05sOGNwaE9ocEk0WWhtcmlVYmtQTnl5M0ZsZW9HVnpnXy1NUkFYaHhhMVV0Z2RmdXUtUmZ1N09TQjluejExeFFWY3U2dFRicXMwWkRROFY1MUMwZ1FOVTVGdHh4TmVJUTVEQ2NtMXlDTGhHZ3RfRktUVkpvX0RhZm1GdFBHYjBIX1Mwdl9oY0FUNHJ4ckVjNlY5TjZ6Q0lwN09GdzhoRFhmOA?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWnA5aGUyVTQ3S05sOGNwaE9ocEk0WWhtcmlVYmtQTnl5M0ZsZW9HVnpnXy1NUkFYaHhhMVV0Z2RmdXUtUmZ1N09TQjluejExeFFWY3U2dFRicXMwWkRROFY1MUMwZ1FOVTVGdHh4TmVJUTVEQ2NtMXlDTGhHZ3RfRktUVkpvX0RhZm1GdFBHYjBIX1Mwdl9oY0FUNHJ4ckVjNlY5TjZ6Q0lwN09GdzhoRFhmOA?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 22:21:45 GMT",
+   "published_at_utc": "2026-12-17T22:21:45Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "MACRO_POLICY",
+    "REGULATION_LEGAL"
+   ],
+   "matched_keywords": [
+    "federal reserve",
+    "regulation"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:a0baabae72c98ff7ad73905b006156c66bec3662b6f49ecc92b74f32284a6ff3",
+   "source": {
+    "source_id": "gn_btc_breaking",
+    "name": "Google News — Bitcoin developments",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMiigFBVV95cUxQdGR4RWVWYkFQSWJTeC1zd09CbHdYTVozaXpsbEQtYWVVeF83ekpOemlSblhOV19kSjQxWDgwazJoV25jZWRKVVNGRHBWLTBlUjZKWkZNbHd4YVpib3ZlZmxpUmczRjFmUHZobTlzcW5iSjJzY2FMaERnTVMxMGt1R3QwR2J0dTNTUFE",
+   "title": "Bitcoin scams cost 2 victims $18,000, prompting warning from Westmoreland County authorities - CBS News",
+   "summary": null,
+   "publisher": "CBS News",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdGR4RWVWYkFQSWJTeC1zd09CbHdYTVozaXpsbEQtYWVVeF83ekpOemlSblhOV19kSjQxWDgwazJoV25jZWRKVVNGRHBWLTBlUjZKWkZNbHd4YVpib3ZlZmxpUmczRjFmUHZobTlzcW5iSjJzY2FMaERnTVMxMGt1R3QwR2J0dTNTUFE?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdGR4RWVWYkFQSWJTeC1zd09CbHdYTVozaXpsbEQtYWVVeF83ekpOemlSblhOV19kSjQxWDgwazJoV25jZWRKVVNGRHBWLTBlUjZKWkZNbHd4YVpib3ZlZmxpUmczRjFmUHZobTlzcW5iSjJzY2FMaERnTVMxMGt1R3QwR2J0dTNTUFE?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 22:19:47 GMT",
+   "published_at_utc": "2026-12-17T22:19:47Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET"
+   ],
+   "matched_keywords": [
+    "bitcoin"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:63ef6ff78234f7633d63fe0a95007e78a1cf0117e54d191ba7f53d8c1699dbeb",
+   "source": {
+    "source_id": "gn_crypto_exchange_risk",
+    "name": "Google News — Crypto exchange risk",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=crypto%20exchange%20%28insolvency%20OR%20bankruptcy%20OR%20%22withdrawals%20suspended%22%20OR%20hack%20OR%20exploit%20OR%20%22proof%20of%20reserves%22%20OR%20outage%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMiWkFVX3lxTE5xeHZsV3ZfX3dfOFVOZ3ZMUlZFTmhYb1gyQ3JENE9waGNkZ0FoTWVXS2tJU0VHZlpueDBXWGkwYUhWUkFQWi1TaEVwckx4LW1JdUp4N3AyUm1aZw",
+   "title": "Mercado Bitcoin reopens crypto withdrawals 45 days after November hack - Cryptonews.net",
+   "summary": null,
+   "publisher": "Cryptonews.net",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xeHZsV3ZfX3dfOFVOZ3ZMUlZFTmhYb1gyQ3JENE9waGNkZ0FoTWVXS2tJU0VHZlpueDBXWGkwYUhWUkFQWi1TaEVwckx4LW1JdUp4N3AyUm1aZw?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xeHZsV3ZfX3dfOFVOZ3ZMUlZFTmhYb1gyQ3JENE9waGNkZ0FoTWVXS2tJU0VHZlpueDBXWGkwYUhWUkFQWi1TaEVwckx4LW1JdUp4N3AyUm1aZw?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 22:18:29 GMT",
+   "published_at_utc": "2026-12-17T22:18:29Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET",
+    "EXCHANGE_COUNTERPARTY",
+    "CUSTODY_CYBERSECURITY",
+    "CRYPTO_INDUSTRY"
+   ],
+   "matched_keywords": [
+    "bitcoin",
+    "withdrawals",
+    "hack",
+    "crypto"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": "cluster:6c1da00afda9ba5c",
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:68b882b558a2ec25c96b52b3212edb46844ccd6d01217fec50fe2232bbcb16ad",
+   "source": {
+    "source_id": "gn_macro_fed",
+    "name": "Google News — Fed, rates & macro",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%22Federal%20Reserve%22%20OR%20FOMC%20OR%20%22interest%20rates%22%20OR%20inflation%20OR%20%22jobs%20report%22%20OR%20%22Treasury%20yields%22%20OR%20%22dollar%20liquidity%22&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMisgFBVV95cUxQZTZfa09xSGVHWWYtLUppb3hFT3MtczFzX1U5VW9HYno0RGZ1NlZHQ3FZV2d0TU1RbmZOVjZabVBlX29oa045d010ZUk2RWtKVWZpc3R6UlZua1l4Q3ZPN0tCTGJlSUViQzVhd2JzdzcyWHhpeUdxTkpSZGJmYWhHSjhBcmxfM3VSZmVDLWttZGhrRHNOeTBRNzhYQk9rckJGZHozaU5iVDI4UFFRS1d6V2ZB",
+   "title": "2027 Economic Forecast: GDP Growth, Interest Rates And Recession Odds - Forbes",
+   "summary": null,
+   "publisher": "Forbes",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZTZfa09xSGVHWWYtLUppb3hFT3MtczFzX1U5VW9HYno0RGZ1NlZHQ3FZV2d0TU1RbmZOVjZabVBlX29oa045d010ZUk2RWtKVWZpc3R6UlZua1l4Q3ZPN0tCTGJlSUViQzVhd2JzdzcyWHhpeUdxTkpSZGJmYWhHSjhBcmxfM3VSZmVDLWttZGhrRHNOeTBRNzhYQk9rckJGZHozaU5iVDI4UFFRS1d6V2ZB?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZTZfa09xSGVHWWYtLUppb3hFT3MtczFzX1U5VW9HYno0RGZ1NlZHQ3FZV2d0TU1RbmZOVjZabVBlX29oa045d010ZUk2RWtKVWZpc3R6UlZua1l4Q3ZPN0tCTGJlSUViQzVhd2JzdzcyWHhpeUdxTkpSZGJmYWhHSjhBcmxfM3VSZmVDLWttZGhrRHNOeTBRNzhYQk9rckJGZHozaU5iVDI4UFFRS1d6V2ZB?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 22:11:29 GMT",
+   "published_at_utc": "2026-12-17T22:11:29Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "MACRO_POLICY",
+    "MACRO_DATA_RELEASE",
+    "GEOPOLITICAL_SYSTEMIC"
+   ],
+   "matched_keywords": [
+    "interest rates",
+    "gdp",
+    "recession"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:0ec113a016e33703a524589b686fabcf8db5c8c51bd11c8bc7ce4ddd84aaaaaa",
+   "source": {
+    "source_id": "gn_btc_breaking",
+    "name": "Google News — Bitcoin developments",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMinAFBVV95cUxQRTVsVDRYVm9LcHJvc1oxdjE0SkxjSGRuY2dDanBOc0l2cGYwQWtMZjVYU0I3OHhUblBQMzBQNlFyMFF4SEVidTFXdm9GMk9aSDZFLXE5NVRDRVBnbVNFOWRlLXR4T0pNRHRYN0VNU2xNRUxJWjlRNVhTZ213ckgxVThIMXN2akVBZGg3Uy1uMGctNFU3NWd4UlVkbFM",
+   "title": "2 scammed of $18K in Westmoreland bitcoin scheme - TribLIVE.com",
+   "summary": null,
+   "publisher": "TribLIVE.com",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRTVsVDRYVm9LcHJvc1oxdjE0SkxjSGRuY2dDanBOc0l2cGYwQWtMZjVYU0I3OHhUblBQMzBQNlFyMFF4SEVidTFXdm9GMk9aSDZFLXE5NVRDRVBnbVNFOWRlLXR4T0pNRHRYN0VNU2xNRUxJWjlRNVhTZ213ckgxVThIMXN2akVBZGg3Uy1uMGctNFU3NWd4UlVkbFM?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRTVsVDRYVm9LcHJvc1oxdjE0SkxjSGRuY2dDanBOc0l2cGYwQWtMZjVYU0I3OHhUblBQMzBQNlFyMFF4SEVidTFXdm9GMk9aSDZFLXE5NVRDRVBnbVNFOWRlLXR4T0pNRHRYN0VNU2xNRUxJWjlRNVhTZ213ckgxVThIMXN2akVBZGg3Uy1uMGctNFU3NWd4UlVkbFM?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 21:58:39 GMT",
+   "published_at_utc": "2026-12-17T21:58:39Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET"
+   ],
+   "matched_keywords": [
+    "bitcoin"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:b8fbb855cc36888edb9dc8c5aac21b0a6b9e89ef60124fb05aaf674ce0fba239",
+   "source": {
+    "source_id": "gn_macro_fed",
+    "name": "Google News — Fed, rates & macro",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%22Federal%20Reserve%22%20OR%20FOMC%20OR%20%22interest%20rates%22%20OR%20inflation%20OR%20%22jobs%20report%22%20OR%20%22Treasury%20yields%22%20OR%20%22dollar%20liquidity%22&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMiqgFBVV95cUxPTUhQWWJXdVlRZGxMZ2lNTEFIOFNBYVo1N1NtZzc0akcwcVNaLXZhaGY5VVJjU3JrMzJad1lJMG5aZXZzU055MjhhaTNWbHF4WXlhSkxZdHlCQ2hrWUd4d3VyQThkTFZXdnl0emFoMjA1ZXR5SWU3TnMzVzdJdnN5Z2UxaExLcjV4OUdIQTFBVGpWaXEwa3E3b2t6Rk5oRGVNcG9aTUJnbmJJdw",
+   "title": "Micron Technology's memory margins are your inflation headache - Constellation Research",
+   "summary": null,
+   "publisher": "Constellation Research",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTUhQWWJXdVlRZGxMZ2lNTEFIOFNBYVo1N1NtZzc0akcwcVNaLXZhaGY5VVJjU3JrMzJad1lJMG5aZXZzU055MjhhaTNWbHF4WXlhSkxZdHlCQ2hrWUd4d3VyQThkTFZXdnl0emFoMjA1ZXR5SWU3TnMzVzdJdnN5Z2UxaExLcjV4OUdIQTFBVGpWaXEwa3E3b2t6Rk5oRGVNcG9aTUJnbmJJdw?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTUhQWWJXdVlRZGxMZ2lNTEFIOFNBYVo1N1NtZzc0akcwcVNaLXZhaGY5VVJjU3JrMzJad1lJMG5aZXZzU055MjhhaTNWbHF4WXlhSkxZdHlCQ2hrWUd4d3VyQThkTFZXdnl0emFoMjA1ZXR5SWU3TnMzVzdJdnN5Z2UxaExLcjV4OUdIQTFBVGpWaXEwa3E3b2t6Rk5oRGVNcG9aTUJnbmJJdw?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 21:53:38 GMT",
+   "published_at_utc": "2026-12-17T21:53:38Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "MACRO_DATA_RELEASE"
+   ],
+   "matched_keywords": [
+    "inflation"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:38e9b350c17795fe71494e410d00df32aa1922278a92e7dfe24a54c122612a31",
+   "source": {
+    "source_id": "gn_crypto_regulation",
+    "name": "Google News — Crypto regulation & legal",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28Bitcoin%20OR%20crypto%29%20%28regulation%20OR%20SEC%20OR%20CFTC%20OR%20%22court%20ruling%22%20OR%20lawsuit%20OR%20legislation%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMimgFBVV95cUxQQ09YNnZKMkpvOWZndl9KclVVbmJWenRLVkNoRnRGQ0VsZ0FaX2dIanFZazc5aTd4SHVRd1NwRzZTWkNkVzl3WlFFemVBNG5yQ3VQSGpsOFQtanFmSmk3NnUweXhIbnFVaVdMbFpTTDBmZ05velk5UzR6RUxCRFBGTUEySVFFYktkcUtvSENIN1JKY013dXpJcTJB",
+   "title": "SEC Proposes Crypto Framework for Broker-Dealers - Forvis Mazars US",
+   "summary": null,
+   "publisher": "Forvis Mazars US",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ09YNnZKMkpvOWZndl9KclVVbmJWenRLVkNoRnRGQ0VsZ0FaX2dIanFZazc5aTd4SHVRd1NwRzZTWkNkVzl3WlFFemVBNG5yQ3VQSGpsOFQtanFmSmk3NnUweXhIbnFVaVdMbFpTTDBmZ05velk5UzR6RUxCRFBGTUEySVFFYktkcUtvSENIN1JKY013dXpJcTJB?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ09YNnZKMkpvOWZndl9KclVVbmJWenRLVkNoRnRGQ0VsZ0FaX2dIanFZazc5aTd4SHVRd1NwRzZTWkNkVzl3WlFFemVBNG5yQ3VQSGpsOFQtanFmSmk3NnUweXhIbnFVaVdMbFpTTDBmZ05velk5UzR6RUxCRFBGTUEySVFFYktkcUtvSENIN1JKY013dXpJcTJB?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 21:50:31 GMT",
+   "published_at_utc": "2026-12-17T21:50:31Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "REGULATION_LEGAL",
+    "CRYPTO_INDUSTRY"
+   ],
+   "matched_keywords": [
+    "sec",
+    "crypto"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:afc958db2db7b730b87f2fdacba9e97e0f4b0ea5168d159f39b80de65d9ada17",
+   "source": {
+    "source_id": "coindesk_all",
+    "name": "CoinDesk",
+    "tier": "T2",
+    "type": "PUBLISHER_RSS",
+    "feed_url": "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml"
+   },
+   "source_item_id": "1ad6b032-2184-4620-97cf-e52f01f2b220",
+   "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
+   "summary": null,
+   "publisher": "CoinDesk",
+   "author": "Nikhilesh De",
+   "original_url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
+   "canonical_url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
+   "published_at_raw": "Thu, 17 Dec 2026 21:47:02 +0000",
+   "published_at_utc": "2026-12-17T21:47:02Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [
+    "Policy",
+    "News"
+   ],
+   "category_candidates": [
+    "GENERAL_UNCLASSIFIED"
+   ],
+   "matched_keywords": [],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:4c65d890e327218b73fe6d8007c80232b0e2974d7e8258f4b7e577b0401d0564",
+   "source": {
+    "source_id": "gn_btc_breaking",
+    "name": "Google News — Bitcoin developments",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMifkFVX3lxTE11c1NlSEZYUUF1Yjd6MENMOEs2UjR4Z21QSnNZdGNTVEZ5WmNxRWZBdjg3U1p0ZjlSa1puMjR1Q2dWMW9CUWNIVVh4RU5yOTMzVEFkbExnTTRYal9sU0FxMm5CQUd3RDRzeHEyaXF3R2gyU0F6LWp1aW1jcXNwZw",
+   "title": "Bitcoin Surges as Wider Crypto Market Bounces -- 2nd Update - Moomoo",
+   "summary": null,
+   "publisher": "Moomoo",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11c1NlSEZYUUF1Yjd6MENMOEs2UjR4Z21QSnNZdGNTVEZ5WmNxRWZBdjg3U1p0ZjlSa1puMjR1Q2dWMW9CUWNIVVh4RU5yOTMzVEFkbExnTTRYal9sU0FxMm5CQUd3RDRzeHEyaXF3R2gyU0F6LWp1aW1jcXNwZw?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11c1NlSEZYUUF1Yjd6MENMOEs2UjR4Z21QSnNZdGNTVEZ5WmNxRWZBdjg3U1p0ZjlSa1puMjR1Q2dWMW9CUWNIVVh4RU5yOTMzVEFkbExnTTRYal9sU0FxMm5CQUd3RDRzeHEyaXF3R2gyU0F6LWp1aW1jcXNwZw?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 21:42:17 GMT",
+   "published_at_utc": "2026-12-17T21:42:17Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET",
+    "CRYPTO_INDUSTRY"
+   ],
+   "matched_keywords": [
+    "bitcoin surges",
+    "bitcoin",
+    "crypto"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:2da2cb8cef2c88a1e6c1ac2947698708e880c2ad421c690aaa3de4a9378e5f1e",
+   "source": {
+    "source_id": "gn_macro_fed",
+    "name": "Google News — Fed, rates & macro",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%22Federal%20Reserve%22%20OR%20FOMC%20OR%20%22interest%20rates%22%20OR%20inflation%20OR%20%22jobs%20report%22%20OR%20%22Treasury%20yields%22%20OR%20%22dollar%20liquidity%22&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMiqAFBVV95cUxOdEo3WnRQbWszenlEOGR4WU5Da0ZoR1pBSlpteTVud094NVRRTVZRQVY2aEk0Nnl3UGFzSFo0cmtpWmw4a2tuTm1qcld3eUI0N1NDbDRjY1RxQ3F0eloxek9NWUhuMVIzaXFucGZlWXFmZW5JaWhhYThtWDVPMnBvcjdQbWtQS211UGlWRU41T0xYUm9melg4MnU0cHpNRHR0N0w2M0hwQ2g",
+   "title": "Inflation is pumping up asset prices and corporate profits - FXStreet",
+   "summary": null,
+   "publisher": "FXStreet",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdEo3WnRQbWszenlEOGR4WU5Da0ZoR1pBSlpteTVud094NVRRTVZRQVY2aEk0Nnl3UGFzSFo0cmtpWmw4a2tuTm1qcld3eUI0N1NDbDRjY1RxQ3F0eloxek9NWUhuMVIzaXFucGZlWXFmZW5JaWhhYThtWDVPMnBvcjdQbWtQS211UGlWRU41T0xYUm9melg4MnU0cHpNRHR0N0w2M0hwQ2g?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdEo3WnRQbWszenlEOGR4WU5Da0ZoR1pBSlpteTVud094NVRRTVZRQVY2aEk0Nnl3UGFzSFo0cmtpWmw4a2tuTm1qcld3eUI0N1NDbDRjY1RxQ3F0eloxek9NWUhuMVIzaXFucGZlWXFmZW5JaWhhYThtWDVPMnBvcjdQbWtQS211UGlWRU41T0xYUm9melg4MnU0cHpNRHR0N0w2M0hwQ2g?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 21:31:20 GMT",
+   "published_at_utc": "2026-12-17T21:31:20Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "MACRO_DATA_RELEASE"
+   ],
+   "matched_keywords": [
+    "inflation"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:1954dce1c2eeeddefb03d3d9f103f2375d9cbff560e6aa91ff3a5ccf3f2fab0f",
+   "source": {
+    "source_id": "gn_crypto_regulation",
+    "name": "Google News — Crypto regulation & legal",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28Bitcoin%20OR%20crypto%29%20%28regulation%20OR%20SEC%20OR%20CFTC%20OR%20%22court%20ruling%22%20OR%20lawsuit%20OR%20legislation%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMirAFBVV95cUxPRjhnaU53OWdIRDhvdVlOMUFUQUNWVGVRNVBhVXkzOWk4VkJOM09YQWdwdnhMYTFmSGhiNmJ2WHlBRTNRM3Azb3A3NHQzWF9WX1FmNWg1Wnl6ZFI4NUd4b01jN0tUMGw2cGsyczlab3FiR2dOWU1QN3A0d2RyeGZCVExHNGFkMlJfcTNxcTZIaEljVWFOeVRDTU5yWk5CWHpOaURhUXZMNVFETmo2",
+   "title": "SEC proposal gives Wall Street a $980,000 reason to favor one stablecoin over another - CryptoSlate",
+   "summary": null,
+   "publisher": "CryptoSlate",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRjhnaU53OWdIRDhvdVlOMUFUQUNWVGVRNVBhVXkzOWk4VkJOM09YQWdwdnhMYTFmSGhiNmJ2WHlBRTNRM3Azb3A3NHQzWF9WX1FmNWg1Wnl6ZFI4NUd4b01jN0tUMGw2cGsyczlab3FiR2dOWU1QN3A0d2RyeGZCVExHNGFkMlJfcTNxcTZIaEljVWFOeVRDTU5yWk5CWHpOaURhUXZMNVFETmo2?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRjhnaU53OWdIRDhvdVlOMUFUQUNWVGVRNVBhVXkzOWk4VkJOM09YQWdwdnhMYTFmSGhiNmJ2WHlBRTNRM3Azb3A3NHQzWF9WX1FmNWg1Wnl6ZFI4NUd4b01jN0tUMGw2cGsyczlab3FiR2dOWU1QN3A0d2RyeGZCVExHNGFkMlJfcTNxcTZIaEljVWFOeVRDTU5yWk5CWHpOaURhUXZMNVFETmo2?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 21:30:02 GMT",
+   "published_at_utc": "2026-12-17T21:30:02Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "REGULATION_LEGAL",
+    "STABLECOIN_LIQUIDITY"
+   ],
+   "matched_keywords": [
+    "sec",
+    "stablecoin"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:3527d6d205d591e249b56691c32251d1e865d93fdb313c5cd091125497e157ae",
+   "source": {
+    "source_id": "gn_btc_etf_institutional",
+    "name": "Google News — Bitcoin ETF & institutional",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%22Bitcoin%20ETF%22%20OR%20%22spot%20Bitcoin%20ETF%22%20OR%20%22institutional%20Bitcoin%22%20OR%20%22Bitcoin%20ETF%20inflows%22%20OR%20%22Bitcoin%20ETF%20outflows%22&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMizAFBVV95cUxPZ05qRHlvc0ppcDFFM1JjNFJMUUlvRGN0ZUw0dGxZX0JEelhrSVBpdTJFaEQ1V0ZVYmVncV9GdVZUZkFjbTdUMlNGaFRPSmNZR3czU2wxemRrQVAtaUhSUHdpZmFGR29iN21KbUdfU1NxRDZpSHdZOUJybWNtNUhlejRQSmc1QUFFbHBVeXFyd0V0OW9MOUtrcWprdFpGeFNaaHZwZkRZVXBuWE5fMGFrbGJYNVoxRzJMal9tV19ZZURIU2M1Y1A2ckRlX18",
+   "title": "IBIT Price Forecast — IBIT ($24.76) $28.57 Upside Target on Bitcoin ETF Outflows Hitting $1.06B in Five Days - TradingNEWS",
+   "summary": null,
+   "publisher": "TradingNEWS",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ05qRHlvc0ppcDFFM1JjNFJMUUlvRGN0ZUw0dGxZX0JEelhrSVBpdTJFaEQ1V0ZVYmVncV9GdVZUZkFjbTdUMlNGaFRPSmNZR3czU2wxemRrQVAtaUhSUHdpZmFGR29iN21KbUdfU1NxRDZpSHdZOUJybWNtNUhlejRQSmc1QUFFbHBVeXFyd0V0OW9MOUtrcWprdFpGeFNaaHZwZkRZVXBuWE5fMGFrbGJYNVoxRzJMal9tV19ZZURIU2M1Y1A2ckRlX18?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ05qRHlvc0ppcDFFM1JjNFJMUUlvRGN0ZUw0dGxZX0JEelhrSVBpdTJFaEQ1V0ZVYmVncV9GdVZUZkFjbTdUMlNGaFRPSmNZR3czU2wxemRrQVAtaUhSUHdpZmFGR29iN21KbUdfU1NxRDZpSHdZOUJybWNtNUhlejRQSmc1QUFFbHBVeXFyd0V0OW9MOUtrcWprdFpGeFNaaHZwZkRZVXBuWE5fMGFrbGJYNVoxRzJMal9tV19ZZURIU2M1Y1A2ckRlX18?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 21:29:29 GMT",
+   "published_at_utc": "2026-12-17T21:29:29Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET",
+    "ETF_INSTITUTIONAL"
+   ],
+   "matched_keywords": [
+    "bitcoin",
+    "etf",
+    "outflows"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:1b888b5ae5e2a9ac1d13fd40e9f2d185cdb76336a426eb094b20e9e6a81ed209",
+   "source": {
+    "source_id": "gn_macro_fed",
+    "name": "Google News — Fed, rates & macro",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%22Federal%20Reserve%22%20OR%20FOMC%20OR%20%22interest%20rates%22%20OR%20inflation%20OR%20%22jobs%20report%22%20OR%20%22Treasury%20yields%22%20OR%20%22dollar%20liquidity%22&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMitwFBVV95cUxOcGdvWmxnYWw2YTFWVVdWdXpKUzdvSWtnYWgwcTBURzZiZmxlWno4ODBNOHNPaHZSRDBScDBVb2o2cldjem5rMUlkVmlrSnEyWExVRXpQX0dJb0JYRjZqYmstbFZYc3U5SHg4cDYzQzdoTXp1cHlOaW0wWGFvN1dyVFNGalVsdzNEQWRuTk5ZZ3Q3QUJRYkhzZWwyYXl3YXhBcV9mcGRVRU5wR2F3VjZkQlFnaWNZZWs",
+   "title": "Fed rate hike leaves inflation and interest rate questions unresolved - FXStreet",
+   "summary": null,
+   "publisher": "FXStreet",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcGdvWmxnYWw2YTFWVVdWdXpKUzdvSWtnYWgwcTBURzZiZmxlWno4ODBNOHNPaHZSRDBScDBVb2o2cldjem5rMUlkVmlrSnEyWExVRXpQX0dJb0JYRjZqYmstbFZYc3U5SHg4cDYzQzdoTXp1cHlOaW0wWGFvN1dyVFNGalVsdzNEQWRuTk5ZZ3Q3QUJRYkhzZWwyYXl3YXhBcV9mcGRVRU5wR2F3VjZkQlFnaWNZZWs?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcGdvWmxnYWw2YTFWVVdWdXpKUzdvSWtnYWgwcTBURzZiZmxlWno4ODBNOHNPaHZSRDBScDBVb2o2cldjem5rMUlkVmlrSnEyWExVRXpQX0dJb0JYRjZqYmstbFZYc3U5SHg4cDYzQzdoTXp1cHlOaW0wWGFvN1dyVFNGalVsdzNEQWRuTk5ZZ3Q3QUJRYkhzZWwyYXl3YXhBcV9mcGRVRU5wR2F3VjZkQlFnaWNZZWs?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 21:28:09 GMT",
+   "published_at_utc": "2026-12-17T21:28:09Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "MACRO_POLICY",
+    "MACRO_DATA_RELEASE"
+   ],
+   "matched_keywords": [
+    "fed",
+    "interest rate",
+    "rate hike",
+    "inflation"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:59712f31d0c2b34db329c44f2271a933def345b6fc9ef20fa700b1711ba3af44",
+   "source": {
+    "source_id": "gn_btc_breaking",
+    "name": "Google News — Bitcoin developments",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMiowFBVV95cUxQM3Y5N1NOeVJvRkhLaFdRcDdkSnVmTG9UMWV1QW9jOGFQWTZUdDRZejlYc1RwTUpuQVMybjNzbTBrd2N1Tl8tRmR6bllBbXpxbllaVTRiSXdvYnB1V0t0ZU5ycU9wV0tXSExtNk9KX3l1NmhKMklnX0c4TkdLa3dQbGpTaTBDc0JvZnVINzluUjBDY0dzc3FHelFZckdqNEFSMDVN",
+   "title": "Bitcoin climbs back above $46,000 as Ethereum surges over 10% - Anadolu Ajansı",
+   "summary": null,
+   "publisher": "Anadolu Ajansı",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM3Y5N1NOeVJvRkhLaFdRcDdkSnVmTG9UMWV1QW9jOGFQWTZUdDRZejlYc1RwTUpuQVMybjNzbTBrd2N1Tl8tRmR6bllBbXpxbllaVTRiSXdvYnB1V0t0ZU5ycU9wV0tXSExtNk9KX3l1NmhKMklnX0c4TkdLa3dQbGpTaTBDc0JvZnVINzluUjBDY0dzc3FHelFZckdqNEFSMDVN?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM3Y5N1NOeVJvRkhLaFdRcDdkSnVmTG9UMWV1QW9jOGFQWTZUdDRZejlYc1RwTUpuQVMybjNzbTBrd2N1Tl8tRmR6bllBbXpxbllaVTRiSXdvYnB1V0t0ZU5ycU9wV0tXSExtNk9KX3l1NmhKMklnX0c4TkdLa3dQbGpTaTBDc0JvZnVINzluUjBDY0dzc3FHelFZckdqNEFSMDVN?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 21:22:21 GMT",
+   "published_at_utc": "2026-12-17T21:22:21Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET",
+    "CRYPTO_INDUSTRY"
+   ],
+   "matched_keywords": [
+    "bitcoin",
+    "ethereum"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:d84f5dbde2737850ec4d447b103be97362d506eed619068ee9a8beb14734e813",
+   "source": {
+    "source_id": "gn_stablecoin_liquidity",
+    "name": "Google News — Stablecoins & liquidity",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=stablecoin%20%28depeg%20OR%20redemption%20OR%20reserves%20OR%20issuer%20OR%20%22banking%20access%22%20OR%20liquidity%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMilgFBVV95cUxPT3FGdXlCc2dzNVhtYmZ4bTJ0X1Jod05Za09jV1dRQjdSY3B1Q3lhNFhjQjZJQzR1YUNGVTB2UTNpOEo4bC0xc0p0UWQ2UGdQSldrUzRCdDRDRkZHRWVuNDFQOFpJQTNoTk1QMzJBLUdsbWJzTUpaekl2eFJpdWVOWnFPRmI2TVFzVnBLVzVqcFE1X1lxZnc",
+   "title": "UBS enters stablecoin reserve race ahead of January rules - Dealroom",
+   "summary": null,
+   "publisher": "Dealroom",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT3FGdXlCc2dzNVhtYmZ4bTJ0X1Jod05Za09jV1dRQjdSY3B1Q3lhNFhjQjZJQzR1YUNGVTB2UTNpOEo4bC0xc0p0UWQ2UGdQSldrUzRCdDRDRkZHRWVuNDFQOFpJQTNoTk1QMzJBLUdsbWJzTUpaekl2eFJpdWVOWnFPRmI2TVFzVnBLVzVqcFE1X1lxZnc?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT3FGdXlCc2dzNVhtYmZ4bTJ0X1Jod05Za09jV1dRQjdSY3B1Q3lhNFhjQjZJQzR1YUNGVTB2UTNpOEo4bC0xc0p0UWQ2UGdQSldrUzRCdDRDRkZHRWVuNDFQOFpJQTNoTk1QMzJBLUdsbWJzTUpaekl2eFJpdWVOWnFPRmI2TVFzVnBLVzVqcFE1X1lxZnc?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 21:21:12 GMT",
+   "published_at_utc": "2026-12-17T21:21:12Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "STABLECOIN_LIQUIDITY"
+   ],
+   "matched_keywords": [
+    "stablecoin"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:deb22fb512db0b1c7c135e2af9656c08a02cfa53bda9cbd7c774fc744c6af5e9",
+   "source": {
+    "source_id": "gn_macro_fed",
+    "name": "Google News — Fed, rates & macro",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%22Federal%20Reserve%22%20OR%20FOMC%20OR%20%22interest%20rates%22%20OR%20inflation%20OR%20%22jobs%20report%22%20OR%20%22Treasury%20yields%22%20OR%20%22dollar%20liquidity%22&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMi7AFBVV95cUxQeGFFRVpzaXJQXzZjcVRJNmx0LWJTdkFaSE44Uy04QWZnUHo5NGZ3WVFoWWNlc0ZkY2daRnNHOGxiMmpPQWN0c0R2WEZydmVGVkdnLUwwb09qWmtleWhfejZUOTZZeFkyY2pQS3FKVFd6SlNUOFZwR3VJRXBMbi16QWtzYjhjSzFFaV9waUFRUHJ1b1VMMWxuSDZoNlZ4MWpwTHZaNllKMUxueHNIcUFXVDFQNmZuVnY2OVR4TnQtbjkzMXV2Y25yLVFyUjdmM0dIbFh6UFhvR3hhUFhzZGswc3N1WE1IcF84bXVBQQ",
+   "title": "Guest Post: Crystal Balls and Price Inflation: Can Prediction Markets See it Coming? Yes, but… - The D&O Diary",
+   "summary": null,
+   "publisher": "The D&O Diary",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQeGFFRVpzaXJQXzZjcVRJNmx0LWJTdkFaSE44Uy04QWZnUHo5NGZ3WVFoWWNlc0ZkY2daRnNHOGxiMmpPQWN0c0R2WEZydmVGVkdnLUwwb09qWmtleWhfejZUOTZZeFkyY2pQS3FKVFd6SlNUOFZwR3VJRXBMbi16QWtzYjhjSzFFaV9waUFRUHJ1b1VMMWxuSDZoNlZ4MWpwTHZaNllKMUxueHNIcUFXVDFQNmZuVnY2OVR4TnQtbjkzMXV2Y25yLVFyUjdmM0dIbFh6UFhvR3hhUFhzZGswc3N1WE1IcF84bXVBQQ?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQeGFFRVpzaXJQXzZjcVRJNmx0LWJTdkFaSE44Uy04QWZnUHo5NGZ3WVFoWWNlc0ZkY2daRnNHOGxiMmpPQWN0c0R2WEZydmVGVkdnLUwwb09qWmtleWhfejZUOTZZeFkyY2pQS3FKVFd6SlNUOFZwR3VJRXBMbi16QWtzYjhjSzFFaV9waUFRUHJ1b1VMMWxuSDZoNlZ4MWpwTHZaNllKMUxueHNIcUFXVDFQNmZuVnY2OVR4TnQtbjkzMXV2Y25yLVFyUjdmM0dIbFh6UFhvR3hhUFhzZGswc3N1WE1IcF84bXVBQQ?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 21:20:01 GMT",
+   "published_at_utc": "2026-12-17T21:20:01Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "MACRO_DATA_RELEASE"
+   ],
+   "matched_keywords": [
+    "inflation"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:c0db329a0f99c24c2fc0c82716c4f097de21c2c594d02b8f75a0313baa63a5bf",
+   "source": {
+    "source_id": "gn_macro_fed",
+    "name": "Google News — Fed, rates & macro",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%22Federal%20Reserve%22%20OR%20FOMC%20OR%20%22interest%20rates%22%20OR%20inflation%20OR%20%22jobs%20report%22%20OR%20%22Treasury%20yields%22%20OR%20%22dollar%20liquidity%22&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMiZ0FVX3lxTE5VMEp4U2VuUDE3dTRXYmx5VFk1aU9ZdVJabWR0Vjh1bFBCeV9zLU1KdUZ2eTFsSlhxOUFSSm9qY0lST3AwaEk5RTRhakdyeS1tSmh0dFRiMVh2TFFXd0kwa0xuVHpXYzA",
+   "title": "Strategist 'concerned' about stocks due to inflation, higher rates - Reuters",
+   "summary": null,
+   "publisher": "Reuters",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VMEp4U2VuUDE3dTRXYmx5VFk1aU9ZdVJabWR0Vjh1bFBCeV9zLU1KdUZ2eTFsSlhxOUFSSm9qY0lST3AwaEk5RTRhakdyeS1tSmh0dFRiMVh2TFFXd0kwa0xuVHpXYzA?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VMEp4U2VuUDE3dTRXYmx5VFk1aU9ZdVJabWR0Vjh1bFBCeV9zLU1KdUZ2eTFsSlhxOUFSSm9qY0lST3AwaEk5RTRhakdyeS1tSmh0dFRiMVh2TFFXd0kwa0xuVHpXYzA?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 21:13:31 GMT",
+   "published_at_utc": "2026-12-17T21:13:31Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "MACRO_DATA_RELEASE"
+   ],
+   "matched_keywords": [
+    "inflation"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:a6c58fbe315a719b928c0b8c30315775e7eb3dee38cc34ab8fa9f3ca983e3d0c",
+   "source": {
+    "source_id": "gn_btc_breaking",
+    "name": "Google News — Bitcoin developments",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMiyAFBVV95cUxQanExdTdPRmg4Q3RHUTZUd3hxNDNVVS1BTGljVDRuNkdsSENNVlN1dDl4YXJhbkNOQzNCMFFoM0gyMkJBQkloaGctSmcyaWVlREVaQnB1MF9zQTkxUDFiYUV5M3p4ZUpJNGRzTEVjUTUzeFlDd1dWS3RwRk9HYmNlTzNNZ21MbUo2ejhQeDFZWEllZURFUjJYVnY0TFZPSXlaQmMxQlYyRGgxOFAxY1o2WFZCamptcUxJNXN2WjV0N25GeWVvcXFjRg",
+   "title": "Could You Owe Tax on Bitcoin You Never Sold? One Country Just Voted Yes - 24/7 Wall St.",
+   "summary": null,
+   "publisher": "24/7 Wall St.",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQanExdTdPRmg4Q3RHUTZUd3hxNDNVVS1BTGljVDRuNkdsSENNVlN1dDl4YXJhbkNOQzNCMFFoM0gyMkJBQkloaGctSmcyaWVlREVaQnB1MF9zQTkxUDFiYUV5M3p4ZUpJNGRzTEVjUTUzeFlDd1dWS3RwRk9HYmNlTzNNZ21MbUo2ejhQeDFZWEllZURFUjJYVnY0TFZPSXlaQmMxQlYyRGgxOFAxY1o2WFZCamptcUxJNXN2WjV0N25GeWVvcXFjRg?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQanExdTdPRmg4Q3RHUTZUd3hxNDNVVS1BTGljVDRuNkdsSENNVlN1dDl4YXJhbkNOQzNCMFFoM0gyMkJBQkloaGctSmcyaWVlREVaQnB1MF9zQTkxUDFiYUV5M3p4ZUpJNGRzTEVjUTUzeFlDd1dWS3RwRk9HYmNlTzNNZ21MbUo2ejhQeDFZWEllZURFUjJYVnY0TFZPSXlaQmMxQlYyRGgxOFAxY1o2WFZCamptcUxJNXN2WjV0N25GeWVvcXFjRg?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 21:09:00 GMT",
+   "published_at_utc": "2026-12-17T21:09:00Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET"
+   ],
+   "matched_keywords": [
+    "bitcoin"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:00c44d3680af2a1f7748d5f945d483c96d7c824f8bb04719712def3dfd60f7e4",
+   "source": {
+    "source_id": "gn_stablecoin_liquidity",
+    "name": "Google News — Stablecoins & liquidity",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=stablecoin%20%28depeg%20OR%20redemption%20OR%20reserves%20OR%20issuer%20OR%20%22banking%20access%22%20OR%20liquidity%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMipAFBVV95cUxNbGtSbHJ4ZnpQdVZ4YXQ0aFJfTVhkcDhIMFhUSk9YVWc3V3I0UWZHazRTZ0NjREttUEJseTJqNmd2TVZaOFlGR1ZXVWhqVjNjRVA2UUN4MXZoR3BSWnBpVzJPRVNuZ084STRLZmI3ZV9QZzBPY25JVmo1S2ZHSElCY0NEb3pNZWJXVFNCbV9kUG92ZFJyOTJoNFNKeERsN1JUcVdIYw",
+   "title": "Won Stablecoin Issuer Eyes Tokenized Korean Stocks and Bonds - Seoul Economic Daily",
+   "summary": null,
+   "publisher": "Seoul Economic Daily",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbGtSbHJ4ZnpQdVZ4YXQ0aFJfTVhkcDhIMFhUSk9YVWc3V3I0UWZHazRTZ0NjREttUEJseTJqNmd2TVZaOFlGR1ZXVWhqVjNjRVA2UUN4MXZoR3BSWnBpVzJPRVNuZ084STRLZmI3ZV9QZzBPY25JVmo1S2ZHSElCY0NEb3pNZWJXVFNCbV9kUG92ZFJyOTJoNFNKeERsN1JUcVdIYw?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbGtSbHJ4ZnpQdVZ4YXQ0aFJfTVhkcDhIMFhUSk9YVWc3V3I0UWZHazRTZ0NjREttUEJseTJqNmd2TVZaOFlGR1ZXVWhqVjNjRVA2UUN4MXZoR3BSWnBpVzJPRVNuZ084STRLZmI3ZV9QZzBPY25JVmo1S2ZHSElCY0NEb3pNZWJXVFNCbV9kUG92ZFJyOTJoNFNKeERsN1JUcVdIYw?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 21:00:27 GMT",
+   "published_at_utc": "2026-12-17T21:00:27Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "STABLECOIN_LIQUIDITY"
+   ],
+   "matched_keywords": [
+    "stablecoin",
+    "issuer"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:ad75ca6d39efb73931f84c973e7acab59228867bfc07971d0aa00451b2208332",
    "source": {
     "source_id": "gn_crypto_exchange_risk",
@@ -439,6 +1901,44 @@
    ],
    "matched_keywords": [
     "bitcoin"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:ef5981bfb0801cec800d63571a8fb5d3356d88960b6facf6562c1ad49494628a",
+   "source": {
+    "source_id": "gn_btc_breaking",
+    "name": "Google News — Bitcoin developments",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMiugFBVV95cUxOdVJNaHo5N191QWhDcFA4NElIQ0pmaEtwVS13OHJ4MGZ6V05SMVNnZkJxdXc2Rk9nUXNMaEpmR1hnMlBwNjhlbVRxQzNlZkdlaWNSQU53WTNUYjZFNjVyOVJ4N2hmaWw5dUk1NGoxd0ZCdk9KcUlqSDhCMzlmTHhDaUpvQlpHd2J0a09TN1dYc0ZVVmVEMkNvZ3JqSVkxVVdVM05DNU1UNlh6NVlfVVpMSUZWSnhxR2JsU0E",
+   "title": "Joe Consorti: Fed Risks Massive Policy Error - Bitcoin To Be The “Fastest Horse” In 2027 - Bitcoin Magazine",
+   "summary": null,
+   "publisher": "Bitcoin Magazine",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdVJNaHo5N191QWhDcFA4NElIQ0pmaEtwVS13OHJ4MGZ6V05SMVNnZkJxdXc2Rk9nUXNMaEpmR1hnMlBwNjhlbVRxQzNlZkdlaWNSQU53WTNUYjZFNjVyOVJ4N2hmaWw5dUk1NGoxd0ZCdk9KcUlqSDhCMzlmTHhDaUpvQlpHd2J0a09TN1dYc0ZVVmVEMkNvZ3JqSVkxVVdVM05DNU1UNlh6NVlfVVpMSUZWSnhxR2JsU0E?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdVJNaHo5N191QWhDcFA4NElIQ0pmaEtwVS13OHJ4MGZ6V05SMVNnZkJxdXc2Rk9nUXNMaEpmR1hnMlBwNjhlbVRxQzNlZkdlaWNSQU53WTNUYjZFNjVyOVJ4N2hmaWw5dUk1NGoxd0ZCdk9KcUlqSDhCMzlmTHhDaUpvQlpHd2J0a09TN1dYc0ZVVmVEMkNvZ3JqSVkxVVdVM05DNU1UNlh6NVlfVVpMSUZWSnhxR2JsU0E?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 20:35:38 GMT",
+   "published_at_utc": "2026-12-17T20:35:38Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET",
+    "MACRO_POLICY"
+   ],
+   "matched_keywords": [
+    "bitcoin",
+    "fed"
    ],
    "category_origin": "rule_based_heuristic",
    "related_cluster_id": null,
@@ -872,7 +2372,7 @@
     "crypto"
    ],
    "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
+   "related_cluster_id": "cluster:6c1da00afda9ba5c",
    "is_backfill": false,
    "first_run_baseline": false,
    "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
@@ -957,6 +2457,48 @@
   },
   {
    "schema_version": "1.0",
+   "item_id": "sha256:5934e0e1c57665a516ce373a7a07984ff32b22051b1d11c1e8576958709b44e0",
+   "source": {
+    "source_id": "gn_crypto_exchange_risk",
+    "name": "Google News — Crypto exchange risk",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=crypto%20exchange%20%28insolvency%20OR%20bankruptcy%20OR%20%22withdrawals%20suspended%22%20OR%20hack%20OR%20exploit%20OR%20%22proof%20of%20reserves%22%20OR%20outage%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMipAFBVV95cUxQdmhGYnk2OFFscDY3ZnhQLUxVOU0xWTJobmFXTHU4elA1cHotVWM4LVhEbUFVdDR3Nkp1c0hRSThjZFFnc2MxdkZ2ZnVwUGp3bzZrZDN1UG80UXZRZWJkc3hxZzFyaUU2eWo5WVNjbmw1MTlzbXdkYTNlTmVkanRsR0F3RXR0emQ4T1VXMlFTemNSUkIxejRMZHUyX1p2cEZSWjlLRg",
+   "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack - Yahoo Finance",
+   "summary": null,
+   "publisher": "Yahoo Finance",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdmhGYnk2OFFscDY3ZnhQLUxVOU0xWTJobmFXTHU4elA1cHotVWM4LVhEbUFVdDR3Nkp1c0hRSThjZFFnc2MxdkZ2ZnVwUGp3bzZrZDN1UG80UXZRZWJkc3hxZzFyaUU2eWo5WVNjbmw1MTlzbXdkYTNlTmVkanRsR0F3RXR0emQ4T1VXMlFTemNSUkIxejRMZHUyX1p2cEZSWjlLRg?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdmhGYnk2OFFscDY3ZnhQLUxVOU0xWTJobmFXTHU4elA1cHotVWM4LVhEbUFVdDR3Nkp1c0hRSThjZFFnc2MxdkZ2ZnVwUGp3bzZrZDN1UG80UXZRZWJkc3hxZzFyaUU2eWo5WVNjbmw1MTlzbXdkYTNlTmVkanRsR0F3RXR0emQ4T1VXMlFTemNSUkIxejRMZHUyX1p2cEZSWjlLRg?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 20:05:41 GMT",
+   "published_at_utc": "2026-12-17T20:05:41Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET",
+    "EXCHANGE_COUNTERPARTY",
+    "CUSTODY_CYBERSECURITY",
+    "CRYPTO_INDUSTRY"
+   ],
+   "matched_keywords": [
+    "bitcoin",
+    "withdrawals",
+    "hack",
+    "crypto"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": "cluster:e4abcc18a2be7253",
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:ded79968601952a130db0f1308d09b98a4b67a9b6e290bd3e80abe6cb70d43b8",
    "source": {
     "source_id": "gn_btc_breaking",
@@ -990,7 +2532,7 @@
     "crypto"
    ],
    "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
+   "related_cluster_id": "cluster:e4abcc18a2be7253",
    "is_backfill": false,
    "first_run_baseline": false,
    "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
@@ -1278,6 +2820,42 @@
    "matched_keywords": [
     "bitcoin",
     "etf"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:fa8e11638a8c807060f99f9c95d095c27853b8988c9dd7ef9853c40e972ba8c6",
+   "source": {
+    "source_id": "gn_macro_fed",
+    "name": "Google News — Fed, rates & macro",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%22Federal%20Reserve%22%20OR%20FOMC%20OR%20%22interest%20rates%22%20OR%20inflation%20OR%20%22jobs%20report%22%20OR%20%22Treasury%20yields%22%20OR%20%22dollar%20liquidity%22&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMisAFBVV95cUxOSEFzcWNERHlhV2lTSE1pcHdneTdRNXNsdmRzV0NwX2w3TktjQzVnWGNza05EWlI2VDl6NUhzMTh1VGVGUkV0Umx3RThDcElJOU5RWXFuREZ4OHI1QllTcXNEbGVGdGRRbjR3ZnNQa3pSTk50TVNrcWItN1oyLU50M3RzUDdaNl92Y1l4NU5oYkl0ZVlBZVZmdEhMMENwWWV5NjZrc1hJQmxzYUFVOS0yNQ",
+   "title": "What CEOs talked about in Q4 2026: Interest rates, cybersecurity, and superintelligence - IoT Analytics",
+   "summary": null,
+   "publisher": "IoT Analytics",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSEFzcWNERHlhV2lTSE1pcHdneTdRNXNsdmRzV0NwX2w3TktjQzVnWGNza05EWlI2VDl6NUhzMTh1VGVGUkV0Umx3RThDcElJOU5RWXFuREZ4OHI1QllTcXNEbGVGdGRRbjR3ZnNQa3pSTk50TVNrcWItN1oyLU50M3RzUDdaNl92Y1l4NU5oYkl0ZVlBZVZmdEhMMENwWWV5NjZrc1hJQmxzYUFVOS0yNQ?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSEFzcWNERHlhV2lTSE1pcHdneTdRNXNsdmRzV0NwX2w3TktjQzVnWGNza05EWlI2VDl6NUhzMTh1VGVGUkV0Umx3RThDcElJOU5RWXFuREZ4OHI1QllTcXNEbGVGdGRRbjR3ZnNQa3pSTk50TVNrcWItN1oyLU50M3RzUDdaNl92Y1l4NU5oYkl0ZVlBZVZmdEhMMENwWWV5NjZrc1hJQmxzYUFVOS0yNQ?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 19:47:29 GMT",
+   "published_at_utc": "2026-12-17T19:47:29Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "MACRO_POLICY"
+   ],
+   "matched_keywords": [
+    "interest rates"
    ],
    "category_origin": "rule_based_heuristic",
    "related_cluster_id": null,
@@ -1775,6 +3353,42 @@
   },
   {
    "schema_version": "1.0",
+   "item_id": "sha256:70a60adfcdeb3dca41abdb25eeddec6e1203101b3109fbde8128dd2c69549dec",
+   "source": {
+    "source_id": "gn_btc_protocol_quantum",
+    "name": "Google News — Bitcoin protocol, CVEs & quantum risk",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28Bitcoin%20OR%20cryptography%29%20%28%22consensus%20bug%22%20OR%20CVE%20OR%20BIP%20OR%20%22chain%20split%22%20OR%20%22quantum%20computing%22%20OR%20%22post-quantum%22%20OR%20ECDSA%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMiswFBVV95cUxQZUxnaERfR2hxUHI1U1Izb2pxR0h5THpkcHRTLVh0a1pFWmo2bTNXaFFBNGpvYzgtVTAtUHhHQ2hSUDRuN252ejhjMTU3a0YwdGRIUlo5ZjRkQ1ZkR0ZqeXprcTJMb1pwTU1FYkRNMER5dFZ1NnhVempVNHZDM29aejktMTdINV83N21SOWgxcWowSmc1R0dXQVRrZU1iZVg2WDhFTVQ3a1NaOFFoR0VmY1JkOA",
+   "title": "MoneyGram Tests Quantum-Resistant Technology on Stellar - TradingView",
+   "summary": null,
+   "publisher": "TradingView",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZUxnaERfR2hxUHI1U1Izb2pxR0h5THpkcHRTLVh0a1pFWmo2bTNXaFFBNGpvYzgtVTAtUHhHQ2hSUDRuN252ejhjMTU3a0YwdGRIUlo5ZjRkQ1ZkR0ZqeXprcTJMb1pwTU1FYkRNMER5dFZ1NnhVempVNHZDM29aejktMTdINV83N21SOWgxcWowSmc1R0dXQVRrZU1iZVg2WDhFTVQ3a1NaOFFoR0VmY1JkOA?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZUxnaERfR2hxUHI1U1Izb2pxR0h5THpkcHRTLVh0a1pFWmo2bTNXaFFBNGpvYzgtVTAtUHhHQ2hSUDRuN252ejhjMTU3a0YwdGRIUlo5ZjRkQ1ZkR0ZqeXprcTJMb1pwTU1FYkRNMER5dFZ1NnhVempVNHZDM29aejktMTdINV83N21SOWgxcWowSmc1R0dXQVRrZU1iZVg2WDhFTVQ3a1NaOFFoR0VmY1JkOA?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 18:46:54 GMT",
+   "published_at_utc": "2026-12-17T18:46:54Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "PROTOCOL_QUANTUM_SECURITY"
+   ],
+   "matched_keywords": [
+    "quantum"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:efdaf3c4b3010539f796487679ceeecd627d0d6553dd454c4fe95c8b0efb5747",
    "source": {
     "source_id": "gn_crypto_regulation",
@@ -1802,6 +3416,44 @@
    "matched_keywords": [
     "regulation",
     "crypto"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:a33a231570f8611553a27810359991c14007c0a40c162633bfcc8880fb6c1c79",
+   "source": {
+    "source_id": "gn_btc_breaking",
+    "name": "Google News — Bitcoin developments",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMi3AFBVV95cUxQWl84Z0tacVc5VjhicHo4S1RINm4zVFk3NUhock1jQmhNTmZ4b2xTOU5JUnNPOE4xM0VDVy0yTjE5cTNFNG5RMnVhTDdIVk80ekFTUlMzaUtNNFFzVWxzcHlrWjVPdnpsekRGR0RCRVVaejJ6ZVRyRDVKUUVjbmdqcjMxejZWZUhhZHVyN2NiZXRfaDFZcXRERk5hajUzZ3UxNzJDbmtQUmNGUUJJa2N2N0V6dUhDeC1jX1R4SHFiRVFwR003d0RnMjBlRy1leVl1TF9YbEktdUpXT1o1",
+   "title": "How New Federal Rules Are Shaping Bitcoin and Stablecoins - Times Herald-Record",
+   "summary": null,
+   "publisher": "Times Herald-Record",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWl84Z0tacVc5VjhicHo4S1RINm4zVFk3NUhock1jQmhNTmZ4b2xTOU5JUnNPOE4xM0VDVy0yTjE5cTNFNG5RMnVhTDdIVk80ekFTUlMzaUtNNFFzVWxzcHlrWjVPdnpsekRGR0RCRVVaejJ6ZVRyRDVKUUVjbmdqcjMxejZWZUhhZHVyN2NiZXRfaDFZcXRERk5hajUzZ3UxNzJDbmtQUmNGUUJJa2N2N0V6dUhDeC1jX1R4SHFiRVFwR003d0RnMjBlRy1leVl1TF9YbEktdUpXT1o1?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWl84Z0tacVc5VjhicHo4S1RINm4zVFk3NUhock1jQmhNTmZ4b2xTOU5JUnNPOE4xM0VDVy0yTjE5cTNFNG5RMnVhTDdIVk80ekFTUlMzaUtNNFFzVWxzcHlrWjVPdnpsekRGR0RCRVVaejJ6ZVRyRDVKUUVjbmdqcjMxejZWZUhhZHVyN2NiZXRfaDFZcXRERk5hajUzZ3UxNzJDbmtQUmNGUUJJa2N2N0V6dUhDeC1jX1R4SHFiRVFwR003d0RnMjBlRy1leVl1TF9YbEktdUpXT1o1?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 18:33:00 GMT",
+   "published_at_utc": "2026-12-17T18:33:00Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET",
+    "STABLECOIN_LIQUIDITY"
+   ],
+   "matched_keywords": [
+    "bitcoin",
+    "stablecoins"
    ],
    "category_origin": "rule_based_heuristic",
    "related_cluster_id": null,
@@ -2197,6 +3849,43 @@
    "matched_keywords": [
     "coinbase",
     "quantum"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:b67a1ecd54b855f713e423dc34593ddab65e018cf3ae513cf75154f182acd9e5",
+   "source": {
+    "source_id": "gn_btc_protocol_quantum",
+    "name": "Google News — Bitcoin protocol, CVEs & quantum risk",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28Bitcoin%20OR%20cryptography%29%20%28%22consensus%20bug%22%20OR%20CVE%20OR%20BIP%20OR%20%22chain%20split%22%20OR%20%22quantum%20computing%22%20OR%20%22post-quantum%22%20OR%20ECDSA%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMi3AFBVV95cUxNU3p3Qk9kV1J5a2I3Q1E4cFRNQzJBUHdnYVdqelAwa2JQaEVWQTMwQ3FTdC1hR1dZczV2dnNvX05MbGRrczB4VWUzZTA4Z0M5MmZ4STRySXhjRWxURlJTUGJCanlhckp4Y0E1UC1zeHoteDc5Mnc3U0hHNVY1UTUtb1J0U1ZUZk01cTJIZ3FTcnpTVXNCSTAxWU83U1F3aTE0YTFWbmV2bXoxQ1FUVnh5WWE4akozR2l5ajAtT2hMSjFWdkNuMFdaSkJjUUx3RGs5MzVZbEwxemZ1aDVm",
+   "title": "QuSecure Appoints MIT Mathematician and Quantum Computing Pioneer Peter Shor to Scientific Advisory Board - citybiz",
+   "summary": null,
+   "publisher": "citybiz",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNU3p3Qk9kV1J5a2I3Q1E4cFRNQzJBUHdnYVdqelAwa2JQaEVWQTMwQ3FTdC1hR1dZczV2dnNvX05MbGRrczB4VWUzZTA4Z0M5MmZ4STRySXhjRWxURlJTUGJCanlhckp4Y0E1UC1zeHoteDc5Mnc3U0hHNVY1UTUtb1J0U1ZUZk01cTJIZ3FTcnpTVXNCSTAxWU83U1F3aTE0YTFWbmV2bXoxQ1FUVnh5WWE4akozR2l5ajAtT2hMSjFWdkNuMFdaSkJjUUx3RGs5MzVZbEwxemZ1aDVm?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNU3p3Qk9kV1J5a2I3Q1E4cFRNQzJBUHdnYVdqelAwa2JQaEVWQTMwQ3FTdC1hR1dZczV2dnNvX05MbGRrczB4VWUzZTA4Z0M5MmZ4STRySXhjRWxURlJTUGJCanlhckp4Y0E1UC1zeHoteDc5Mnc3U0hHNVY1UTUtb1J0U1ZUZk01cTJIZ3FTcnpTVXNCSTAxWU83U1F3aTE0YTFWbmV2bXoxQ1FUVnh5WWE4akozR2l5ajAtT2hMSjFWdkNuMFdaSkJjUUx3RGs5MzVZbEwxemZ1aDVm?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 17:59:57 GMT",
+   "published_at_utc": "2026-12-17T17:59:57Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "PROTOCOL_QUANTUM_SECURITY"
+   ],
+   "matched_keywords": [
+    "quantum",
+    "shor"
    ],
    "category_origin": "rule_based_heuristic",
    "related_cluster_id": null,
@@ -2657,6 +4346,44 @@
   },
   {
    "schema_version": "1.0",
+   "item_id": "sha256:cc7681a500fdaa91ddf1f7052b949716cf4e1c5e9ac702f3f08b9ce232b0d733",
+   "source": {
+    "source_id": "gn_crypto_regulation",
+    "name": "Google News — Crypto regulation & legal",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28Bitcoin%20OR%20crypto%29%20%28regulation%20OR%20SEC%20OR%20CFTC%20OR%20%22court%20ruling%22%20OR%20lawsuit%20OR%20legislation%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMifkFVX3lxTE4tOEM4dEdsRU9tN1ZCMkswNWk5UllDQlFvNUtud1VsbGZOV0lpeUdnS1I5bGxHNWVmbm0xNlpJM1RYSlVYeXpJWVYxTzFQVDdwVldUN0lqUTFMSlJZZHdxajhPTmh0aVhQcGxqLWp1aGg5X3VYcTMwMmU5ZENFQQ",
+   "title": "FATF calls Mexico’s crypto oversight a ‘significant vulnerability’ - Cryptopolitan",
+   "summary": null,
+   "publisher": "Cryptopolitan",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4tOEM4dEdsRU9tN1ZCMkswNWk5UllDQlFvNUtud1VsbGZOV0lpeUdnS1I5bGxHNWVmbm0xNlpJM1RYSlVYeXpJWVYxTzFQVDdwVldUN0lqUTFMSlJZZHdxajhPTmh0aVhQcGxqLWp1aGg5X3VYcTMwMmU5ZENFQQ?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4tOEM4dEdsRU9tN1ZCMkswNWk5UllDQlFvNUtud1VsbGZOV0lpeUdnS1I5bGxHNWVmbm0xNlpJM1RYSlVYeXpJWVYxTzFQVDdwVldUN0lqUTFMSlJZZHdxajhPTmh0aVhQcGxqLWp1aGg5X3VYcTMwMmU5ZENFQQ?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 17:25:37 GMT",
+   "published_at_utc": "2026-12-17T17:25:37Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "CUSTODY_CYBERSECURITY",
+    "CRYPTO_INDUSTRY"
+   ],
+   "matched_keywords": [
+    "vulnerability",
+    "crypto"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:7c92ebdfb09b1fe2c0c0873d2ed4cd9445a3e6b4c2b2b921f5f7203cabae3652",
    "source": {
     "source_id": "gn_macro_fed",
@@ -2837,6 +4564,44 @@
   },
   {
    "schema_version": "1.0",
+   "item_id": "sha256:463ce1d3d20f5d6acf16eaf4770c005c190b82a4e8019ecb8da2c9fcf03e13e7",
+   "source": {
+    "source_id": "gn_btc_breaking",
+    "name": "Google News — Bitcoin developments",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMiY0FVX3lxTE1vaTQ3dmRzRDliZ25GQjRIeW1CY2NJRlhfRUJSalUxNmNyWnRYREhVd1N5Q2ZVdXR5Vy16aHVKaG1WU1duS0ZEWk96RmVMaUVLa0hNSkg3LVVuMVRJWnhjeWFVVQ",
+   "title": "3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8% - BeInCrypto",
+   "summary": null,
+   "publisher": "BeInCrypto",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vaTQ3dmRzRDliZ25GQjRIeW1CY2NJRlhfRUJSalUxNmNyWnRYREhVd1N5Q2ZVdXR5Vy16aHVKaG1WU1duS0ZEWk96RmVMaUVLa0hNSkg3LVVuMVRJWnhjeWFVVQ?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vaTQ3dmRzRDliZ25GQjRIeW1CY2NJRlhfRUJSalUxNmNyWnRYREhVd1N5Q2ZVdXR5Vy16aHVKaG1WU1duS0ZEWk96RmVMaUVLa0hNSkg3LVVuMVRJWnhjeWFVVQ?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 17:11:35 GMT",
+   "published_at_utc": "2026-12-17T17:11:35Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET",
+    "CRYPTO_INDUSTRY"
+   ],
+   "matched_keywords": [
+    "bitcoin",
+    "crypto"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:42e288bf0f930b95f8cbc62c96ab295d290c048f793c2cfc64fac94fc8ce7191",
    "source": {
     "source_id": "gn_macro_fed",
@@ -2974,6 +4739,42 @@
    "matched_keywords": [
     "bitcoin",
     "sec"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:fa39d8b8957aa149311bb3c4fa2eb687fd0574f2cd485224d9c5dad1c44185f9",
+   "source": {
+    "source_id": "gn_macro_fed",
+    "name": "Google News — Fed, rates & macro",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%22Federal%20Reserve%22%20OR%20FOMC%20OR%20%22interest%20rates%22%20OR%20inflation%20OR%20%22jobs%20report%22%20OR%20%22Treasury%20yields%22%20OR%20%22dollar%20liquidity%22&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMimgFBVV95cUxNRDFRV3pLUU8yMVBYWTcyMlBhQ1N2UlB6ekVwVlAxaENUWDNJTnFleVViV0Yxa1RzZVBsc1l6NjUyNnFNZTY5NWxZN0xjLVRKRlpQckliNVJKSGN3VzM3UUhNZWlrVmhQeGtlNTF4UHJlRDMxaFpqSktXZUQ5bUZ2UVNWbkJUVktzWUNDY1Z3eGRwVVJBdWVLR3B3",
+   "title": "Bank of England Delivers Surprise Interest Rate Hold - Morningstar",
+   "summary": null,
+   "publisher": "Morningstar",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRDFRV3pLUU8yMVBYWTcyMlBhQ1N2UlB6ekVwVlAxaENUWDNJTnFleVViV0Yxa1RzZVBsc1l6NjUyNnFNZTY5NWxZN0xjLVRKRlpQckliNVJKSGN3VzM3UUhNZWlrVmhQeGtlNTF4UHJlRDMxaFpqSktXZUQ5bUZ2UVNWbkJUVktzWUNDY1Z3eGRwVVJBdWVLR3B3?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRDFRV3pLUU8yMVBYWTcyMlBhQ1N2UlB6ekVwVlAxaENUWDNJTnFleVViV0Yxa1RzZVBsc1l6NjUyNnFNZTY5NWxZN0xjLVRKRlpQckliNVJKSGN3VzM3UUhNZWlrVmhQeGtlNTF4UHJlRDMxaFpqSktXZUQ5bUZ2UVNWbkJUVktzWUNDY1Z3eGRwVVJBdWVLR3B3?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 16:59:35 GMT",
+   "published_at_utc": "2026-12-17T16:59:35Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "MACRO_POLICY"
+   ],
+   "matched_keywords": [
+    "interest rate"
    ],
    "category_origin": "rule_based_heuristic",
    "related_cluster_id": null,
@@ -4229,6 +6030,42 @@
    "matched_keywords": [
     "quantum",
     "post-quantum"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:49d4d29b618c752c2258c4d6fd9798bd62422e74433a7f0a35076fa897b5a78c",
+   "source": {
+    "source_id": "gn_btc_protocol_quantum",
+    "name": "Google News — Bitcoin protocol, CVEs & quantum risk",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28Bitcoin%20OR%20cryptography%29%20%28%22consensus%20bug%22%20OR%20CVE%20OR%20BIP%20OR%20%22chain%20split%22%20OR%20%22quantum%20computing%22%20OR%20%22post-quantum%22%20OR%20ECDSA%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMi5AFBVV95cUxPLVh6UjJVdHBJVWlBUlhJMGRzUkotUUZoZUdzTmtVeHdEcVRuYS1sZDVKSUpqYnBmY1RJVjU4a3NJd2hZcHBqWWhTZGNTUGpYYjFJYUhmaEl1Y25QN3A4dFIyNFVxazBDMU1kaU00YjlPeGtSdUYxV094ZU9LUWlLRmJKWWV3YmhuaHplU0Vxb2tlQmUtbnBfV1B4V09RbDlkTlVBLXFZOUJtd0VQTVZ6eU1SQ01TY3hxNTNnV1ZNWjR6YWwyZ1VVbEpuLUJnSE8tMU1ORk5BaEkwdl96eURZYVUwLTE",
+   "title": "Greentech Quantum Safe Hydrogen Technology Platform Solutions - Fuel Cells Works",
+   "summary": null,
+   "publisher": "Fuel Cells Works",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPLVh6UjJVdHBJVWlBUlhJMGRzUkotUUZoZUdzTmtVeHdEcVRuYS1sZDVKSUpqYnBmY1RJVjU4a3NJd2hZcHBqWWhTZGNTUGpYYjFJYUhmaEl1Y25QN3A4dFIyNFVxazBDMU1kaU00YjlPeGtSdUYxV094ZU9LUWlLRmJKWWV3YmhuaHplU0Vxb2tlQmUtbnBfV1B4V09RbDlkTlVBLXFZOUJtd0VQTVZ6eU1SQ01TY3hxNTNnV1ZNWjR6YWwyZ1VVbEpuLUJnSE8tMU1ORk5BaEkwdl96eURZYVUwLTE?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPLVh6UjJVdHBJVWlBUlhJMGRzUkotUUZoZUdzTmtVeHdEcVRuYS1sZDVKSUpqYnBmY1RJVjU4a3NJd2hZcHBqWWhTZGNTUGpYYjFJYUhmaEl1Y25QN3A4dFIyNFVxazBDMU1kaU00YjlPeGtSdUYxV094ZU9LUWlLRmJKWWV3YmhuaHplU0Vxb2tlQmUtbnBfV1B4V09RbDlkTlVBLXFZOUJtd0VQTVZ6eU1SQ01TY3hxNTNnV1ZNWjR6YWwyZ1VVbEpuLUJnSE8tMU1ORk5BaEkwdl96eURZYVUwLTE?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 15:55:00 GMT",
+   "published_at_utc": "2026-12-17T15:55:00Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "PROTOCOL_QUANTUM_SECURITY"
+   ],
+   "matched_keywords": [
+    "quantum"
    ],
    "category_origin": "rule_based_heuristic",
    "related_cluster_id": null,
@@ -6481,6 +8318,42 @@
    "matched_keywords": [
     "bitcoin price",
     "bitcoin"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:a38ea4f5256172c6177839602621306ad0c94cd6cee1f7e34dd2228b9068f14e",
+   "source": {
+    "source_id": "gn_stablecoin_liquidity",
+    "name": "Google News — Stablecoins & liquidity",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=stablecoin%20%28depeg%20OR%20redemption%20OR%20reserves%20OR%20issuer%20OR%20%22banking%20access%22%20OR%20liquidity%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMiW0FVX3lxTE9lR2cxZTlWM1JwYlFFRC1VLVhiNFhnVFlZOHV5VEl2YVgzMVJUMW9UendjOE9UOHRzcmh6MzJlUGlRRzdCSk0xU0xCMWhtZS12N2YtOUJDdk9mdE0",
+   "title": "Stablecoins, Explained - AIER",
+   "summary": null,
+   "publisher": "AIER",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lR2cxZTlWM1JwYlFFRC1VLVhiNFhnVFlZOHV5VEl2YVgzMVJUMW9UendjOE9UOHRzcmh6MzJlUGlRRzdCSk0xU0xCMWhtZS12N2YtOUJDdk9mdE0?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lR2cxZTlWM1JwYlFFRC1VLVhiNFhnVFlZOHV5VEl2YVgzMVJUMW9UendjOE9UOHRzcmh6MzJlUGlRRzdCSk0xU0xCMWhtZS12N2YtOUJDdk9mdE0?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 14:00:00 GMT",
+   "published_at_utc": "2026-12-17T14:00:00Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "STABLECOIN_LIQUIDITY"
+   ],
+   "matched_keywords": [
+    "stablecoins"
    ],
    "category_origin": "rule_based_heuristic",
    "related_cluster_id": null,
@@ -11726,6 +13599,43 @@
   },
   {
    "schema_version": "1.0",
+   "item_id": "sha256:7675c3914880ec9badf7025fbd44939955d12813f49a6f18830c28cdb16afb2c",
+   "source": {
+    "source_id": "gn_btc_protocol_quantum",
+    "name": "Google News — Bitcoin protocol, CVEs & quantum risk",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28Bitcoin%20OR%20cryptography%29%20%28%22consensus%20bug%22%20OR%20CVE%20OR%20BIP%20OR%20%22chain%20split%22%20OR%20%22quantum%20computing%22%20OR%20%22post-quantum%22%20OR%20ECDSA%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMiVEFVX3lxTE9NNnBvbVhMUE9FaTdZb21oRDZSenlCMTRJMDBWUmtpQjJFVFdLczdiTU0ySGhBSi1WTmZaZ2tfYWI0N1pIVzNVWktva3dNOHhMX3BHSA",
+   "title": "GMO GlobalSign Urges Preparation For Post-Quantum Cryptography Shift - BernamaBiz",
+   "summary": null,
+   "publisher": "BernamaBiz",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9NNnBvbVhMUE9FaTdZb21oRDZSenlCMTRJMDBWUmtpQjJFVFdLczdiTU0ySGhBSi1WTmZaZ2tfYWI0N1pIVzNVWktva3dNOHhMX3BHSA?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9NNnBvbVhMUE9FaTdZb21oRDZSenlCMTRJMDBWUmtpQjJFVFdLczdiTU0ySGhBSi1WTmZaZ2tfYWI0N1pIVzNVWktva3dNOHhMX3BHSA?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 07:40:33 GMT",
+   "published_at_utc": "2026-12-17T07:40:33Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "PROTOCOL_QUANTUM_SECURITY"
+   ],
+   "matched_keywords": [
+    "quantum",
+    "post-quantum"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:f902f3fbe3124aec6b2c1c50f63f12f3d0fdf7e4dff698218b6329fe1977c2dc",
    "source": {
     "source_id": "gn_macro_fed",
@@ -14313,6 +16223,45 @@
   },
   {
    "schema_version": "1.0",
+   "item_id": "sha256:f38d8f67914bdeb9eb3a5582ebe00a5a29d97faf48391ee26f06555c08635046",
+   "source": {
+    "source_id": "gn_btc_protocol_quantum",
+    "name": "Google News — Bitcoin protocol, CVEs & quantum risk",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28Bitcoin%20OR%20cryptography%29%20%28%22consensus%20bug%22%20OR%20CVE%20OR%20BIP%20OR%20%22chain%20split%22%20OR%20%22quantum%20computing%22%20OR%20%22post-quantum%22%20OR%20ECDSA%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMiWEFVX3lxTE80QlRjV3M3dG5MVWdfYXZaZWFUT2lBWk9wbi1EMEpvZ1ZHS1ZQcTQwci0yWVpkYm94VmFaT1FSTl9JUG8zWXhHektreEhzX0ZPcm1FU2kyRko",
+   "title": "Why Bitcoin’s Post-Quantum Migration Could Wipe Out Billions Even If Nodes Agree - Cryptonews.net",
+   "summary": null,
+   "publisher": "Cryptonews.net",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80QlRjV3M3dG5MVWdfYXZaZWFUT2lBWk9wbi1EMEpvZ1ZHS1ZQcTQwci0yWVpkYm94VmFaT1FSTl9JUG8zWXhHektreEhzX0ZPcm1FU2kyRko?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80QlRjV3M3dG5MVWdfYXZaZWFUT2lBWk9wbi1EMEpvZ1ZHS1ZQcTQwci0yWVpkYm94VmFaT1FSTl9JUG8zWXhHektreEhzX0ZPcm1FU2kyRko?oc=5",
+   "published_at_raw": "Thu, 17 Dec 2026 01:32:59 GMT",
+   "published_at_utc": "2026-12-17T01:32:59Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET",
+    "PROTOCOL_QUANTUM_SECURITY"
+   ],
+   "matched_keywords": [
+    "bitcoin",
+    "quantum",
+    "post-quantum"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": "cluster:0130fbf89e47f593",
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:f19a37640f81e85fbb87e00df87e38c9d6e3c2a51187c8f1715e44fc1deded1b",
    "source": {
     "source_id": "gn_crypto_regulation",
@@ -15079,7 +17028,7 @@
     "post-quantum"
    ],
    "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
+   "related_cluster_id": "cluster:0130fbf89e47f593",
    "is_backfill": false,
    "first_run_baseline": false,
    "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
@@ -73426,6 +75375,45 @@
   },
   {
    "schema_version": "1.0",
+   "item_id": "sha256:2156ac31c22aa669e920d0dba87ac8c9e6239c8e916c6a8d4f7190dfb8efa6b5",
+   "source": {
+    "source_id": "gn_btc_etf_institutional",
+    "name": "Google News — Bitcoin ETF & institutional",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%22Bitcoin%20ETF%22%20OR%20%22spot%20Bitcoin%20ETF%22%20OR%20%22institutional%20Bitcoin%22%20OR%20%22Bitcoin%20ETF%20inflows%22%20OR%20%22Bitcoin%20ETF%20outflows%22&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMinwFBVV95cUxNbGE3NUJyN0J0bGlDdkVzcFhjWXdOQURNTEZKWTJ4U0swNVZ2SW9fdTdzdGZNbVc1cDB3bEwyQkhILXhnN1pXNXNSc2lQNVRReGlranhHZGpNMktUZTdVNnFmS3BZZ2d4SFZrYWdrdkNOWC1MY2xXNnlKOThnQ0NUQmZzeFdJVS16V096RWNTV2hSRkJZRlVyRlJqbFNkbTQ",
+   "title": "BlackRock’s Bitcoin ETF Sees Record $541 Million Outflow in a Single Day - Yahoo Finance",
+   "summary": null,
+   "publisher": "Yahoo Finance",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbGE3NUJyN0J0bGlDdkVzcFhjWXdOQURNTEZKWTJ4U0swNVZ2SW9fdTdzdGZNbVc1cDB3bEwyQkhILXhnN1pXNXNSc2lQNVRReGlranhHZGpNMktUZTdVNnFmS3BZZ2d4SFZrYWdrdkNOWC1MY2xXNnlKOThnQ0NUQmZzeFdJVS16V096RWNTV2hSRkJZRlVyRlJqbFNkbTQ?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbGE3NUJyN0J0bGlDdkVzcFhjWXdOQURNTEZKWTJ4U0swNVZ2SW9fdTdzdGZNbVc1cDB3bEwyQkhILXhnN1pXNXNSc2lQNVRReGlranhHZGpNMktUZTdVNnFmS3BZZ2d4SFZrYWdrdkNOWC1MY2xXNnlKOThnQ0NUQmZzeFdJVS16V096RWNTV2hSRkJZRlVyRlJqbFNkbTQ?oc=5",
+   "published_at_raw": "Thu, 19 Nov 2026 08:00:00 GMT",
+   "published_at_utc": "2026-11-19T08:00:00Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET",
+    "ETF_INSTITUTIONAL"
+   ],
+   "matched_keywords": [
+    "bitcoin",
+    "etf",
+    "blackrock"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:f8ec29020f3a497d35bdeb5b14a557a6d7aec6423cca6db1a1e65187bdbbb9b1",
    "source": {
     "source_id": "gn_geopolitical_financial",
@@ -76125,6 +78113,46 @@
   },
   {
    "schema_version": "1.0",
+   "item_id": "sha256:45d126446291f023a56b1af4fa5ca6f219d0bd795832adde1824baef495d2680",
+   "source": {
+    "source_id": "gn_crypto_exchange_risk",
+    "name": "Google News — Crypto exchange risk",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=crypto%20exchange%20%28insolvency%20OR%20bankruptcy%20OR%20%22withdrawals%20suspended%22%20OR%20hack%20OR%20exploit%20OR%20%22proof%20of%20reserves%22%20OR%20outage%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMilgFBVV95cUxNNFFjYl9LMUZsLVc3aDB3UmpoR3l6MGVxZ001eU16UVh4WWlzM1ZoRWJHTjU5Z1dObm9OVzFNYlpSUFdCd0c3eTVUMFNZdUNMbWZsRnZnSlZyaGhsRE51VHVIZnljZDU2QWF0cGt0ZEZfeVdzd2s3WGpyQXlUUm1kcEdDZlZaZHlUYlBHcmVwcEt0YVJ4MUHSAZYBQVVfeXFMTnp0eFpCRi00X2V4aXNEMjNrZE1iX3BNX1hLSWhTYWhwcVVIYjlPTmdRWmh2bUpqLXVTY2JzTDJvamlfSHJ6d1gzaHExNlF3eTZaQzZnX1JCMXM5WnNqVDlrQmdNYVI4bEx4amF5bmtkLXEyWE42OUliMldSRlVIQS02LXNGX0s2eXctQy1GUDRTZXlNUTB3",
+   "title": "FBI blames North Korea for $6 billion Binance Heist — Biggest cryptocurrency theft in history - DW.com",
+   "summary": null,
+   "publisher": "DW.com",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNFFjYl9LMUZsLVc3aDB3UmpoR3l6MGVxZ001eU16UVh4WWlzM1ZoRWJHTjU5Z1dObm9OVzFNYlpSUFdCd0c3eTVUMFNZdUNMbWZsRnZnSlZyaGhsRE51VHVIZnljZDU2QWF0cGt0ZEZfeVdzd2s3WGpyQXlUUm1kcEdDZlZaZHlUYlBHcmVwcEt0YVJ4MUHSAZYBQVVfeXFMTnp0eFpCRi00X2V4aXNEMjNrZE1iX3BNX1hLSWhTYWhwcVVIYjlPTmdRWmh2bUpqLXVTY2JzTDJvamlfSHJ6d1gzaHExNlF3eTZaQzZnX1JCMXM5WnNqVDlrQmdNYVI4bEx4amF5bmtkLXEyWE42OUliMldSRlVIQS02LXNGX0s2eXctQy1GUDRTZXlNUTB3?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNFFjYl9LMUZsLVc3aDB3UmpoR3l6MGVxZ001eU16UVh4WWlzM1ZoRWJHTjU5Z1dObm9OVzFNYlpSUFdCd0c3eTVUMFNZdUNMbWZsRnZnSlZyaGhsRE51VHVIZnljZDU2QWF0cGt0ZEZfeVdzd2s3WGpyQXlUUm1kcEdDZlZaZHlUYlBHcmVwcEt0YVJ4MUHSAZYBQVVfeXFMTnp0eFpCRi00X2V4aXNEMjNrZE1iX3BNX1hLSWhTYWhwcVVIYjlPTmdRWmh2bUpqLXVTY2JzTDJvamlfSHJ6d1gzaHExNlF3eTZaQzZnX1JCMXM5WnNqVDlrQmdNYVI4bEx4amF5bmtkLXEyWE42OUliMldSRlVIQS02LXNGX0s2eXctQy1GUDRTZXlNUTB3?oc=5",
+   "published_at_raw": "Sun, 01 Nov 2026 07:00:00 GMT",
+   "published_at_utc": "2026-11-01T07:00:00Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "EXCHANGE_COUNTERPARTY",
+    "CUSTODY_CYBERSECURITY",
+    "CRYPTO_INDUSTRY"
+   ],
+   "matched_keywords": [
+    "binance",
+    "theft",
+    "cryptocurrency"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:5b40697250ad7cd368575cce342026290c436f4f15541cd43b8c72dc4d383217",
    "source": {
     "source_id": "gn_crypto_exchange_risk",
@@ -76390,6 +78418,44 @@
     "binance",
     "hack",
     "blockchain"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:fd5d73af335acae514dd732200ff97a5620ce9aeda76b36d24e6de18ea78a8a5",
+   "source": {
+    "source_id": "gn_crypto_exchange_risk",
+    "name": "Google News — Crypto exchange risk",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=crypto%20exchange%20%28insolvency%20OR%20bankruptcy%20OR%20%22withdrawals%20suspended%22%20OR%20hack%20OR%20exploit%20OR%20%22proof%20of%20reserves%22%20OR%20outage%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMiogFBVV95cUxPN010R19iaW9UaHJoMDMwVkpycVAyb0FYb29OSUxGM3kzUW0xSTRVN3BsczBkQVNPeVd5a25qSk1MRmxISkF3Z203SnRIcFhydFBLdmlNOFZ1bnNtZmg0WGh6N2h2MV9DVkVPM2EyQ0JGemxYX1hLYlRsSE93OUNzeFJRV2ZUQkZfTXZnSEYtWjFOU1BnSGVVeGpvM1N5WElBUXc",
+   "title": "World’s largest crypto exchange hit by world’s largest heist - WRAL",
+   "summary": null,
+   "publisher": "WRAL",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN010R19iaW9UaHJoMDMwVkpycVAyb0FYb29OSUxGM3kzUW0xSTRVN3BsczBkQVNPeVd5a25qSk1MRmxISkF3Z203SnRIcFhydFBLdmlNOFZ1bnNtZmg0WGh6N2h2MV9DVkVPM2EyQ0JGemxYX1hLYlRsSE93OUNzeFJRV2ZUQkZfTXZnSEYtWjFOU1BnSGVVeGpvM1N5WElBUXc?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN010R19iaW9UaHJoMDMwVkpycVAyb0FYb29OSUxGM3kzUW0xSTRVN3BsczBkQVNPeVd5a25qSk1MRmxISkF3Z203SnRIcFhydFBLdmlNOFZ1bnNtZmg0WGh6N2h2MV9DVkVPM2EyQ0JGemxYX1hLYlRsSE93OUNzeFJRV2ZUQkZfTXZnSEYtWjFOU1BnSGVVeGpvM1N5WElBUXc?oc=5",
+   "published_at_raw": "Fri, 30 Oct 2026 07:00:00 GMT",
+   "published_at_utc": "2026-10-30T07:00:00Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "EXCHANGE_COUNTERPARTY",
+    "CRYPTO_INDUSTRY"
+   ],
+   "matched_keywords": [
+    "exchange",
+    "crypto"
    ],
    "category_origin": "rule_based_heuristic",
    "related_cluster_id": null,
@@ -79140,6 +81206,40 @@
     "stablecoin",
     "issuer"
    ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:59d7061323a97200f049c2dc9cbda3ced52bcb1ef7ab139dfdf378164affe152",
+   "source": {
+    "source_id": "gn_geopolitical_financial",
+    "name": "Google News — Geopolitical & financial-system stress",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=geopolitical%20OR%20sanctions%20OR%20%22banking%20crisis%22%20OR%20%22bank%20failure%22%20OR%20%22sovereign%20debt%22%20financial%20markets&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMilgFBVV95cUxPUERrNE9CVW5kOEdvOFZWMEJJZHlDNnU4b0tncVo5N3UyVXlaVWZpb2dmVGZoQk8tcE9IcUhKRjg5Z1BDaXBmNlA2eTBzVU1QTkhZb0k5NWQ1dUZhRnBuRXBycXZINVFpNGl1dnJkQjd1SjdpOVZPTjNfZEVhY2tGME1tRnQxNm02UWRkSjJEWkptcDRENVE",
+   "title": "Building resilience to global financial shocks in emerging markets - CEPR",
+   "summary": null,
+   "publisher": "CEPR",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUERrNE9CVW5kOEdvOFZWMEJJZHlDNnU4b0tncVo5N3UyVXlaVWZpb2dmVGZoQk8tcE9IcUhKRjg5Z1BDaXBmNlA2eTBzVU1QTkhZb0k5NWQ1dUZhRnBuRXBycXZINVFpNGl1dnJkQjd1SjdpOVZPTjNfZEVhY2tGME1tRnQxNm02UWRkSjJEWkptcDRENVE?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUERrNE9CVW5kOEdvOFZWMEJJZHlDNnU4b0tncVo5N3UyVXlaVWZpb2dmVGZoQk8tcE9IcUhKRjg5Z1BDaXBmNlA2eTBzVU1QTkhZb0k5NWQ1dUZhRnBuRXBycXZINVFpNGl1dnJkQjd1SjdpOVZPTjNfZEVhY2tGME1tRnQxNm02UWRkSjJEWkptcDRENVE?oc=5",
+   "published_at_raw": "Tue, 22 Sep 2026 07:00:00 GMT",
+   "published_at_utc": "2026-09-22T07:00:00Z",
+   "first_seen_at_utc": "2026-12-18T00:27:47Z",
+   "fetched_at_utc": "2026-12-18T00:27:47Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "GENERAL_UNCLASSIFIED"
+   ],
+   "matched_keywords": [],
    "category_origin": "rule_based_heuristic",
    "related_cluster_id": null,
    "is_backfill": false,
