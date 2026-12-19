@@ -6,14 +6,14 @@
    "last_modified": "Fri, 20 Nov 2026 15:10:10 GMT"
   },
   "bitcoin_optech": {
-   "etag": "W/\"7cc982edb6ddd25955959e740b26b2fb-ssl\""
+   "etag": "W/\"c78c59ad4e8ad105e8434204c071054f-ssl\""
   },
   "coinbase_status": {
-   "etag": "W/\"95de8c6b0aff0ce8d97613e11a3ca34d\""
+   "etag": "W/\"bc0336720913a7a8f63f80765e5df004\""
   },
   "coindesk_all": {
-   "etag": "W/\"SSv7ie5sybyUaTUO_CsIx7SSxUG\"",
-   "last_modified": "Fri, 18 Dec 2026 23:42:28 GMT"
+   "etag": "W/\"DyPkABzKALZ8iGD3pfyo0XOJw_f\"",
+   "last_modified": "Sat, 19 Dec 2026 15:00:00 GMT"
   },
   "fed_all_releases": {
    "etag": "W/\"c1cf326b658edd1:0\"",
@@ -24,15 +24,15 @@
    "last_modified": "Wed, 09 Dec 2026 19:00:03 GMT"
   },
   "kraken_status": {
-   "etag": "W/\"f102bb497a138bbc3a414da3124a7c57\""
+   "etag": "W/\"3ca6aa013c2cc687e23a37c96725c97c\""
   },
   "nist_news": {
-   "etag": "\"1797676289-gzip\"",
-   "last_modified": "Sat, 19 Dec 2026 10:31:29 GMT"
+   "etag": "\"1797694276-gzip\"",
+   "last_modified": "Sat, 19 Dec 2026 15:31:16 GMT"
   },
   "sec_press_releases": {
-   "etag": "\"1797677478\"",
-   "last_modified": "Sat, 19 Dec 2026 10:51:18 GMT"
+   "etag": "\"1797694622\"",
+   "last_modified": "Sat, 19 Dec 2026 15:37:02 GMT"
   },
   "theblock_all": {
    "etag": "W/\"56446adf6f3368bf295785a1bea23b60\"",
