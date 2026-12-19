@@ -14,7 +14,7 @@
    ],
    "urgency": "P0_CRITICAL",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "kw:bankruptcy"
    ],
@@ -180,37 +180,6 @@
    ]
   },
   {
-   "event_id": "event:3dcc5f8baf6d800c",
-   "cluster_id": null,
-   "headline": "Brazil's Senate approves crypto rules designed to keep customer assets out of an exchange's bankruptcy estate - Latin Times",
-   "primary_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS2xib2tMTHJsRG9oOC1hV3huQ3lZcFJFbEd0YS00MUFpNGMtNDVwTDF5cEpYbnE2T1lZN1hWcjhVdzB0bHc5RS0yRlZ0M2RybzBUNUpvUVd6QzdKUW1UZS1qNWpxVmFzQjRoZnZYSnVBa2tUanB6LTl6RWw0TFZZZUJfWl9GN1BFdnE2S0t4UQ?oc=5",
-   "primary_category": "CRYPTO_INDUSTRY",
-   "categories": [
-    "CRYPTO_INDUSTRY",
-    "EXCHANGE_COUNTERPARTY",
-    "REGULATION_LEGAL"
-   ],
-   "urgency": "P0_CRITICAL",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "kw:bankruptcy"
-   ],
-   "first_seen_at_utc": "2026-12-17T10:26:51Z",
-   "last_updated_at_utc": "2026-12-17T05:09:57Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_crypto_exchange_risk"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:dc54e675c069d171578e2f45bcd0ac1357444179775db1e787cde0a5bd2b0096"
-   ]
-  },
-  {
    "event_id": "event:55abbde67af2a4b0",
    "cluster_id": null,
    "headline": "PNUT Deposits - Upcoming Migration",
@@ -298,6 +267,189 @@
    ]
   },
   {
+   "event_id": "event:ef4ed29528b5c2b6",
+   "cluster_id": null,
+   "headline": "Microsoft's 2027 Post-Quantum Cryptography Target - NeoTeo",
+   "primary_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNc09LZ19UTzdIX0xIMzR2blRJV1ZQcGR6Zzk0Nl9mcm0ybTNCQkNJZVBKdGtwelhMVkE0QXAyX2dtMGJPa3dIZVpXdDkzMVdZNUI4eV9lZzZiY0Zmcnh0RngxZnBZYUFldmphUXNYNHZTN3VBZmswZ3JERkdlbG5uVHR3?oc=5",
+   "primary_category": "PROTOCOL_QUANTUM_SECURITY",
+   "categories": [
+    "PROTOCOL_QUANTUM_SECURITY"
+   ],
+   "urgency": "P1_HIGH",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "kw:quantum",
+    "kw:post-quantum"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-19T05:09:33Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_protocol_quantum"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:94c7c1bfaa10e35003550dcbc492d1cd742690fa0aeb9606b8dd937c5f9cf852"
+   ]
+  },
+  {
+   "event_id": "event:1f8842b9ae3559e7",
+   "cluster_id": null,
+   "headline": "Binance hack: How the biggest crypto heist unfolded — the mystery firm, North Korea links behind $6.3 billion theft - Livemint",
+   "primary_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQaC15ZnlBdmw2c2VfaUszU1AwOUVhYUpGb1JkNzJMeGFGaXd6VlJYVjFEek0yOEJxbFF6ZkcwUVc0WFNESThFeGI2NWJMSDgtZ3hyTE14elhvOUZxXzN5c1E0a2cxUzF4aXBQUW03bkJDaTJjSTRpdzNNbXRFWmxKaXBsWVpGRHYwX0QzRlpuemxya0w2UjMwNW4yREhkU2N4d212RVZZUmxUZEZkYi01LU1YQlNUZUJGQ0JNRWptbnZCYXJ5V0lWRDJxNEtZcmh2blFyNGRqVHhPQ1pSSWlTUzZLbVoxajl3RnVxVDFkQzNsbjFSY0Z5SHF6cDNYREnSAYQCQVVfeXFMTjhBcUh6WGRyeldldnBDRW9VVHNUa09wTlRLYk9JODFReG1ZX2J6LWl2MjVRcDYySGJFSk8yblo0WGxHYjBSM0xGQU9udnNaRmVROEJsUkdkNVNUdDRrNWpKVGJZbmlyeEY3UFpEaEhvaWtlSUpsaXBBRzlTakhzbUl1M2tCcERwNl8yb3pwTUZMR1BxV3hPcEVWa0RndGwxcjUwMkJMVGZwTmdNdVRZdTV1RDZOdWh4ZEhTZTd0Rjc3R0MtRHBMdEVpc1dWRHV6RzZtZ1YzcENfVnZKQ2l2UEFNajFCeXR5bzVrTklTV1Z1QUNXY0lRNEJGbXVlV2djdGVFcEY?oc=5",
+   "primary_category": "CRYPTO_INDUSTRY",
+   "categories": [
+    "CRYPTO_INDUSTRY",
+    "CUSTODY_CYBERSECURITY",
+    "EXCHANGE_COUNTERPARTY"
+   ],
+   "urgency": "P1_HIGH",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "kw:hack"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-19T03:25:43Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_crypto_exchange_risk"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:9f2e8a8682a182fc7f34fff05a91c89b83584cdaf98361aa69033b0a31932ea7"
+   ]
+  },
+  {
+   "event_id": "event:b11a230f42bf0e15",
+   "cluster_id": null,
+   "headline": "Aptos puts post-quantum account signatures to governance vote - Crypto Briefing",
+   "primary_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLTYzc1U1dDVOT0swTlhrbEYwQmpDNXJ1N0FZVVZ0WnhDaW5GYklORE5XdHhGRmpnbERxMHc4cVpEZnNTQk9YcmpHUFR4dVhpelNUUHN5dHlnRlNYMWxfdjhnOUdfRzVJU3Q1RGt0bVB1SFZrOWtGaVd4UHFRbkhMbHZ1UzBpSmRkcDhvUnZFU0hGUVE?oc=5",
+   "primary_category": "CRYPTO_INDUSTRY",
+   "categories": [
+    "CRYPTO_INDUSTRY",
+    "PROTOCOL_QUANTUM_SECURITY"
+   ],
+   "urgency": "P1_HIGH",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "kw:quantum",
+    "kw:post-quantum"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-19T03:10:42Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_protocol_quantum"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:0bd5015347dc69d4b22c656861d31c7883cb4f987c97e8a3ee36bd708183ece0"
+   ]
+  },
+  {
+   "event_id": "event:e6dcb54159f02f84",
+   "cluster_id": null,
+   "headline": "Curtis, Kaine Introduce Legislation to Crack Down on Unfair Medical Debt Collections, Cap Interest Rates - Senator John Curtis (.gov)",
+   "primary_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbHRIZ2w5bzNkNXktSzZqOUlhemVzUHpXMXFfVnFac2wzXzJ2dXU5dHQ4VnVjcEFFbldoQnZYY0J2UHRkZDdYamMtMnhKRVFkNjZnSDJhYTRtMmJkaFZnLXpzYnU3bWNiR0J0OG9kajdrMXlnbTNQRDF3Z3JkZmp0UC03V2tuYmtJdGtkZXdEbF8tUG1QbW4yYUpyQXB5NEMwY1pRek1rSVpFaURHRnZBUjBXeVFiTno4ZjAyUnVlcWVvM1JJY3VmckZaTmFmSnAyNkdySkZvMk5PTXl6TlFWZ0ZJeVBTcEJBSWtpanZR?oc=5",
+   "primary_category": "MACRO_POLICY",
+   "categories": [
+    "MACRO_POLICY",
+    "REGULATION_LEGAL"
+   ],
+   "urgency": "P1_HIGH",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "kw:interest rate"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-19T01:34:56Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_macro_fed"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:54745cc9f4824ed61f333f4df53624e54f7bb60c21031d1e59e11869c3804b63"
+   ]
+  },
+  {
+   "event_id": "event:5d0f901281359c0b",
+   "cluster_id": null,
+   "headline": "Notice of scheduled asset delistings - August 2026",
+   "primary_url": "https://status.kraken.com/incidents/7szt804285n6",
+   "primary_category": "ETF_INSTITUTIONAL",
+   "categories": [
+    "ETF_INSTITUTIONAL",
+    "EXCHANGE_COUNTERPARTY"
+   ],
+   "urgency": "P1_HIGH",
+   "credibility_class": "T1_OFFICIAL",
+   "lifecycle_state": "CORROBORATED",
+   "triage_reasons": [
+    "official_t1_source",
+    "kw:liquidation"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-19T00:45:11Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "kraken_status"
+   ],
+   "source_tiers": [
+    "T1"
+   ],
+   "item_ids": [
+    "sha256:2348dfe5cb2df3024076b6e0709729db22f4cfa0cc7c0acdffcbcbe5dd7f82ff"
+   ]
+  },
+  {
+   "event_id": "event:1865703b25aa1872",
+   "cluster_id": null,
+   "headline": "MSFT: Microsoft Joins Post-Quantum Cryptography Alliance - GuruFocus",
+   "primary_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZkUzZFphY003OG9XTzJMUEZLWC1Vai01Q3MyMjQwdmlJMXpMTzdJWF85SFBKMWd3RjYtdFlBVUJxMzJRcWZDbThIdjFienVCanBDd2dXU2x1Z2ppRlFMUmFPR3NINjE1YUE2UzBTRGM4bWlKaTdaQTJQbDVxTXpDcFlvdHRJV0FTZHpqSEFvZi1iT1JYeWlEdA?oc=5",
+   "primary_category": "PROTOCOL_QUANTUM_SECURITY",
+   "categories": [
+    "PROTOCOL_QUANTUM_SECURITY"
+   ],
+   "urgency": "P1_HIGH",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "kw:quantum",
+    "kw:post-quantum"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-19T00:21:03Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_protocol_quantum"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:76c65311d643af4038c27808c998590935fc61ea183c51939a0583b7f54a2904"
+   ]
+  },
+  {
    "event_id": "event:54239cb1ab8ecb30",
    "cluster_id": null,
    "headline": "Trump suggests he wants to try again to fire Fed’s Cook, citing interest rates - Politico",
@@ -308,7 +460,7 @@
    ],
    "urgency": "P1_HIGH",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "kw:interest rate"
    ],
@@ -338,7 +490,7 @@
    ],
    "urgency": "P1_HIGH",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "kw:quantum",
     "kw:post-quantum"
@@ -358,6 +510,36 @@
    ]
   },
   {
+   "event_id": "event:29c432758976170d",
+   "cluster_id": null,
+   "headline": "Bitcoin users may need custodians to prove their wallets have quantum protection - CryptoSlate",
+   "primary_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV0dGQWU1ZHNrRjJESVBFb3l6UldQWmFyY0ZtaFplRUJBTHdteFdITFA2azRzZ0lRMmdYRE5EUk1JOWRhRS1HNWhVenB5VnNPQW1EMmgzbnFDam4xZ0lqLTFJeDNhM2s3LVNiZ0c0RndvblZHOVl0OWhyUVZCcDhIZFF5d1lUWFl6dzRKYUFBNERtNnBNSHE0WmlKSlFKcHA3bHdVaFJ6clA?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET",
+    "PROTOCOL_QUANTUM_SECURITY"
+   ],
+   "urgency": "P1_HIGH",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "kw:quantum"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-18T23:40:53Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_breaking"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:06fb0df171f362bf5bce54fe848e245a6f9278e4dd242152f6b624382ef02dfb"
+   ]
+  },
+  {
    "event_id": "event:d2796cb432717d13",
    "cluster_id": null,
    "headline": "D-Wave Quantum stock rises 8% after Reuters reports JPMorgan's post-quantum encryption push - Crypto Briefing",
@@ -369,7 +551,7 @@
    ],
    "urgency": "P1_HIGH",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "kw:quantum",
     "kw:post-quantum"
@@ -399,7 +581,7 @@
    ],
    "urgency": "P1_HIGH",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "kw:federal reserve"
    ],
@@ -429,7 +611,7 @@
    ],
    "urgency": "P1_HIGH",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "kw:quantum"
    ],
@@ -459,7 +641,7 @@
    ],
    "urgency": "P1_HIGH",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "kw:liquidation"
    ],
@@ -488,7 +670,7 @@
    ],
    "urgency": "P1_HIGH",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "kw:quantum",
     "kw:post-quantum"
@@ -518,7 +700,7 @@
    ],
    "urgency": "P1_HIGH",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "kw:quantum",
     "kw:post-quantum"
@@ -538,6 +720,38 @@
    ]
   },
   {
+   "event_id": "event:9194239609357d85",
+   "cluster_id": null,
+   "headline": "Mercado Bitcoin Reopens Crypto Withdrawals After Nov. 2 Hack - CoinMarketCap",
+   "primary_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbl9XSW55TXY0bnZIdTVFNlFZT3h5OENWR3l3eUtVbnR3OHEtZlluYXBIS0R0RVBmZE45akJmbGVyamZEbWRmdk9WUURDeW1wRnZjMnc0SU92VHh1MmNnLXMyRGdneGZDYzNXa3Bmak9keVp6ZWcyNGtGNnltcWtwYnpMeVdNekFwWl9JY0dYUF9NaU1zU2tCaTdWNW4?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET",
+    "CRYPTO_INDUSTRY",
+    "CUSTODY_CYBERSECURITY",
+    "EXCHANGE_COUNTERPARTY"
+   ],
+   "urgency": "P1_HIGH",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "kw:hack"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-18T21:30:00Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_crypto_exchange_risk"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:4b4d0efc613c531205d4292356261d19685f4286bf6e1d338cf31cb602c4bf67"
+   ]
+  },
+  {
    "event_id": "event:40700b0e02b38c77",
    "cluster_id": null,
    "headline": "IonQ stock jumps about 11% after JPMorgan sets post-quantum encryption target - Crypto Briefing",
@@ -549,7 +763,7 @@
    ],
    "urgency": "P1_HIGH",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "kw:quantum",
     "kw:post-quantum"
@@ -609,7 +823,7 @@
    ],
    "urgency": "P1_HIGH",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "kw:rate hike"
    ],
@@ -638,7 +852,7 @@
    ],
    "urgency": "P1_HIGH",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "kw:quantum",
     "kw:post-quantum"
@@ -668,7 +882,7 @@
    ],
    "urgency": "P1_HIGH",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "kw:quantum"
    ],
@@ -699,7 +913,7 @@
    ],
    "urgency": "P1_HIGH",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "kw:hack"
    ],
@@ -939,7 +1153,7 @@
    ],
    "urgency": "P1_HIGH",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "kw:quantum"
    ],
@@ -1028,7 +1242,7 @@
    ],
    "urgency": "P1_HIGH",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "kw:quantum",
     "kw:post-quantum"
@@ -1045,6 +1259,35 @@
    ],
    "item_ids": [
     "sha256:1568852e0b32a0af7f1b13f5dee624b4023148cd98caa52953dadd12963e2e92"
+   ]
+  },
+  {
+   "event_id": "event:60736746c7d34800",
+   "cluster_id": null,
+   "headline": "The Federal Reserve Moves To Restore Regulatory Tailoring - The American Action Forum",
+   "primary_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUFpWZldxTThyU0ZNdTRiWkVsb2ZxaV9DTlZQZWdnLURzR2ZWN0ZhZ2o5VU0wVDF6RzdjcklkZUtsSFNhSTFkWktxTzlNN3BGSzRfZVlxMDFhNXlxZEMzNGlTNWJad1Y1SlFud2tpVkpEamVMWVRlbFhrTTJuVnpRUGFoMXdlWF9QRldydGFHYnNxNTZSU294Q2hVYktUSDA4TE9xQw?oc=5",
+   "primary_category": "MACRO_POLICY",
+   "categories": [
+    "MACRO_POLICY"
+   ],
+   "urgency": "P1_HIGH",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "kw:federal reserve"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-18T19:11:53Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_macro_fed"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:fccaf88844b780d9cde4cff8769e2c03dc15edca415e53bb3fa17fdd8261d0ba"
    ]
   },
   {
@@ -1177,7 +1420,7 @@
    ],
    "urgency": "P1_HIGH",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "kw:quantum"
    ],
@@ -1343,6 +1586,36 @@
    ]
   },
   {
+   "event_id": "event:2582c37d2c3725ca",
+   "cluster_id": null,
+   "headline": "Congress, Not Warsh, Raised Interest Rates - The Heritage Foundation",
+   "primary_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaGEzUGhpUTl4cEo5UVJ2STdwS1lCLU1aTVc1Tk82LVYxczcxdFdMMm1PYm5GVXdLQi1XcVZDOWE2WXQ1eGxCSDFHWXp5bjhXQVB0ZWp4T1dJSnVla2RaMXp3cUFMYk5ZbDVYdFdKY0I4eWk2OWFLQktHTENGOUFvZTBmYk92OUZWeF9ocGVNdU5BcnkzSF94R1J2WHM?oc=5",
+   "primary_category": "MACRO_POLICY",
+   "categories": [
+    "MACRO_POLICY",
+    "REGULATION_LEGAL"
+   ],
+   "urgency": "P1_HIGH",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "kw:interest rate"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-18T18:01:50Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_macro_fed"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:1a2e8536496d4c2f0252970b6be271581e6e301f1eceb1445c1371beb2d9e864"
+   ]
+  },
+  {
    "event_id": "event:50970e164a3aee26",
    "cluster_id": null,
    "headline": "Anchorage Digital says it moved real Bitcoin through a quantum-resistant vault - TradingView",
@@ -1404,13 +1677,14 @@
   },
   {
    "event_id": "event:b81a38861393e116",
-   "cluster_id": null,
-   "headline": "Trezor says it is ready to support post-quantum Bitcoin signing - TradingView",
-   "primary_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOVQteUt6cjJicG9NZGRBLWJyMWljRTdOR2YyY094cEhaa3lJanZQMGlfVGdVR3A5a05vT0xkOGdMWUZza2U5ZWU4U1czcEk4cEhmQ2ZkRjdWNktJanJRcUQyN2VWU2tPeGlIcmM0Ty1INkowOEpEbjVNakp6bU11OWlwRUw2cjhON0RNQVdNeGg3YVVHRDBtcThQUlN4dUVyQTIyUnZoTFBzMUJ0NG9aUkpyWXFjVExYM0hLQTY1aENmV1dKNDBn?oc=5",
+   "cluster_id": "cluster:71cc0fd826914393",
+   "headline": "Trezor says it is ready to support post-quantum Bitcoin signing - Crypto Briefing",
+   "primary_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fWGxvUkduWUhXVlFxQzZDaUNQSDlMNm92ZmI3M21VLVNqU3Q1Y3dPdFVmQUpIcWE4cTBjQnJmbV9yLXZ5d0VyRU5udW90WkFUMDdPWWZ0bWI2UVI2S0IwMDRBUWxBTl9UVEVfTnZFcUY?oc=5",
    "primary_category": "BTC_MARKET",
    "categories": [
     "BTC_MARKET",
-    "PROTOCOL_QUANTUM_SECURITY"
+    "PROTOCOL_QUANTUM_SECURITY",
+    "CRYPTO_INDUSTRY"
    ],
    "urgency": "P1_HIGH",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
@@ -1421,7 +1695,7 @@
    ],
    "first_seen_at_utc": "2026-12-18T21:03:11Z",
    "last_updated_at_utc": "2026-12-18T17:39:14Z",
-   "item_count": 1,
+   "item_count": 2,
    "independent_source_count": 1,
    "source_ids": [
     "gn_btc_protocol_quantum"
@@ -1430,6 +1704,7 @@
     "T3"
    ],
    "item_ids": [
+    "sha256:07b4456336e4e2c7b12b6a67afcb9eed076ca216d465ded5a3cf5379725e23d3",
     "sha256:669d35c9958fc84ec164319a87cf67bccd28c65d79c9da1da587cb33b28fab9f"
    ]
   },
@@ -1444,7 +1719,7 @@
    ],
    "urgency": "P1_HIGH",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "kw:hack"
    ],
@@ -1597,7 +1872,7 @@
    ],
    "urgency": "P1_HIGH",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "kw:quantum"
    ],
@@ -1674,6 +1949,36 @@
    ],
    "item_ids": [
     "sha256:35f833f53d50514e8a9b51621c2033c1064dff234156029022d241b29f06fae1"
+   ]
+  },
+  {
+   "event_id": "event:dd5884ea097207ab",
+   "cluster_id": null,
+   "headline": "Prepare for post-quantum cryptography by modernizing your IT estate - Microsoft Azure",
+   "primary_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQREhEM05ycHo5OVVEVmdodDRTWWxZeEE3RTBoejhJSWI0V2J0VEE4NHd4X1ZLVlpHbW9RSWcyU2dpUVl1cUZpaHRGckhfZGxUTGZ0MF85Q3pud2hzSUlFTV9XbGdBRkdBajJ3LVNIdnVOb19tV05tcVpqMTY5VGx3VGlvbVpkdTRJRFlPbg?oc=5",
+   "primary_category": "PROTOCOL_QUANTUM_SECURITY",
+   "categories": [
+    "PROTOCOL_QUANTUM_SECURITY"
+   ],
+   "urgency": "P1_HIGH",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "kw:quantum",
+    "kw:post-quantum"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-18T17:00:25Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_protocol_quantum"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:d67d81f7a0b2cdbedada98a632d176bc5212462732ed4da52d73b8ec13073f41"
    ]
   },
   {
@@ -1784,7 +2089,7 @@
    ],
    "urgency": "P1_HIGH",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "kw:quantum",
     "kw:post-quantum"
@@ -2794,7 +3099,7 @@
    ],
    "urgency": "P1_HIGH",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "kw:quantum",
     "kw:post-quantum"
@@ -2945,7 +3250,7 @@
    ],
    "urgency": "P1_HIGH",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "kw:quantum",
     "kw:post-quantum"
@@ -3005,7 +3310,7 @@
    ],
    "urgency": "P1_HIGH",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "kw:quantum",
     "kw:post-quantum"
@@ -3303,7 +3608,7 @@
    ],
    "urgency": "P1_HIGH",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "kw:quantum",
     "kw:post-quantum"
@@ -3630,7 +3935,7 @@
    ],
    "urgency": "P1_HIGH",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "kw:quantum",
     "kw:post-quantum"
@@ -3660,7 +3965,7 @@
    ],
    "urgency": "P1_HIGH",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "kw:quantum",
     "kw:post-quantum"
@@ -4074,6 +4379,35 @@
    ],
    "item_ids": [
     "sha256:d3d3b6ec277cafe78a86051bbcd92438cb4e636c4cdec1780181ded757e360e9"
+   ]
+  },
+  {
+   "event_id": "event:20a555097e6efdf3",
+   "cluster_id": null,
+   "headline": "Bitfinex Review 2026: The 2016 Hack, Safety Record, and Who It Suits - CryptoSlate",
+   "primary_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NZW9ELXZILWVjaDNuS3BwelVydE9kREt3c1Q4TkQwWmQ4MjcyNGhaMVVzdG1OcHNkQUp1ckM0VHlBVnZGd3ZrZnpoQ2Q0bDJ0RVN0cV9udk5SRnVHV1puT1gxOEFFWG1lWE5CS1Q1eVhpb0dl?oc=5",
+   "primary_category": "CUSTODY_CYBERSECURITY",
+   "categories": [
+    "CUSTODY_CYBERSECURITY"
+   ],
+   "urgency": "P1_HIGH",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "kw:hack"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-18T07:49:26Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_crypto_exchange_risk"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:b12b9e3db023578b22652f13afb40a4851df114d6af23a795bb85fc98d7ecf7e"
    ]
   },
   {
@@ -4977,7 +5311,7 @@
    ],
    "urgency": "P1_HIGH",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "kw:quantum"
    ],
@@ -8545,7 +8879,7 @@
    ],
    "urgency": "P1_HIGH",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "kw:quantum",
     "kw:post-quantum"
@@ -8689,388 +9023,83 @@
    ]
   },
   {
-   "event_id": "event:e8379026434f7b58",
+   "event_id": "event:7e6719b540bde157",
    "cluster_id": null,
-   "headline": "AWS says new federal post-quantum encryption standards deployed across industry: Report - Cryptonews.net",
-   "primary_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1SLTJRa0tVZ3RfaUdjTjNQQ19QVkNSZENJWmd5VE0zSkpuUlBUVUhQRFhCeVFKdEM0bjZtOU96R0RIS0h2MUxNWmY3SkF6Q2VNcFU1X3Q1TQ?oc=5",
-   "primary_category": "PROTOCOL_QUANTUM_SECURITY",
-   "categories": [
-    "PROTOCOL_QUANTUM_SECURITY"
-   ],
-   "urgency": "P1_HIGH",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "kw:quantum",
-    "kw:post-quantum"
-   ],
-   "first_seen_at_utc": "2026-12-17T16:52:52Z",
-   "last_updated_at_utc": "2026-12-17T05:28:01Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_btc_protocol_quantum"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:ad10ad50c9ac5ccb98bf794d89b7656786abef41490509b3f14851c8e531c95b"
-   ]
-  },
-  {
-   "event_id": "event:48368ffe573e0454",
-   "cluster_id": null,
-   "headline": "Major privacy coin debuts quantum defenses on its mainnet",
-   "primary_url": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
-   "primary_category": "PROTOCOL_QUANTUM_SECURITY",
-   "categories": [
-    "PROTOCOL_QUANTUM_SECURITY"
-   ],
-   "urgency": "P1_HIGH",
-   "credibility_class": "T2_ESTABLISHED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "established_publisher_t2",
-    "kw:quantum"
-   ],
-   "first_seen_at_utc": "2026-12-17T10:26:51Z",
-   "last_updated_at_utc": "2026-12-17T05:19:56Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "coindesk_all"
-   ],
-   "source_tiers": [
-    "T2"
-   ],
-   "item_ids": [
-    "sha256:f809d61023f1a606806c00d972626965c3277ffb9a53565b36e4f1872d4449b5"
-   ]
-  },
-  {
-   "event_id": "event:37ea9b546e544708",
-   "cluster_id": null,
-   "headline": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
-   "primary_url": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
-   "primary_category": "BTC_MARKET",
-   "categories": [
-    "BTC_MARKET",
-    "PROTOCOL_QUANTUM_SECURITY"
-   ],
-   "urgency": "P1_HIGH",
-   "credibility_class": "T2_ESTABLISHED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "established_publisher_t2",
-    "kw:quantum"
-   ],
-   "first_seen_at_utc": "2026-12-17T10:26:51Z",
-   "last_updated_at_utc": "2026-12-17T04:35:00Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "theblock_all"
-   ],
-   "source_tiers": [
-    "T2"
-   ],
-   "item_ids": [
-    "sha256:ca8879a8c20c88ea7dad9c4855d443ef0702be0dac0e265cc890bcac212792e9"
-   ]
-  },
-  {
-   "event_id": "event:07633d878e0c5e0b",
-   "cluster_id": null,
-   "headline": "Japan interest rates could climb above 2% next year, economists say - Financial Times",
-   "primary_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVHdyclNfNzRGVjNyWVJ0QnBvM0JSanVUWENPSUN5dnpVblRTdGVfcDEwVmhHQVJyTmdRYUZDYk9DeXdsdXBfQzE2NDZvMHFBVG83LU9fUElFejdxUWpXODlrRkJYLWxSVlEzeTZDcTBoaGhYZ25FNUJnZFVsa3N6aXNCU1A?oc=5",
-   "primary_category": "MACRO_POLICY",
-   "categories": [
-    "MACRO_POLICY"
-   ],
-   "urgency": "P1_HIGH",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "kw:interest rate"
-   ],
-   "first_seen_at_utc": "2026-12-17T21:06:51Z",
-   "last_updated_at_utc": "2026-12-17T03:52:36Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_macro_fed"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:99e7fa6f3ef9396a41e93162a6dd6f6b9a42d256f05cd0ee061514f2da16f977"
-   ]
-  },
-  {
-   "event_id": "event:5377340263b042bf",
-   "cluster_id": null,
-   "headline": "AWS says federal post-quantum cryptography standards ready for widespread use - Crypto Briefing",
-   "primary_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVk9qLUk5QVpSYm5Vb18wbkRsSHh0SHZzUl9Jd29kZUxxMVk4VVdJbkJjRDlGdkhyVkc2NjlZQjdTNTFDdUtVcjR5TURyTmVrQ252Q0FySlB5S0NZd2ktYU1HR3o4eEZLSk92VllPZTROZGRCdjVyWlFFc2J5TjZVVzQwbS05aEVPWVcxQnFrQlljZUI1SEpsdmpSRlM1aFZzdUJqM29aWVc?oc=5",
+   "headline": "Crypto Regulation Zambia: Route and Readiness Guide - Global Advisory Experts",
+   "primary_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUW9KWEZIZTBLVTgxZEhXNDhjaS1sT0xRM3ZWQ1BvM0k4TVpDSWpCVENvbjdya2lueV9rblJveXRjRDFCTnhWYVFtOVJlekxZSndpVnZZaW14aVZZa0xKRkhobDF5OWJ0dUNOUzc0ZHdieHZLNGJjS0hGSDVsQzdOLVgtYXJ1VzlicnhaTW9uN21HUUct?oc=5",
    "primary_category": "CRYPTO_INDUSTRY",
    "categories": [
     "CRYPTO_INDUSTRY",
-    "PROTOCOL_QUANTUM_SECURITY"
+    "REGULATION_LEGAL"
    ],
-   "urgency": "P1_HIGH",
+   "urgency": "P2_MONITOR",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
+   "lifecycle_state": "DETECTED",
    "triage_reasons": [
-    "kw:quantum",
-    "kw:post-quantum"
+    "baseline_p2_monitor"
    ],
-   "first_seen_at_utc": "2026-12-17T10:26:51Z",
-   "last_updated_at_utc": "2026-12-17T03:41:00Z",
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-19T05:05:55Z",
    "item_count": 1,
    "independent_source_count": 1,
    "source_ids": [
-    "gn_btc_protocol_quantum"
+    "gn_crypto_regulation"
    ],
    "source_tiers": [
     "T3"
    ],
    "item_ids": [
-    "sha256:eb01a8a247abc15735d742a82be3f12370ab507dbe5fe5bd9e16a6e4c5e9190e"
+    "sha256:cdd00d70f9af68a3aa32e82f48d47128f9786790adad4498dccc54a3194ac324"
    ]
   },
   {
-   "event_id": "event:4cc03c94903c8d96",
-   "cluster_id": null,
-   "headline": "‘Buy What Fear Has Put on Sale’: Strategy CEO Backs Bitcoin As Kevin O’Leary Sees Quantum Computing As Next Big Bet - Stocktwits",
-   "primary_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPR1paMExHZ2Q0TU9VV2doQ2NnLUFiSXd4ODZoUXhlUVJWMkdQN3VwTHVfajdZVENzVkt4Tl91bklCVmhDcnUxQTZVX0t3SVI5aFNYeFlfWXc4SVVZUnVQSjA1WVFQZm1qOTdNY1cwdHhEQWc5T29EckZpVzZ5Q1dLMlk2TEh3WUpsUXpfYmhVMndLQ2Z0WmprUzVMVHIyb1BjRm84aDBMem1WOFRyenRLUTZSekdvZUxKMGpwdTBMVXJTMHRlTm1QZ1FkdDFyMEZqRHhSNHRSQm0yZUxP?oc=5",
+   "event_id": "event:cdb6a2c0028a84e1",
+   "cluster_id": "cluster:03aba10cb5aa7620",
+   "headline": "BTC price range on Dec 19, 2026 at 1am EST Crypto Prediction Market - Robinhood",
+   "primary_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNd3lwLXJjLXJDTWxtQTZ2bTd4SkJLUW03d2FQQW5nNlhyOUxNVVNSbEUwLV9VQnNXNlE0V3FWdVRyRGxpVXRwcnp1NlNhckVpeWcwRjRoczk3VzRKMzJoWFpYaUlza0lqTDdERHM2ODl0amN3aENNTnFQcWtDMkUtXzllelI3eEszVnlOSE5QS3N4b1NxaUdKYnV3YjdsajdOaktzNWwzS2lvX2Z1Z0xrR3I0ckpuQQ?oc=5",
    "primary_category": "BTC_MARKET",
    "categories": [
     "BTC_MARKET",
-    "PROTOCOL_QUANTUM_SECURITY"
+    "CRYPTO_INDUSTRY"
    ],
-   "urgency": "P1_HIGH",
+   "urgency": "P2_MONITOR",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
    "lifecycle_state": "TRACKING",
    "triage_reasons": [
-    "kw:quantum"
+    "baseline_p2_monitor"
    ],
-   "first_seen_at_utc": "2026-12-17T16:52:52Z",
-   "last_updated_at_utc": "2026-12-17T03:20:13Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_btc_protocol_quantum"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:db571ce9ef37c3d5df6177767fb93ae46bd4b99d1d908c59df913d9bc2e84a0f"
-   ]
-  },
-  {
-   "event_id": "event:6f0d95d113cbb2ae",
-   "cluster_id": null,
-   "headline": "Zcash (ZEC) Funding Maintenance",
-   "primary_url": "https://status.kraken.com/incidents/4tkdgsfttm2g",
-   "primary_category": "PROTOCOL_QUANTUM_SECURITY",
-   "categories": [
-    "PROTOCOL_QUANTUM_SECURITY"
-   ],
-   "urgency": "P1_HIGH",
-   "credibility_class": "T1_OFFICIAL",
-   "lifecycle_state": "CORROBORATED",
-   "triage_reasons": [
-    "official_t1_source"
-   ],
-   "first_seen_at_utc": "2026-12-16T17:38:08Z",
-   "last_updated_at_utc": "2026-12-17T03:00:00Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "kraken_status"
-   ],
-   "source_tiers": [
-    "T1"
-   ],
-   "item_ids": [
-    "sha256:a61c69733056ce006241b668f75f557a62de5c6f74a3e32d3f4c26e24f753eb0"
-   ]
-  },
-  {
-   "event_id": "event:bcecf9e870f085bd",
-   "cluster_id": null,
-   "headline": "Bank of England likely to raise interest rates despite steadier inflation - The Independent",
-   "primary_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNHNlcWdveFRUVUNXOE9OR212S3pucTNiNU04NE9jRUFPSHQtck5YN01rVVV3WFFSaml1UnVSQ3NUVFVRY1JzLXB4eDVQYllVRGtvWG9oX20wUFJ6bUtZSUlBS2hqWmlYelVIbU1ZdXJFN3BXdHpENmw4QWJQNGhXb25GRzZSNVdGYXpOcF9zRUpRSkhWVG9iNGVocWd6NkJfT20tV29DaDFQWDlacjRaaHN3?oc=5",
-   "primary_category": "MACRO_DATA_RELEASE",
-   "categories": [
-    "MACRO_DATA_RELEASE",
-    "MACRO_POLICY"
-   ],
-   "urgency": "P1_HIGH",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "kw:interest rate"
-   ],
-   "first_seen_at_utc": "2026-12-17T03:30:31Z",
-   "last_updated_at_utc": "2026-12-17T02:45:00Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_macro_fed"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:d56bc223b5fa45574ca6f2ff272243d8bcbbd0b9c7f88218f4d82a2b0b7e93fb"
-   ]
-  },
-  {
-   "event_id": "event:0da0d12e0ea848d4",
-   "cluster_id": null,
-   "headline": "Researchers Identify 410,000 Bitcoin Private Keys Without Quantum Computing, Exposing Flawed Signature Vulnerability - BigGo Finance",
-   "primary_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BSHpzQXkzemthckE0R3F6QkJ2Tk1jSzBPZ1pNdFYwT2FrWDRHVEkybHlkMDlDcHYzVHNOZVQ3LVZxTVhodHJ6am8zYlMwdS0tMGVaaHpwNGV2QUZlblNGd1hQcC1IU2dUQkFhVkRuZE5KaGw2d0E?oc=5",
-   "primary_category": "BTC_MARKET",
-   "categories": [
-    "BTC_MARKET",
-    "CUSTODY_CYBERSECURITY",
-    "PROTOCOL_QUANTUM_SECURITY"
-   ],
-   "urgency": "P1_HIGH",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "kw:vulnerability",
-    "kw:quantum"
-   ],
-   "first_seen_at_utc": "2026-12-17T10:26:51Z",
-   "last_updated_at_utc": "2026-12-17T02:39:42Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_btc_protocol_quantum"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:1b227644034f0b780bb6caf8c341279754064a0af969739202c2b7ad951a88f7"
-   ]
-  },
-  {
-   "event_id": "event:3b16114627a69df8",
-   "cluster_id": null,
-   "headline": "AWS says federal post-quantum cryptography standards are now deployed - Crypto Briefing",
-   "primary_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84cG01dzlveTI2YmZXNTZzYzUyUkoyTVZ6QlA2bXRHa2Z2bzY0ejl6VUJGd3poT19VTFBKOFh0YmdMWkp5ZElkWlRHTUFzbTdlcE81UlI1U3I2X0xLQTV4WGIxV1hKMTltVVJ2aHFHRTRleTM4ZDc4NzV3aEVEd00?oc=5",
-   "primary_category": "CRYPTO_INDUSTRY",
-   "categories": [
-    "CRYPTO_INDUSTRY",
-    "PROTOCOL_QUANTUM_SECURITY"
-   ],
-   "urgency": "P1_HIGH",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "kw:quantum",
-    "kw:post-quantum"
-   ],
-   "first_seen_at_utc": "2026-12-17T03:30:31Z",
-   "last_updated_at_utc": "2026-12-17T02:09:39Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_btc_protocol_quantum"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:ae3a457cd14bd2713a492d1e027b2710f910f4220ab1fb2d3d5acbf201b962a9"
-   ]
-  },
-  {
-   "event_id": "event:a9561cd40cce5a09",
-   "cluster_id": null,
-   "headline": "Binance Post-Quantum Overhaul Is 80% Done, With One American Wildcard - BeInCrypto",
-   "primary_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LTmlaU3VZZkZBTk42eVR5LWtsaGZ6Z1laemJBa3V3U01vVEFtbS1NSjJQX1c3dm1VQ1ktNHprUXVITjdkaDVVZkhpZzdJYV9wcENtOXhvNmpYWmVFTkw3NDdCRzhHQW1qd2h6ZEJLaFVkdEE?oc=5",
-   "primary_category": "EXCHANGE_COUNTERPARTY",
-   "categories": [
-    "EXCHANGE_COUNTERPARTY",
-    "PROTOCOL_QUANTUM_SECURITY"
-   ],
-   "urgency": "P1_HIGH",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "kw:quantum",
-    "kw:post-quantum"
-   ],
-   "first_seen_at_utc": "2026-12-17T21:06:51Z",
-   "last_updated_at_utc": "2026-12-17T01:50:27Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_btc_protocol_quantum"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:94061bd3a686cbb75cfa85c943e87a163b972669fa8095130e1ab926fd80920a"
-   ]
-  },
-  {
-   "event_id": "event:4e2fc27de42f6a97",
-   "cluster_id": "cluster:0130fbf89e47f593",
-   "headline": "Why Bitcoin’s Post-Quantum Migration Could Wipe Out Billions Even If Nodes Agree - Cryptonews.net",
-   "primary_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80QlRjV3M3dG5MVWdfYXZaZWFUT2lBWk9wbi1EMEpvZ1ZHS1ZQcTQwci0yWVpkYm94VmFaT1FSTl9JUG8zWXhHektreEhzX0ZPcm1FU2kyRko?oc=5",
-   "primary_category": "BTC_MARKET",
-   "categories": [
-    "BTC_MARKET",
-    "PROTOCOL_QUANTUM_SECURITY"
-   ],
-   "urgency": "P1_HIGH",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "kw:quantum",
-    "kw:post-quantum"
-   ],
-   "first_seen_at_utc": "2026-12-17T03:30:31Z",
-   "last_updated_at_utc": "2026-12-17T01:32:59Z",
+   "first_seen_at_utc": "2026-12-19T00:19:59Z",
+   "last_updated_at_utc": "2026-12-19T05:04:04Z",
    "item_count": 2,
    "independent_source_count": 1,
    "source_ids": [
-    "gn_btc_protocol_quantum"
+    "gn_btc_breaking"
    ],
    "source_tiers": [
     "T3"
    ],
    "item_ids": [
-    "sha256:f38d8f67914bdeb9eb3a5582ebe00a5a29d97faf48391ee26f06555c08635046",
-    "sha256:503f5cce47955414db089c2a47ea9a01053893b56f8575eb01feed0e76dbcdae"
+    "sha256:9ce8619c73a41d7419267a0ca2740c9701158aac166f306800a6d2c2e7efffbf",
+    "sha256:9dd929e020416ee04b38b814586823a8436a68e7ad4d69ffc8d6cada5e401ebb"
    ]
   },
   {
-   "event_id": "event:139cdfb0cf3603fa",
+   "event_id": "event:12ae750ef56b07cd",
    "cluster_id": null,
-   "headline": "$485 Million in Liquidations! Bitcoin Falls Below $43,000; Kirkley Warns of Potential Test of $40,000 by Year-End - Moomoo",
-   "primary_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcjZJcWpqVzVpdTB3a0ZVdi1TcDltVi1SdW9YenB6WFBoQ0diVWlkZXdiQUpKSkNnVS1MZkpiU29aWmdweERZcEQzODQ4d3NvekhxQnVrQk9CU0RlblFCSE1BUUVIelVEYW9sMGo3SHpDd2RLT0dpaC1qeEt6eDk4OS03VWNNZGNfeGdMY29HaDR1a1dyMzZIdjliejJ0UXZKQ1ZRNWIweVJqc2FVZWtjeA?oc=5",
+   "headline": "BTC price at 1 AM EST on Dec 19, 2026 - Robinhood",
+   "primary_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLXg5akxXUDUxWDA4akM3VXRJTnFEVVZGYy1WNjNWRmdkMXJKbm1TakNrZWJLZnM0bkhYZmZ6SHZNMy1YY0JoYjVVYXItSzdrU3pmc3BhT0wwclJTdHhSbmNPY0p3Ymc5X2hLTkxwRnZYem4wemR4UU1pNmRiQlh2SFFQUjBFVTVyT2xLQlZnZ1RiVEVlcHpYMHFmVGZzQlJrcXZWM1Mwa2tVZ25vYU1Z?oc=5",
    "primary_category": "BTC_MARKET",
    "categories": [
     "BTC_MARKET"
    ],
-   "urgency": "P1_HIGH",
+   "urgency": "P2_MONITOR",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
+   "lifecycle_state": "DETECTED",
    "triage_reasons": [
-    "kw:liquidation"
+    "baseline_p2_monitor"
    ],
-   "first_seen_at_utc": "2026-12-17T03:30:31Z",
-   "last_updated_at_utc": "2026-12-17T00:47:11Z",
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-19T05:04:03Z",
    "item_count": 1,
    "independent_source_count": 1,
    "source_ids": [
@@ -9080,26 +9109,261 @@
     "T3"
    ],
    "item_ids": [
-    "sha256:cf0377504a86ff5da8ee43f92b8517fac5e81dd86d6e4ac119f7d4530a74aeb3"
+    "sha256:5f08b2d21913cdd691c9e2deb9972d58f127f00bfb79a012257d2fbc34385693"
    ]
   },
   {
-   "event_id": "event:50f29a8329234009",
+   "event_id": "event:65c653c227a8fdf5",
    "cluster_id": null,
-   "headline": "The Dallas Federal Reserve Energy Survey Oil And Gas Outlook Fourth Quarter Results (SPY) - Seeking Alpha",
-   "primary_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcy1HdlQ4ZTVvNmxJVnlma0JWdlRqNXR6QzJYS2xpSkZxd1Jla1pFaXNXaDVsN1Q4RzJ6TllJejNwNm1KSzJHUkpRY1hsMGhIT01Ebnk3a1pTbHhaU3VuakVpYlpFbzZmSnJ1Z3FMUmYxTW1VdGJ3bmk1eFRzdHBhbGZHOWFTWTVuS2VjcFJWcEF4SnVjdXNmc2phVkpaS2Q1NHVhaVQ0N2pKS0tTT0p1aU1iQ283SGt2S0p6ZkRRT3o2QQ?oc=5",
-   "primary_category": "MACRO_POLICY",
+   "headline": "Bitcoin Up Review Features, Trading Claims, Risks, and Honest Verdict - The Arab Tribune",
+   "primary_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPc09HUnhUMDZWX28tQkdVeWFjbWRiN1pRaUx5ckxPNHQ4aVhySVkwTmhtN0h6OTgwRkRmTk00dmZnMDBta3B2d2VzcnFXRFI4UnJVajU4MS1iNFFnejE2N01DeEVwXzNhSW9IQXNtLXduWThFUUhuaXRGRS1INGQ0MFJWVUh1U0liS1NaeGs2V0E1Yk5EVk1OdUhQZ08zQUNqRmZVOFIycXZDNXZMQ2JnMHdWWFp6N3JfVWpfVlZGdjlFNm1hZ000cnYyRGQxcmRxV29XRjhtalZDVEJtREE?oc=5",
+   "primary_category": "BTC_MARKET",
    "categories": [
-    "MACRO_POLICY"
+    "BTC_MARKET"
    ],
-   "urgency": "P1_HIGH",
+   "urgency": "P2_MONITOR",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
+   "lifecycle_state": "DETECTED",
    "triage_reasons": [
-    "kw:federal reserve"
+    "baseline_p2_monitor"
    ],
-   "first_seen_at_utc": "2026-12-17T03:30:31Z",
-   "last_updated_at_utc": "2026-12-17T00:46:31Z",
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-19T04:38:56Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_breaking"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:56050df5bdd821306cf00d0a810e688869b5d9206fa23b30972728d008bfd89d"
+   ]
+  },
+  {
+   "event_id": "event:c95ecbaf54de73c4",
+   "cluster_id": null,
+   "headline": "5 Best Crypto Casinos 2026: Top Bitcoin Casinos with Best Fast Payout & No KYC Casinos Ranked By Experts - Houston Press",
+   "primary_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQb20zVVJqNldkcHRJZm5jS0dzNldyOGU1Z3VZMHBCRlNDcE9WdUtIS0pwLW5uYnNteW5DendJSXBLaDgyeGlCMDZfS2Y5RXhtdkpTcUNDQkFoN3RWaTJSc0VORFM4cjF4SktySUt6OGROcUxPYnJLWVhPVWFHSzNENnpDUHNNT0t0RUJtRTBpSVVDU3F4bDBhbW5VMEE2Uk1HRl9majQxNkhGTl9BaUY0WHF1U0ZXZGZ2UmdIVzE0ZHl6MkZ1aFRXblpqQ25TNDRVR1JQOEhicHI?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET",
+    "CRYPTO_INDUSTRY"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-19T04:29:43Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_breaking"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:03470d732f6f3659a4c2f45c023d74d8263e72651475c141ef4f32bed8ad8e50"
+   ]
+  },
+  {
+   "event_id": "event:a4c9a8f78e7cef36",
+   "cluster_id": null,
+   "headline": "Bitcoin Capitulation Days: Watch the Midpoint, Not Volume for BITSTAMP:BTCUSD by realtrademaster - TradingView",
+   "primary_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd3RLTHl3YXVrdDZYNWpqQ0VtWVF2YWI4TXl2cnJkUTJkdFM2Tm1yWEhjOFFJZWxjbTZJQTh0bFVGN09RQ3dSWDVEd18tUmp5U29yQmNzLTc2VEhScVNRaElrY3JyYlYtZGpvNzZtWWFMc2hrbE0zZlpLZU9VYnIxbW5Ga19CS3R2cWhDcVpMZTdqdXNPZjFZY3BWc3BsU29hcHNtZjBpVWR5QQ?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-19T04:02:18Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_breaking"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:472a5422c01697c378cfefe15193e49b24239a9e3265d8225cc8af9727153f9f"
+   ]
+  },
+  {
+   "event_id": "event:fb4583f34eaf0afb",
+   "cluster_id": null,
+   "headline": "Citi Slashes MSTR Price Target By More Than Half: Bitcoin’s Security Fears Spook Wall Street - Stocktwits",
+   "primary_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPUlVvMzJLb09NdlBUT1M3OGtfbTNWT2NCc0lBNUt0RWFGY29HTEdWWW5GanNqQzlNaWx6SHRMNTlYTjdJX2Z6eXZTcUlhTjBhOGthSWMyQ0VELV9sOFZXS1FqaFdfS2N1SGRMV1dnTWVSVFdSNkdOMDdSNkNPenN2OXpIWncyVER4dVlYNnQ2dHFSRlVvSnliN3NYbzlKblAtbmFqUDljWEJpTDZpWFBXSnlEY0dUOVlibVpGcl85Yzl1X2FPdU5zRUlBajRhSmFJcms2MWo3bVBFVzBwRkY0NUwyRUtOV09IQV9rSDhDWEE2SlMwckVaQWdvWUY?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-19T03:52:00Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_breaking"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:f31d0923d96de3c10d2e394cad051113387802ad85312d9fc1426406830ff686"
+   ]
+  },
+  {
+   "event_id": "event:8a74d2bf576da570",
+   "cluster_id": null,
+   "headline": "SEC News: 20-Year-Old Trading Rules Scrapped, What’s Next? - CryptoRank",
+   "primary_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNc2JHQUNiaFRWQWphT2N5aXgwQXd2bUpFbDBmeng4QldldEFjZFpyWVFuRjNnNDA0VWR1dDRYWDJ1QnBJRF80TkpIOVo3YkxndHZqY2lMa3Zxc1JxT0J2c1ZmNTZ5R2I0NFo0RDY4T3BKd2JyekRFcWo3TUw3b0wyUEdiWWcwNjY3dWw3di1VakVyUEJSeHBpdE5PdnkwNDdpNkJ3?oc=5",
+   "primary_category": "REGULATION_LEGAL",
+   "categories": [
+    "REGULATION_LEGAL"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-19T03:31:34Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_crypto_regulation"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:58a9f169c0e784d45acccd2a4f6420073000eab7c86f24ebfc27cc05111284db"
+   ]
+  },
+  {
+   "event_id": "event:963c8b9b204a907b",
+   "cluster_id": null,
+   "headline": "SEC staff’s new crypto lending position puts Aave and Morpho’s control over yields in focus - CryptoSlate",
+   "primary_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV283bjZNRlBveUh0X19uTkx0d3RWblNtVUNoTDFodHpQUTd2U2pudUxPQ0hvaFBCejBGdXd0NmtHRWpZektRVUZtRTA1d2VTeTl6b0JnUWs5RXlRNW15bHFJZldKTlloemRKSHM5MVNHV0NFRVRycUNmQ0NyNHVwU3BsT0xoRU1xNmc5eE5ZbGNEYnJBV1liMFpsdlNFYk5Uc1NmQUMxMk03Qy1sdDI4SVBsTE8?oc=5",
+   "primary_category": "CRYPTO_INDUSTRY",
+   "categories": [
+    "CRYPTO_INDUSTRY",
+    "REGULATION_LEGAL"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-19T03:30:00Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_crypto_regulation"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:c8e75dcc4b2eb0771e832baa88a6cb4431d64110d26039ebb42b8e266d7953aa"
+   ]
+  },
+  {
+   "event_id": "event:1bd9cf2277eaab0e",
+   "cluster_id": null,
+   "headline": "Dave Portnoy Dumped His Bitcoin at a Loss Just Before the 2020-21 Bull Run — Had He Held On, It Would Be Worth $8 Million Today - Yahoo Finance",
+   "primary_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZWlHSnZaejZ1bzBhTzBrSl90SmFUUnM0TE5ySFhHVUtieVJuVEJuVllnelVEM1E5Q2dtemZtTGRsUm1uNEltOW0xUGphVEpJSDF5OWdycWVGOU5xd3RXRkIxd2R0cTJmcWtNRjdiMzlaZ2FZV2VUMUZNNVlYRExuRHB3bHQ1c0FyWTdVY1N1RlE2NVdnMi1JLWZQdEQ4UQ?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-19T02:30:00Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_breaking"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:6c3a3c7c2220e918cfd847333e5010471d14e3390a5b637a0653ed49290ebd23"
+   ]
+  },
+  {
+   "event_id": "event:4899402192cabdc0",
+   "cluster_id": null,
+   "headline": "Best Crypto Casinos 2027 | Honest Bitcoin Casino Reviews After Testing 50+ Sites - Houston Press",
+   "primary_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY1c4TEQ1MDRoa2U0QjFoNzdQRi1Ndm9xbVp6Y0YzeFp4akRKTVcwZkN2WXBDWkFDNGNxLTA4SDlVbm1rNHdsd21hS3QxQW01MHlVMmtyV3ROQlZuOTI2T2t4Q1JKNDR4cVZuME54aW41bHJTejdDd1ROdGNZbjM3WmtwRHRJODdyNkJqenZJV3VlWG9YYWtHellNQnZ2b2kwelg1RndwZ3F6MGZrNUZJQ3FrNG9OZ1By?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET",
+    "CRYPTO_INDUSTRY"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-19T02:17:04Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_breaking"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:33da2d1be306a2f6560b47d95ecfa0b6872f9b7d8683ef3ed4e504136e8a7b16"
+   ]
+  },
+  {
+   "event_id": "event:0a487dc9275b477f",
+   "cluster_id": null,
+   "headline": "Inflation causing tamal prices to rise in LA as Christmas approaches - CBS News",
+   "primary_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQkUwS0tFRXV5elg2R1k4OHMwbnctYldGTXlsT1dRbDUyd0tZTUFRSThqci1Lc2xfalR1Y2ZLUWc1LXJBUm9qQUY1eEtMQTkzRmtjS2QzcDdDUl9YMUlrY2duUlRLVGxHUFA5TEVNRzRab1JCRDd5aEtwbVc1ZWppRWRtVGI1RHFncy0tV3h2ck8yUV9mQjlXcGhNQzhCM0h4b0d6cy1nZkUtbnBFSmVJ?oc=5",
+   "primary_category": "MACRO_DATA_RELEASE",
+   "categories": [
+    "MACRO_DATA_RELEASE"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-19T02:07:00Z",
    "item_count": 1,
    "independent_source_count": 1,
    "source_ids": [
@@ -9109,68 +9373,214 @@
     "T3"
    ],
    "item_ids": [
-    "sha256:0dd44e626d665d91c46bc2e294f30ce3ba507c2ec3e3713b51b36c06aa909cf2"
+    "sha256:1381fdc56348e59c426a818b3bf15c838df24fdee552b10e8b66c158b0ff4ef7"
    ]
   },
   {
-   "event_id": "event:377f587b3b998eca",
+   "event_id": "event:d4e338b88a8271e3",
    "cluster_id": null,
-   "headline": "Bitcoin Holds Near $44,000 as ETF Outflows and Quantum Risks Weigh on Market - Businesskorea",
-   "primary_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ranB4RmYzZzdnbU9SZlZZOVFHcWE0RDloTVQzbnVWUE9zOTZZTExNS2IzZDNxRFRlbUt0R3lfdmpGNDhQOWx3d2p5SjM0bllSaXkxcnUtandJcVpNdlNfeWtvRktyNWRGcE5NVVhWX0VHd3pj?oc=5",
+   "headline": "Despite inflation, holiday spending expected to hit new high - CBS News",
+   "primary_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEtJRjZTbkkyUjZMcVdHMlBNbC1vVjdsUDdacjVFeENfZFAycjNLdG5NWVN3WEJ3cjJzeUpuTnMteWlTVzdQcnZIWndWc2dSVzhacGxPQ3VXOE9MR3doUks0ejkyazA5MnBibVRyMFdjTHJSOUh5Qi1IaC1JellKMnVuR0lVU001SGxDRmVaTGNvNHRvN2VPbWxBUXJuaWpzdmVB?oc=5",
+   "primary_category": "MACRO_DATA_RELEASE",
+   "categories": [
+    "MACRO_DATA_RELEASE"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-19T01:40:00Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_macro_fed"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:bfdd9b19284f01c3e3850937937b967db6d2869f115dac9d5086c574b62ebae5"
+   ]
+  },
+  {
+   "event_id": "event:8d3e52b475b40e4c",
+   "cluster_id": null,
+   "headline": "IRS Eases Withholding on Crypto Staking Rewards for Foreign Investors - Bitcoin News",
+   "primary_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX1lFMkgxVGQ0RndIOEZCRE9teGJlYnhQckpLbWpneEtlbXlPN0xFVTN0UFJIcGMtcTBnLVJYZE95RE5tVVdjUU5vWFBlYzJ6WmlTdDNKbDZSTTBXSGtfN0dwY3VXYWxsUGs4TVBUSXM4ZVJvNVpRUUlkY3ZtY2hIOV82SWhFWGdocEo1MUpJVGFhZzktMEVPZFZsSjlpM2oyb18yVHFkcUgyQk1hc3dRVFNfek8tOU0?oc=5",
    "primary_category": "BTC_MARKET",
    "categories": [
     "BTC_MARKET",
-    "ETF_INSTITUTIONAL",
-    "PROTOCOL_QUANTUM_SECURITY"
+    "CRYPTO_INDUSTRY"
    ],
-   "urgency": "P1_HIGH",
+   "urgency": "P2_MONITOR",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
+   "lifecycle_state": "DETECTED",
    "triage_reasons": [
-    "kw:quantum"
+    "baseline_p2_monitor"
    ],
-   "first_seen_at_utc": "2026-12-17T03:30:31Z",
-   "last_updated_at_utc": "2026-12-17T00:40:51Z",
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-19T01:30:00Z",
    "item_count": 1,
    "independent_source_count": 1,
    "source_ids": [
-    "gn_btc_protocol_quantum"
+    "gn_crypto_regulation"
    ],
    "source_tiers": [
     "T3"
    ],
    "item_ids": [
-    "sha256:9677bea3313c4c25e63dc19c04074cf8c74df53f890fe152bfc62a846979830e"
+    "sha256:78ce7b7d202324b01e2158d404a017327fc279be9857e4c1e7c8747d91fd0588"
    ]
   },
   {
-   "event_id": "event:b2056f1e8c264c6b",
+   "event_id": "event:e524cba7e4ce1297",
    "cluster_id": null,
-   "headline": "[Insights] NSA Ramps Up Post-Quantum Cryptography Push, Setting the Stage for Chip and Networking Vendors - Howl.Link",
-   "primary_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BaDFiZlBwYmw4WnZ2T29Gc21SUHRqenFqblNyMElVR0pMNS1wbUROWExBRXFyczRLYXU4?oc=5",
-   "primary_category": "PROTOCOL_QUANTUM_SECURITY",
+   "headline": "Prediction: Could Bitcoin Ever Deliver Another 10-Fold Gain? - 24/7 Wall St.",
+   "primary_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeG5fTjNndmlxOThCNGtHRXhsYzZkNmxHRXNqbVUxMk40N2xxT0FlV0Y1emUwRjNXT2thamtaODNNNnY3VU9LWHk3ampGcnNmSkdsNjJ2S3JmSFRCMHd5QUpkcEh4bV9xMGJRRWZ5bHZSNE5Yc0E5N2oxWlVGeWV2R1Ewc0FGREhvMktxdUlJaEtIX2EybVEyeTQ3NzA5UVJqWUIzQWhYUl9MdDN5T0ZMR0pyd09BOGNz?oc=5",
+   "primary_category": "BTC_MARKET",
    "categories": [
-    "PROTOCOL_QUANTUM_SECURITY"
+    "BTC_MARKET"
    ],
-   "urgency": "P1_HIGH",
+   "urgency": "P2_MONITOR",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
+   "lifecycle_state": "DETECTED",
    "triage_reasons": [
-    "kw:quantum",
-    "kw:post-quantum"
+    "baseline_p2_monitor"
    ],
-   "first_seen_at_utc": "2026-12-17T03:30:31Z",
-   "last_updated_at_utc": "2026-12-17T00:27:13Z",
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-19T01:29:00Z",
    "item_count": 1,
    "independent_source_count": 1,
    "source_ids": [
-    "gn_btc_protocol_quantum"
+    "gn_btc_breaking"
    ],
    "source_tiers": [
     "T3"
    ],
    "item_ids": [
-    "sha256:6123a0b792ffc331abd41b3383f24a62b5fe12e9a1fbd077ae37947ce5f23908"
+    "sha256:9b30f1e17d8823c075347b669b7f26e4f006e3e8ea29a1a3c3f654abfab0363d"
+   ]
+  },
+  {
+   "event_id": "event:bcbee818f045d53d",
+   "cluster_id": null,
+   "headline": "BTC 15 min · $46,274.37 target | Prediction Markets - Coinbase",
+   "primary_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIMlRoRHYyYWVQbnphV2t5aTc5R3VTRG5wRTdIaWlzVWRhY2dYLU1VQURCVGJyVUhGUmZOYTdzUUpFS3ZMY3hGNWpJOTFNcG5jSHlWRkVtcmxnVlB4cTQ5ekxzQ0hHajVvaXVTc0Jlak8?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET",
+    "EXCHANGE_COUNTERPARTY"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-19T01:15:00Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_breaking"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:a1e537538cfe64279182c4756c25cd817b5f2947076b6ebd48f90bfe6b8333d8"
+   ]
+  },
+  {
+   "event_id": "event:7498159ca5c80ce5",
+   "cluster_id": null,
+   "headline": "SEC Staff No-Action Letter Addresses Bullish’s Digital Share Bridge - WEEX",
+   "primary_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd0loM1FsbV9fNDR3LU03eHlDeXJQb0J6TXdia3E1Rkh6blBfMHZxZ1pfd2ZYLTg2R2lhRC04anhvY0VTdThmZDJKcl84NzdTc05RcHJwS3ZQY3VBdDJ0MXRNYUpma19LRlVfYWFmWmVsMzVrTndKekVqa0JOZGtRLU0xbmJPNV84a3d1REhMTkxxb1gwbEVQVWIzYzlyWEtqTkFpa3pTZXRlWnFMbFJiTkpWcDIxM1hoMF9UbFQtQkc1S3NIUWtN?oc=5",
+   "primary_category": "REGULATION_LEGAL",
+   "categories": [
+    "REGULATION_LEGAL"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-19T00:59:27Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_crypto_regulation"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:192afc98e289ff21d048f4fe9fe5fe92abd37561bbcdb9bc2c6eed745e1b91fa"
+   ]
+  },
+  {
+   "event_id": "event:a379353cbd453b10",
+   "cluster_id": null,
+   "headline": "Russia could reverse months of USDT tax charges under new legislation - CryptoSlate",
+   "primary_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOekx2Zm5lTG5aWjFRektHRklpb2xCNC05dkViOHpvcmRHR0NpSWxfcjVEQjJpb1Bla3VGYW5lZERBSzVvaW9NNkVQZURCTFFIeVFSdUVZM0czREZTZXlaY09JS25ScFBJUGNIbUJjNTFTalNOcHJoa2c2cW5ENzZyNGRXb3Q4SG1pOXhrODRUYWNYZFNTeV9nTEFn?oc=5",
+   "primary_category": "REGULATION_LEGAL",
+   "categories": [
+    "REGULATION_LEGAL",
+    "STABLECOIN_LIQUIDITY"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-19T00:50:00Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_crypto_regulation"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:bcc05a0ac1111754e516af00a091e4531587a5975fd568ae0bcd4f1d799ef0aa"
+   ]
+  },
+  {
+   "event_id": "event:a50ab9c43c0a673e",
+   "cluster_id": null,
+   "headline": "Forget Bitcoin and XRP: Could This Overlooked Cryptocurrency Be 2027’s Surprise Winner? - 24/7 Wall St.",
+   "primary_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOLUN6LVQ2UXlYZGlJX3E2VVRTN2I0d2VoMHRPWnVNUnA4V3lmdlZKWVpjekFVa2NBUV9haVpKSXNTSGRqQWw4ZHlMUVoxVGJoem44STMtdmY3bno1SWRzcm5Ydk81UzNoc0NlUEI4UkQzS0lZSkN6RE5XOWFFRVVvNlBrdVVoOGh1ejFPUGloSmw5dTdHaExpeE1OM09xVEM3OTZ2M3NLNU10NENraGhVXzNjUHNneWRrSU85ZmdQZmtrTERIZTJ6dllsaFlsUXl5OHEyMm85eURnQms?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET",
+    "CRYPTO_INDUSTRY"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-19T00:19:00Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_breaking"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:b8caa4316cc3c39af23c76bc5b5d3c77342fe6fcd0a3e49ae59a6fc0be6c3064"
    ]
   },
   {
@@ -9215,7 +9625,7 @@
    ],
    "urgency": "P2_MONITOR",
    "credibility_class": "T2_ESTABLISHED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "established_publisher_t2"
    ],
@@ -9244,7 +9654,7 @@
    ],
    "urgency": "P2_MONITOR",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "baseline_p2_monitor"
    ],
@@ -9263,6 +9673,36 @@
    ]
   },
   {
+   "event_id": "event:9d472758f2b20401",
+   "cluster_id": null,
+   "headline": "UBS Stablecoin Reserve Fund Will Issue Its Shares on Ethereum (ETH) - Cryptonews.net",
+   "primary_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zOGNoU3pyd0pPSFFTQVJXa2l4UDF3dndfQWNkcmUwUkNiNkdBN1FpbHNscWJWMXZPSnUzczJJMWNWRWQ4LTZNSXdCNTJobktkc3p0c09PX0hGQQ?oc=5",
+   "primary_category": "CRYPTO_INDUSTRY",
+   "categories": [
+    "CRYPTO_INDUSTRY",
+    "STABLECOIN_LIQUIDITY"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-18T23:22:51Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_stablecoin_liquidity"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:a010e7b1b814dc720607b4d6747cef7f693d7feb70bc7d943fde992ac5ddf383"
+   ]
+  },
+  {
    "event_id": "event:191dc59e7c658ddc",
    "cluster_id": null,
    "headline": "Import prices surged almost 10% over the last year. How will that impact inflation? - Marketplace.org",
@@ -9273,7 +9713,7 @@
    ],
    "urgency": "P2_MONITOR",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "baseline_p2_monitor"
    ],
@@ -9292,6 +9732,35 @@
    ]
   },
   {
+   "event_id": "event:d34ed43563e741ff",
+   "cluster_id": null,
+   "headline": "Softer Canadian inflation sends the Loonie to a second weekly fall - FXStreet",
+   "primary_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM2lMcnVSR2VsZzB4cGFEYTMycjNhZU9LY0hLSHVQWWFwVUdBTGxsbm96WHh2RnU1MmhIOVMybjVSU1NoX3VxUzRnX05RcjlsTzBhX3ZvZm9BVjMzNEpmMWtLRUczXzAxbmVNSGpYNVd5bERWWWkyMEUya2dyRUZmeW9xT253TWNydnZNZ05jMGo4elpEdFhCQTl4emhoQmxuRUlfRl9fMkRRRkxQQlE?oc=5",
+   "primary_category": "MACRO_DATA_RELEASE",
+   "categories": [
+    "MACRO_DATA_RELEASE"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-18T23:15:00Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_macro_fed"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:7aaf57bf83709af07c0ecccff6b518dccf806ed0fc2faa76a46109421fa5efc8"
+   ]
+  },
+  {
    "event_id": "event:a341600167ff58cc",
    "cluster_id": null,
    "headline": "What Bitcoin's Recent Price Swings Show About How the Market Is Built - San Angelo Standard Times",
@@ -9302,7 +9771,7 @@
    ],
    "urgency": "P2_MONITOR",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "baseline_p2_monitor"
    ],
@@ -9321,6 +9790,64 @@
    ]
   },
   {
+   "event_id": "event:d078c2df8bc76bd7",
+   "cluster_id": null,
+   "headline": "How Wallet Data Can Help Analysts Study Bitcoin Volatility - The Daily News Journal",
+   "primary_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR01xWkZtUXJlQXUwOUZXNVJOaEZFRE5tODRCUDRFdHRpZ0tyYm1vU1p5WGc5dksyNFBkMGZHWTdHMHZBWFpsQ0tDMHN6RVNDbGJGQ3c5S3dmYnFxd1JlLVAxUGxuaTdfalpfS2Y0aW1DZnhwVDFONEZrREdjSldPSjE2QmgxdUVQT1BtcEZwbl9sdFBYLTJyWEx1N1NoMTYxZ2NRTHVoUGFKRnIybThQeThvMTE1VTExVWxneG1CWHlZQ3hRenQyelk0eVZ6d2hPNFE?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-18T22:51:00Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_breaking"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:42b4893a619b6fce1b678f6e480f86b7bc6af10a08f5af2606005c0a075b1334"
+   ]
+  },
+  {
+   "event_id": "event:68e41d37bfe9ffa7",
+   "cluster_id": null,
+   "headline": "GENIUS Act Updates for Banks — Including Banks Not Issuing Payment Stablecoins - Skadden, Arps, Slate, Meagher & Flom",
+   "primary_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRzVKNmZUemhzbzlnMFhoMm5RRW1zYUxQalAteklDUmNTQi1VdjV6YUpMQkVMWHBDc2F3SWZKOGRIZ0VDQnhESmoyckNQUlV6bUQ1bEhFTGpSSkF5ZXpsNmh4Sy1Mb1l1bE5faXFlVU9JeFc5MWw4OXVqOUdzbnQ3a3o4bjY2T2toREE?oc=5",
+   "primary_category": "STABLECOIN_LIQUIDITY",
+   "categories": [
+    "STABLECOIN_LIQUIDITY"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-18T22:48:04Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_stablecoin_liquidity"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:5b42a56ca502add6d9999705e8a72f79118b14c6a1d33ffa066761ba919d919e"
+   ]
+  },
+  {
    "event_id": "event:2ad78fdb32e9f3d5",
    "cluster_id": null,
    "headline": "Inflation-Adjusted Medicaid Spending Is Up 33 Percent Since 2019, With Medicaid Spending on Hospitals Up 45 Percent - Paragon Health Institute",
@@ -9331,7 +9858,7 @@
    ],
    "urgency": "P2_MONITOR",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "baseline_p2_monitor"
    ],
@@ -9360,7 +9887,7 @@
    ],
    "urgency": "P2_MONITOR",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "baseline_p2_monitor"
    ],
@@ -9379,6 +9906,35 @@
    ]
   },
   {
+   "event_id": "event:314ee3932844b773",
+   "cluster_id": null,
+   "headline": "Galaxy Says Wallet Moves Inflated Bitcoin Loss Data - The Defiant",
+   "primary_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQb21FRlhCSzJaYlF3YmRWR21wZWE2REQwRFdoRUVWZVFpSEZnY0ZRdnQ3ckhzREpRSUM2SEl0ZE5JT3RnQUJPTU55bFhHUjNibURITm5lLUkzR2RrQmNMNTVHRUZKWmRxNnJBUnJiQXBVNEVuSG5pNURJZ2QzUVEyWVZ6Qjdadl9FRlBMa0N3SQ?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-18T22:44:53Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_breaking"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:16252ad38a017456dda3afc97fb2e2814ddac28c3346d8d88e7c1f5a556f1296"
+   ]
+  },
+  {
    "event_id": "event:918113ff38a23a6b",
    "cluster_id": null,
    "headline": "Watch Goldman’s Top Analysts on Why They Expect Lower Inflation in 2027 - Bloomberg",
@@ -9389,7 +9945,7 @@
    ],
    "urgency": "P2_MONITOR",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "baseline_p2_monitor"
    ],
@@ -9408,6 +9964,36 @@
    ]
   },
   {
+   "event_id": "event:f9b9742145fbcec5",
+   "cluster_id": null,
+   "headline": "Fed President John Williams Signals Higher Rates as AI Spending Fuels Inflation - FF News",
+   "primary_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EdTNBSEZjOUU5VkEtN0sxV3V6eFJrQUhtWFkxaF9vZmkwS1F6SERGYWJwaGVUX3loU20tbF80TVNOTk9BcC1xRW9CcEtBbDMySV9IYjE4dFg3aU1vUmlMaU1EREttYk1UaGRWT2tTQnJNd182R3VKSVln?oc=5",
+   "primary_category": "MACRO_DATA_RELEASE",
+   "categories": [
+    "MACRO_DATA_RELEASE",
+    "MACRO_POLICY"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-18T22:22:57Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_macro_fed"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:42c22587ae84708da042548ad490c28f9300a73cdf2166a466b55f6ee008e847"
+   ]
+  },
+  {
    "event_id": "event:d197a778d917b25d",
    "cluster_id": null,
    "headline": "US Economy 2027 — Growth Continues Despite High Inflation and Mortgage Rates - The Korea Daily",
@@ -9418,7 +10004,7 @@
    ],
    "urgency": "P2_MONITOR",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "baseline_p2_monitor"
    ],
@@ -9438,7 +10024,7 @@
   },
   {
    "event_id": "event:e5c75a08cc9bf76f",
-   "cluster_id": null,
+   "cluster_id": "cluster:c888a1fad77fbd1c",
    "headline": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
    "primary_url": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
    "primary_category": "CRYPTO_INDUSTRY",
@@ -9448,22 +10034,26 @@
    ],
    "urgency": "P2_MONITOR",
    "credibility_class": "T2_ESTABLISHED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "CORROBORATED",
    "triage_reasons": [
-    "established_publisher_t2"
+    "established_publisher_t2",
+    "multi_source:2"
    ],
    "first_seen_at_utc": "2026-12-19T00:19:59Z",
    "last_updated_at_utc": "2026-12-18T22:09:09Z",
-   "item_count": 1,
-   "independent_source_count": 1,
+   "item_count": 2,
+   "independent_source_count": 2,
    "source_ids": [
+    "gn_crypto_regulation",
     "theblock_all"
    ],
    "source_tiers": [
-    "T2"
+    "T2",
+    "T3"
    ],
    "item_ids": [
-    "sha256:666203d4a63b8065802e8239bda4def2b9e33c2cf30723bc07250dc5423a4f54"
+    "sha256:666203d4a63b8065802e8239bda4def2b9e33c2cf30723bc07250dc5423a4f54",
+    "sha256:118c99be58bae8c2f55f4a5686ee539f54be8b9e8037a961aba0d9d23459158e"
    ]
   },
   {
@@ -9477,7 +10067,7 @@
    ],
    "urgency": "P2_MONITOR",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "baseline_p2_monitor"
    ],
@@ -9507,7 +10097,7 @@
    ],
    "urgency": "P2_MONITOR",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "baseline_p2_monitor"
    ],
@@ -9536,7 +10126,7 @@
    ],
    "urgency": "P2_MONITOR",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "baseline_p2_monitor"
    ],
@@ -9625,7 +10215,7 @@
    ],
    "urgency": "P2_MONITOR",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "baseline_p2_monitor"
    ],
@@ -9655,7 +10245,7 @@
    ],
    "urgency": "P2_MONITOR",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "baseline_p2_monitor"
    ],
@@ -9685,7 +10275,7 @@
    ],
    "urgency": "P2_MONITOR",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "baseline_p2_monitor"
    ],
@@ -9715,7 +10305,7 @@
    ],
    "urgency": "P2_MONITOR",
    "credibility_class": "T2_ESTABLISHED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "established_publisher_t2"
    ],
@@ -9745,7 +10335,7 @@
    ],
    "urgency": "P2_MONITOR",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "baseline_p2_monitor"
    ],
@@ -9774,7 +10364,7 @@
    ],
    "urgency": "P2_MONITOR",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "baseline_p2_monitor"
    ],
@@ -9822,36 +10412,6 @@
     "sha256:807ae8ca3c2b326b83283215b07059d1a963aceecf51afdb6e532ddc9e810668",
     "sha256:ce09a6636047b74f65543cd4d780f29996ae62111b9dda2bd91379eff44a028b",
     "sha256:f0d0f713a9c122230cf5207a52ae00af25532f3e8e3dff9b9a0c01c66da0a1e7"
-   ]
-  },
-  {
-   "event_id": "event:cdb6a2c0028a84e1",
-   "cluster_id": null,
-   "headline": "BTC price range on Dec 19, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
-   "primary_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRTg1RElralBhMUkwN09NVXE1OGxnOEh1SmNLNHlMWndvQnhPbWRWV1VXM3l4MjJ4Nmo2cTJfbjNCLVo3YW1xQkNpUmFWUEdoRVREU3BpZmZGNzJhalJtVmtiTzMxUHJPZjV6RmpfN1EydjI5ekM5ZXBGcWpqUjljdWUxa2xuRkFJVzE1UWNhOW1HOF9kNW40MmxtbnlyTVFSUnBoYmZ6XzFpYzM2cnZ5SUNZMWp1QQ?oc=5",
-   "primary_category": "BTC_MARKET",
-   "categories": [
-    "BTC_MARKET",
-    "CRYPTO_INDUSTRY"
-   ],
-   "urgency": "P2_MONITOR",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
-   "triage_reasons": [
-    "baseline_p2_monitor"
-   ],
-   "first_seen_at_utc": "2026-12-19T00:19:59Z",
-   "last_updated_at_utc": "2026-12-18T21:04:18Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_btc_breaking"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:9dd929e020416ee04b38b814586823a8436a68e7ad4d69ffc8d6cada5e401ebb"
    ]
   },
   {
@@ -9925,7 +10485,7 @@
    ],
    "urgency": "P2_MONITOR",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "baseline_p2_monitor"
    ],
@@ -9970,6 +10530,35 @@
    ],
    "item_ids": [
     "sha256:82cb53db3f759b8a639921290ca6457b282ba3b446000a124e74822e646f220e"
+   ]
+  },
+  {
+   "event_id": "event:1d7d1ab65cdca22b",
+   "cluster_id": null,
+   "headline": "Jack Dorsey has one-word response on Bitcoin’s security - Yahoo Finance",
+   "primary_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPakViQXJOdVdMWGlTZE1lLV9oQ0ZUQV84V1M0TU9MWTZXdlZSRkNwcVRvZWJyLTgwQ2loOV9qT0hjNXpteGkwTHlmWjlYeE5rTjQtOUdRRDl2c3RxN1RrTlVZNDZXNEZ0bGx4aFVQQUlIaW4xOWltM3NxN1pCWWRGWEhmSVc5SG14Qm9LdmJiQXpKUDFrYkVzWkdR?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-18T20:38:26Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_breaking"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:7354c262a79f537e4a291215774fa8bd1332ba46cdbc4cfd5fdde637342d07cd"
    ]
   },
   {
@@ -10033,9 +10622,9 @@
   },
   {
    "event_id": "event:1d9c473991eabffb",
-   "cluster_id": null,
+   "cluster_id": "cluster:893ffe6c62b301d5",
    "headline": "Bitcoin likely to remain sluggish next year after a painful 2026 - Reuters",
-   "primary_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CVnJUeldfVzlXTVZ4RjZuT1ZRRTRDU3AtdnRvQ0E2aHpJLXo3Q0Y5NEs2aE5kQzNXV2Fsb29YbGZOeGE1WXhJM3cwVU1xVHpxMFRNVDZtM1pVa0VjYzBZSUNkZDdOcTdMZzN3alZ0ZXVZT3ZHQ3ZxYS1n?oc=5",
+   "primary_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yU2hNQ1FORzBDZUE5RjhXRDkyeDRBRkJucXZEYzVsZTNKamJzTVl6VU1wWFVJc0VHNkpRa2NNRDEtUHVCajZNMlFHU3Mtc29zLUxvRlUzWnVZcXNMYjZHQ0Z1c1Q5dk0?oc=5",
    "primary_category": "BTC_MARKET",
    "categories": [
     "BTC_MARKET"
@@ -10048,7 +10637,7 @@
    ],
    "first_seen_at_utc": "2026-12-18T21:03:11Z",
    "last_updated_at_utc": "2026-12-18T20:10:50Z",
-   "item_count": 1,
+   "item_count": 2,
    "independent_source_count": 1,
    "source_ids": [
     "gn_btc_breaking"
@@ -10057,6 +10646,7 @@
     "T3"
    ],
    "item_ids": [
+    "sha256:21681996e14af35557b134ab33ecb4f04bd030c337a97eab09c635cf57f9c99f",
     "sha256:a21ea9b4f334b867472a7a3d26f71db841ed39687cf58983dff23ac01ac815f5"
    ]
   },
@@ -10091,6 +10681,36 @@
     "sha256:8b5b378d87a8e04b4c433b4e72573da6b5fe1596378256525a7300d4b312150b",
     "sha256:cb2e1669c4277c65b3d471ffe928f449b154a95b3f7dbd858b97e6fcd78a96f3",
     "sha256:5858ef4338f527b1190aab188da5042023c0dbe50dc65c6e06be83bdf76ccad5"
+   ]
+  },
+  {
+   "event_id": "event:bd0f47894b962f39",
+   "cluster_id": null,
+   "headline": "Tether wins legal battle over USDT freeze, but is its market liquidity still at risk? - AMBCrypto",
+   "primary_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX1Y0cTVXeTFaLV9nSEpkWEFldDFEbm1VVl9yOFlLRnE0SmJKamI2eXhKNnJWRDRVcE5aZGdrZ3ZHb1BzZDNxOTFuSlc1NlF4SHJtRUtOY0g0RlBKblRYdUFBcXc0SzhaZW51NHZ3V3dOQV9DS1laMnFkdGtuRGlOZ05KQlFUSkhEVkItZUloWEVBSWRyYVdJTTlnMXN4S1RFZmtSMEQ4eXliZw?oc=5",
+   "primary_category": "MACRO_POLICY",
+   "categories": [
+    "MACRO_POLICY",
+    "STABLECOIN_LIQUIDITY"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-18T20:00:07Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_stablecoin_liquidity"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:5665c7bf327b9ca3b50d825b2d44fdeaf20ade9987bf608ef6308a0cae94edcd"
    ]
   },
   {
@@ -10238,6 +10858,37 @@
    ],
    "item_ids": [
     "sha256:4e35231719e23c4bcf97b2875b03e71fd8449ae36d3412c0b60bd9438a5f7ad1"
+   ]
+  },
+  {
+   "event_id": "event:da1d7cc181450c7b",
+   "cluster_id": null,
+   "headline": "Two New Bitcoin ETF Proposals Pending As Cryptocurrency Markets Mature - Legal 500",
+   "primary_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNW84QVIyM3VTTFFwcmNlT3Nya2hFd1BoZWRwWnlVdXZUbndOT2VRYkd3Q1BaNHRkZmwzX1ZfUFlmelRPM3FFcGJKMDRyWVh4RVhYNmc5SUJYaVd3X044RlhrTFljVWpKcmZsYWlxSHBhalRSLWFhRzR0cVFZbXNQSjNjaFdJaUtBaDREMXBwQzVVQldRYlFBbmQ1akQ0U1pNY0FDRHlkUFBoQ3FWQnRxTk9pZjVrWU5sUlZTZnJ1SDBsT2h5QmFvQ0Rha29hQQ?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET",
+    "CRYPTO_INDUSTRY",
+    "ETF_INSTITUTIONAL"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-18T19:12:45Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_etf_institutional"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:29b09610a3fa69cdd1705fdb6a76b6b95ca4dec5a7b7f28a6759991353df97d2"
    ]
   },
   {
@@ -10545,7 +11196,7 @@
    ],
    "urgency": "P2_MONITOR",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "baseline_p2_monitor"
    ],
@@ -10691,7 +11342,7 @@
    ],
    "urgency": "P2_MONITOR",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "baseline_p2_monitor"
    ],
@@ -10944,9 +11595,9 @@
   },
   {
    "event_id": "event:36b8f39e4006c626",
-   "cluster_id": null,
-   "headline": "Inflation Finally Hit Reverse in November. The 1 Thing Families Can’t Live Without Is at a 3-Year High. - 24/7 Wall St.",
-   "primary_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObW9VSl9McjRrS0JXUHlicF9DS1M4UG9BY00yWFJYQi1Pc3Y0V1JPQndGQ3E5VjljWUdVMjByTV9wLXJxY3NqdGNYSVBFVV84RDhULUpURE54bmF6WE1Bc2lBZzBBeGtGTWJmYVUzbWxPV21nZHpqbGhvaDFGdWJ1TzFEZkk5cmk5Y1dyanhET0RQd2Z2djlOTk95bURYcVE3bDVvcjkzUzhLMTJaWDViMEE5OWtjUGtYcnMtWHpmVDd6WHBzby1EcGZVcFVFY3VQUS1yUU5ET0ZGVXM1ODB6QnRZNkdVdw?oc=5",
+   "cluster_id": "cluster:d78ffc6ea0698447",
+   "headline": "Inflation Finally Hit Reverse in November. The 1 Thing Families Can’t Live Without Is at a 3-Year High. - Yahoo Finance",
+   "primary_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPajRwckh1VHhoSFB6ZFlyMlB3a1NiLWx1SXdkVkR0aWhWb0hBZWcwRktNMXRZeVhhZXQyX21Wb1o3OGJLWUdGX25pcVUzaDYxekpYN2RsdzdMcDQ3cVllb3E1eTBGdXpIRkxHVzZGcGM2RTVMWVZIOFlmUWJRRndvWTNLbW5WU2xmRGZTTlFCb1U4Rk5uWUdEX1kzRGE?oc=5",
    "primary_category": "MACRO_DATA_RELEASE",
    "categories": [
     "MACRO_DATA_RELEASE"
@@ -10958,8 +11609,8 @@
     "baseline_p2_monitor"
    ],
    "first_seen_at_utc": "2026-12-18T16:57:04Z",
-   "last_updated_at_utc": "2026-12-18T16:48:00Z",
-   "item_count": 1,
+   "last_updated_at_utc": "2026-12-18T16:48:44Z",
+   "item_count": 2,
    "independent_source_count": 1,
    "source_ids": [
     "gn_macro_fed"
@@ -10968,6 +11619,7 @@
     "T3"
    ],
    "item_ids": [
+    "sha256:ba20ba7cde94f6a743465fbfaa9aa839d6e0658baf9d16e65569ee2ce38db911",
     "sha256:2c0dcbdb5c23886b55c68009948717d41035b55117727b7f42bc99768f5bb391"
    ]
   },
@@ -11365,7 +12017,7 @@
    ],
    "urgency": "P2_MONITOR",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "baseline_p2_monitor"
    ],
@@ -11895,7 +12547,7 @@
    ],
    "urgency": "P2_MONITOR",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "baseline_p2_monitor"
    ],
@@ -11955,7 +12607,7 @@
    ],
    "urgency": "P2_MONITOR",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "baseline_p2_monitor"
    ],
@@ -12150,6 +12802,35 @@
    ],
    "item_ids": [
     "sha256:4ad7df45e15de21ea416fffbd3ed6abb2a9ec5b78b065b285a1b3eacb0951a39"
+   ]
+  },
+  {
+   "event_id": "event:db039d9c312a303a",
+   "cluster_id": null,
+   "headline": "CleanSpark Advances Texas Data Centers, Raises $372M From Bitcoin Sales - Nasdaq",
+   "primary_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbkdlR3U3NEtEcThZZ0pkbFdpZjlNUUg3cWhJZWpLaEUwMmdJcDdQVXNERWMwOS1fUkJzV2JEUUwtUGptOTBQV0FqWVRKTTFtSk43UVUwb3JreE1kdzlZT3pscmdQRjJrdDBWOGpUU1Y4dVRDV3BpdHFFNmhNcDhYYXNMLS05MmRUOUhjbjVoQ1hfMV82bU9wNGpCMkQ?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-18T14:06:00Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_breaking"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:a592576a1b4d7d1fa3b42b1e0b5d7b49f663d721dfdd885fc344e027b015b128"
    ]
   },
   {
@@ -12462,7 +13143,7 @@
    ],
    "urgency": "P2_MONITOR",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "baseline_p2_monitor"
    ],
@@ -12600,6 +13281,36 @@
    ]
   },
   {
+   "event_id": "event:f68864cb34aa2dcf",
+   "cluster_id": null,
+   "headline": "Four Dormant Bitcoin Wallets Move $91M in BTC, All Served With New York Lawsuit Notices - BigGo Finance",
+   "primary_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rLUhJTGstUHkwUWV5cGVqOHRVT2RJdFJfYXZaTW0xNUR5N3EwUmQwOTU3VEQ1T3RUSmdhcHcyVkhRZGNicE1YdDRBLUtJclZGQWR4RjVnb24zODI1T2l5aEZuaUs2UjhXMEE5TlNrTW9nY0x3dlE?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET",
+    "REGULATION_LEGAL"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-18T12:35:00Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_crypto_regulation"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:136da9027ac18bbaa75e6e63424738e67cd231ffdeafa8be744b82b51912bd3b"
+   ]
+  },
+  {
    "event_id": "event:e0d756026fc6bd35",
    "cluster_id": null,
    "headline": "Current price of Bitcoin for Dec. 18, 2026 - Fortune",
@@ -12688,6 +13399,35 @@
    "item_ids": [
     "sha256:9321fc8f39218c41628266210b788e343b8f1720c586b54d3962abda9d0d7f21",
     "sha256:5e95cbccf7c39b5d9b4359a0325eadc25bcdef198ef0865f207007fc1f65a482"
+   ]
+  },
+  {
+   "event_id": "event:24212029075b6e5a",
+   "cluster_id": null,
+   "headline": "Binance Users in 4 EU Countries Have 13 Days Before Their Accounts Close - BeInCrypto",
+   "primary_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5WUJ2OXhwU0tPYTFNbWF0VDVjV3dWb2NvalQtV1phYldZVTdBd1lWSzJoV0liSGtfM25iRDRkcFQ2OGJMQzZybUt2SmVpUTJKM2pYYk92T3dQVEFSc1lLTHMtMWE2T2xLZ012TXl3?oc=5",
+   "primary_category": "EXCHANGE_COUNTERPARTY",
+   "categories": [
+    "EXCHANGE_COUNTERPARTY"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-18T12:18:28Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_crypto_regulation"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:7eefe618ea25ff7b6407ef5186cf14212aa372a06f94a86fc41911d0da2b0e5a"
    ]
   },
   {
@@ -14177,6 +14917,36 @@
    ]
   },
   {
+   "event_id": "event:ce6a5c99e8e7cee3",
+   "cluster_id": null,
+   "headline": "Cold wallets, MPC and Proof of Reserves: how the CoinW crypto exchange protects users' funds - dev.ua",
+   "primary_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTU5UblhzU0dBM181S0pqajBTV2FCZl9NbkthOGplVEtGNHpRS3p1bElnc3pIczBLT0U5NHMxV3BVXzltX0tHRjJVUVJsc3hIV1FPUENsWDdlWjdibW11Qm82VmRBOVR6YVhzZUItMHdqZC10a1pMLXBDdlE4WWJWTkRwYWVvcVFOYmt4YzhrLWpKY2pzZ3loTGRpWWV6M29rd0FRMDJSU3dONFJ6YlIyUTI5dFFqZzRqUTVWdjU2T2NwdUZnMURzUGRhNVE?oc=5",
+   "primary_category": "CRYPTO_INDUSTRY",
+   "categories": [
+    "CRYPTO_INDUSTRY",
+    "EXCHANGE_COUNTERPARTY"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-18T08:50:00Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_crypto_exchange_risk"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:406d32f98847afb4583f9dbbb09d928ff7c8113a1f1a7ec8020384265f966d1e"
+   ]
+  },
+  {
    "event_id": "event:d311806eb982aafa",
    "cluster_id": null,
    "headline": "Ethereum Researchers Claim Worse Curve Attack as Bitcoin Drops Tripwire - Blockhead",
@@ -14204,6 +14974,37 @@
    ],
    "item_ids": [
     "sha256:8460af479ac9fdbb2a766e567f6e6e7a7111ac2ce033703e7c20e3eed113c58d"
+   ]
+  },
+  {
+   "event_id": "event:e998135c1e76c926",
+   "cluster_id": null,
+   "headline": "What's Moving in Crypto: Bitcoin Reclaims $45,000, Ethereum Powers Up on SEC Clarity - TradingView",
+   "primary_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdEwwclhycmxENktQdmRiTEYtc0pmRnBrREJ5NWNyTlNERXh4YWVjSkRjRFhmOVdmSWFwX3JJSUdCbXhuNUdLQW1rY2NudTlINFRIVHFwNmx5c212cUEtN1lJNC1uNWIzMXZyTk5mMU1JRU9mend3SW5XTjJiS2VMbHc4OWRZZjNkcG1FY19nR3BwWkk2MXVNTlhrdmtZTHJydjdTY21GUWNSVl9zT2xzeEFQTDRIR1ljN3ZPYk83UzEyTUdaaEttbzE4WXlkcWZZWU1KcDM1Nk5UNWM?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET",
+    "CRYPTO_INDUSTRY",
+    "REGULATION_LEGAL"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-18T08:47:04Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_crypto_regulation"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:5e1eb58836b1992d0c8694238b16c490cbbb367ba7fe0271afa4daa99580c385"
    ]
   },
   {
@@ -15259,7 +16060,7 @@
    ],
    "urgency": "P2_MONITOR",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "baseline_p2_monitor"
    ],
@@ -17175,6 +17976,36 @@
    ],
    "item_ids": [
     "sha256:601f421a508707b6bc8db5dbc65aaef9b85dc3a5f56cd1607587be644963ff6c"
+   ]
+  },
+  {
+   "event_id": "event:cad797dd2d4f74fc",
+   "cluster_id": null,
+   "headline": "Bitcoin ETF Investors Are Pulling Out. Are XRP Investors Doing the Same? - Webull",
+   "primary_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sVVFXUTRPaEhFMGdtbU1RRndabGl5dnNUcXowVnZGSVZNVWh3ZHJGdVhieDhma25iVWRoV0w5aUtpdWFaTkQ5anBWbGQwNTZMdjRMQy1xRVM?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET",
+    "ETF_INSTITUTIONAL"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-17T20:32:48Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_etf_institutional"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:413671c4d27d45947ad345f41912dd09ec358ff44e942dc62135d8dccbe71ecb"
    ]
   },
   {
@@ -22712,204 +23543,22 @@
    ]
   },
   {
-   "event_id": "event:53d3195909c2b601",
-   "cluster_id": "cluster:87e1ddffeb9214c5",
-   "headline": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
-   "primary_url": "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
+   "event_id": "event:5531d106eade4611",
+   "cluster_id": null,
+   "headline": "Could This Forgotten Cryptocurrency Ever Reach $1,000 Again? - 24/7 Wall St.",
+   "primary_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZXlDZV9CbnRIdEZpS2xHYWNlSW5wRnlKdFBRSEt6ZlRtbC1qTlI5dFhVSU5lNC04cjNJQnNHZVRuOG9pNjc3WjNXTlJydnM5aThacHloaTBDeGFETFBvRFlUMlZ5SmRvbjFha0VQMjFjTGp3Z2NhQklpc1B0cHFGQUNuWklfTU5aOVQ0dGNMVm5PVnVMRDFjVjZUS0ZxOTZteXMxWGhZOXJTSGZHN3RqMTJtNkFRUTA?oc=5",
    "primary_category": "CRYPTO_INDUSTRY",
    "categories": [
     "CRYPTO_INDUSTRY"
    ],
-   "urgency": "P2_MONITOR",
-   "credibility_class": "T2_ESTABLISHED",
-   "lifecycle_state": "CORROBORATED",
-   "triage_reasons": [
-    "established_publisher_t2",
-    "multi_source:2"
-   ],
-   "first_seen_at_utc": "2026-12-17T10:26:51Z",
-   "last_updated_at_utc": "2026-12-17T05:09:21Z",
-   "item_count": 2,
-   "independent_source_count": 2,
-   "source_ids": [
-    "gn_crypto_regulation",
-    "theblock_all"
-   ],
-   "source_tiers": [
-    "T2",
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:674ae196647e0848192ae20788a4f848dcd2291bdb08b2a506202ec2f27c86d0",
-    "sha256:339539f3a0b464c0bc6a3639b0aa3ed5bab48704e54206af1524bdd65b1a4bf6"
-   ]
-  },
-  {
-   "event_id": "event:fa1b01addee20daa",
-   "cluster_id": null,
-   "headline": "REGULATION | Robinhood Seeks U.S National Bank Charter to Expand Crypto Custody Services - BitKE",
-   "primary_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1V01pdU5ldDd6UnJqLW9pS0ZqYTdRajRoMGZtX1J3TTA2aUoxWlFfMDJpRzBHUHBGUjJwdTRGdmRBQ3lKejljTW1tMlhxV3Q2NFNwNEg4TGNJTjhJaWxDbVM2a0Rpd1o5Qi15UHB0SmkzZzR5NHpWOUl3?oc=5",
-   "primary_category": "CRYPTO_INDUSTRY",
-   "categories": [
-    "CRYPTO_INDUSTRY",
-    "CUSTODY_CYBERSECURITY",
-    "REGULATION_LEGAL"
-   ],
-   "urgency": "P2_MONITOR",
+   "urgency": "P3_INFO",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
+   "lifecycle_state": "DETECTED",
    "triage_reasons": [
-    "baseline_p2_monitor"
+    "baseline_p3_info"
    ],
-   "first_seen_at_utc": "2026-12-17T10:26:51Z",
-   "last_updated_at_utc": "2026-12-17T05:00:12Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_crypto_regulation"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:b0742881c560931903c37e4550af756dbafcc6e2de377e8d653fc1293781f5cc"
-   ]
-  },
-  {
-   "event_id": "event:3e614e342548f756",
-   "cluster_id": null,
-   "headline": "What Can You Determine from Canton’s Stablecoin Assessments? - WEEX",
-   "primary_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdWt0Tk92OEI4c1V5STYyc09rNFJ5bnlHSmtSbXdlS3dndGZYM3h2V3FTaDNLcFhHUDY0cXJVcG5YOW1CdF9NRUlSendzLWZDYkdiQXlzZVJaald0THRQY0d2djVKblgtRWFkMkN3NVRnNEN2YnhrcEMyTmFHSWNrYU9kLURocnVCZVpsYzJsNUxSaUVBYzJtSTlXZF9HVmpzTnB5d2dCVzNIX1JWZHJndTB5eTlIZmc?oc=5",
-   "primary_category": "STABLECOIN_LIQUIDITY",
-   "categories": [
-    "STABLECOIN_LIQUIDITY"
-   ],
-   "urgency": "P2_MONITOR",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "baseline_p2_monitor"
-   ],
-   "first_seen_at_utc": "2026-12-18T11:39:28Z",
-   "last_updated_at_utc": "2026-12-17T04:49:50Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_stablecoin_liquidity"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:96dc92ef94a9528f993a4be8a2ced3bebd5855879d68554f48c79a945280f515"
-   ]
-  },
-  {
-   "event_id": "event:3829810cabc56604",
-   "cluster_id": null,
-   "headline": "What Can a Stablecoin Risk Score Decide on Canton? - Phemex",
-   "primary_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Kejk5M2k2ZVk1eXY1dTRCaXZDWUt2bHlkdG1WUWlLaFF1aWl5V3RMZEhNS1g3cXRlTVQ5XzlVM2xsMERsZWt0Z0lKdGVhS25EbDBsSW5YR21hX2pUc2RKRDdHRWNQWHZQa2dwdU82VTNRWUYyVy13akpHYmJFZw?oc=5",
-   "primary_category": "STABLECOIN_LIQUIDITY",
-   "categories": [
-    "STABLECOIN_LIQUIDITY"
-   ],
-   "urgency": "P2_MONITOR",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "baseline_p2_monitor"
-   ],
-   "first_seen_at_utc": "2026-12-17T21:06:51Z",
-   "last_updated_at_utc": "2026-12-17T04:41:06Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_stablecoin_liquidity"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:c59243d28ab19da9e127fbc366a5e256f52285500d4740e94c5dced54eb7908b"
-   ]
-  },
-  {
-   "event_id": "event:0679030bce076ea5",
-   "cluster_id": null,
-   "headline": "SEC Says Certain DeFi Lending Pools Don’t Need Securities Registration - Cryptopolitan",
-   "primary_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAtaUx4RTFfS25xQ1phTlBMYzh0ZVdWQmtiOXFpZDREdHNtRlBVei1lZGxFMWttQTlFTTVQVC11Q3FTNzFtMG9NU0pqeFRUUGhNeE0zR0FRQWVJTW9VS21OOG8zUjFjOGUzY2RqWGxvdmpRMU95bVEzUlVaR25Bdw?oc=5",
-   "primary_category": "CRYPTO_INDUSTRY",
-   "categories": [
-    "CRYPTO_INDUSTRY",
-    "REGULATION_LEGAL"
-   ],
-   "urgency": "P2_MONITOR",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "baseline_p2_monitor"
-   ],
-   "first_seen_at_utc": "2026-12-17T10:26:51Z",
-   "last_updated_at_utc": "2026-12-17T04:28:12Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_crypto_regulation"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:3d2b7a0fe75917217970cff515a65d8bebdf4f097f0e84a49e6cd8ac16ef24f8"
-   ]
-  },
-  {
-   "event_id": "event:d6f698a37fa26a33",
-   "cluster_id": null,
-   "headline": "Brazil’s Senate Passes Crypto Customer Protection Bill - The Defiant",
-   "primary_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUEc2MVMxSVhucktjTFplLVFDSnBzZXMyd0Z5RnN3NmtVRXlPcjRVdlh5TjJsV0tVQjl1RlUxTUIxbzdoVUxGa09aZ1loTHplQVkxaWpNb3lvR3ZyU1d0NGlhdThNcEp0UE4yLTAyRXU5QTRENkcteElhaVQ5YlJERGlLZGpabnJ1WG5adFplbmI3Y09jRWdv?oc=5",
-   "primary_category": "CRYPTO_INDUSTRY",
-   "categories": [
-    "CRYPTO_INDUSTRY",
-    "REGULATION_LEGAL"
-   ],
-   "urgency": "P2_MONITOR",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "baseline_p2_monitor"
-   ],
-   "first_seen_at_utc": "2026-12-17T10:26:51Z",
-   "last_updated_at_utc": "2026-12-17T04:24:27Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_crypto_exchange_risk"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:f45136b99d5bd06f7f4498cc33cd63a44627cc3be66028aa5d9446b756ba2aa9"
-   ]
-  },
-  {
-   "event_id": "event:10a850d2273ddd3a",
-   "cluster_id": null,
-   "headline": "Halving Costs to Double in 2028: Is Bitcoin Mining Facing Its Darkest Hour? - Moomoo",
-   "primary_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbEFNZWJBck9UcU9qS25YTFA5RUZkTmhFcWMwY0o3TUlOS1JFQmloX1pWSkd0QS1za0U5Zko3TG1ZS2I0U25tb3paVGN5aFk0T1BKbHowNWd6bEU1NlY0a2hYNFAwVXNzNEFIUjV6UVdDZ3R5TlNibkx1ZERidTVMTWNZMTQ1QnpzRTdXUm5RaGlDZXB2YXAyeGRnNDFqOWx2Vmc?oc=5",
-   "primary_category": "BTC_MARKET",
-   "categories": [
-    "BTC_MARKET"
-   ],
-   "urgency": "P2_MONITOR",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "baseline_p2_monitor"
-   ],
-   "first_seen_at_utc": "2026-12-17T10:26:51Z",
-   "last_updated_at_utc": "2026-12-17T03:52:24Z",
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-19T04:13:00Z",
    "item_count": 1,
    "independent_source_count": 1,
    "source_ids": [
@@ -22919,699 +23568,7 @@
     "T3"
    ],
    "item_ids": [
-    "sha256:0b16980c36d7b2a89663722e49133aa3ce87c2a4029358653c77360bf4a03f9c"
-   ]
-  },
-  {
-   "event_id": "event:5b6dd63fb2507c14",
-   "cluster_id": null,
-   "headline": "Strategy stock hits lowest since February 2024 as Bitcoin losses mount - FXStreet",
-   "primary_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT0VBUWlyekh3UGEycjVrLXRRYkZyY25lS0d2QV9fSnJ1UjZJYUxZc3hFRU5wUzRDRW5SV043SEJHMTN0UkpaYUVld3BUc1JXb0J2bnR3VEZpa3VUZ2x0cE5vME1TLUtsVWh6aUdPLUpBSl9yaV9IOWNuX3N1UVFwN2tqY3JDdS1RcEtweTJxd0JvRmZaZFctdjlCUU9qa2Ixc0lxcDBwZWdFWlJkZE9kTHdMN1FuX01YaHl4TUs4Y1A3emw5bTMwUG9n?oc=5",
-   "primary_category": "BTC_MARKET",
-   "categories": [
-    "BTC_MARKET"
-   ],
-   "urgency": "P2_MONITOR",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "baseline_p2_monitor"
-   ],
-   "first_seen_at_utc": "2026-12-17T10:26:51Z",
-   "last_updated_at_utc": "2026-12-17T03:41:07Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_btc_breaking"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:959dfa1cf894937e1a0ad9b364c4513fe4ec1f139dfed1004f9db1ff99b0adc3"
-   ]
-  },
-  {
-   "event_id": "event:9020303cf00e1419",
-   "cluster_id": "cluster:59404c5ad5751189",
-   "headline": "Cryptocurrencies: Bitcoin Remains Below $50K - Seeking Alpha",
-   "primary_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWDIwcmRvRTl6dzJNRFRHQldNd2Y0VnJLam41SXpKUmhRYV9RcWhzMHN1QXU3TmZqRmI4LVJkXy0xV0M5TEFKTlBxazlJU1c3T0FSSDNqOWtfNFA5el9ZbmhyQjdhR0dqZGVBeENuQkpwUV9mOGM4UU9JdWVpb0RubmR4VHkxY0tMaThn?oc=5",
-   "primary_category": "BTC_MARKET",
-   "categories": [
-    "BTC_MARKET",
-    "ETF_INSTITUTIONAL"
-   ],
-   "urgency": "P2_MONITOR",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "baseline_p2_monitor"
-   ],
-   "first_seen_at_utc": "2026-12-16T17:38:08Z",
-   "last_updated_at_utc": "2026-12-17T03:40:00Z",
-   "item_count": 2,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_btc_breaking"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:0629a41ad5f8cee8e1f9e3c6a4d52c28f3a068b2a9fcdecba1478606a1626a25",
-    "sha256:c59a51f53a7550739bae3db808bbb1d4bbaaa6ff1e134363e5a6a6b198e8fdd1"
-   ]
-  },
-  {
-   "event_id": "event:5d6b0851144988c1",
-   "cluster_id": null,
-   "headline": "3x Bitcoin ETF (BITH) ETF Price and Holdings - Business Insider",
-   "primary_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5uTGNKTkJVUnIzejRHcUZCb0pGS29YY1lMb2hEbWJsQ01WUENqbHRGZVRGajN6TEgtTnViamdoOC1zWE0yRmR3ZVRlb2k1MDBLVGdNWHZIOXo5UG1wdHZJbE5zZmR1bWRDZEw0bUcydTd5X0toN3dkeGtoYl8?oc=5",
-   "primary_category": "BTC_MARKET",
-   "categories": [
-    "BTC_MARKET",
-    "ETF_INSTITUTIONAL"
-   ],
-   "urgency": "P2_MONITOR",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "baseline_p2_monitor"
-   ],
-   "first_seen_at_utc": "2026-12-17T10:26:51Z",
-   "last_updated_at_utc": "2026-12-17T03:19:07Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_btc_etf_institutional"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:697d828e478a10ead8b7e54acb200f090f559d9000c581e1314c8e4ba0c3ed95"
-   ]
-  },
-  {
-   "event_id": "event:7c6ddf3eb92477de",
-   "cluster_id": "cluster:016120057ac883f0",
-   "headline": "BTC price at 11 PM EST on Dec 16, 2026 - Robinhood",
-   "primary_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRVlUQ2xKRENEa2hxVkh0Vk91M2p3OTZjUnJ6WkowQmVNdS1va3hvNGxLWko0bWNCOGM0eHA1UjJhNnB2a1ZxMjc5QkR2M2JoZEVZSElxU0dYRTJoam9STVNOOTZxZ2dJckoxelJYTkZmTzZsdlA5YkNQcjFXenM5Y3k2ZDNDTEpNTFZEV0FRZkM2VlJ6ZTFrdlRXYWlMSUZFbVVQUTM1VDRLTnBXUDgtRg?oc=5",
-   "primary_category": "BTC_MARKET",
-   "categories": [
-    "BTC_MARKET"
-   ],
-   "urgency": "P2_MONITOR",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "baseline_p2_monitor"
-   ],
-   "first_seen_at_utc": "2026-12-16T17:38:08Z",
-   "last_updated_at_utc": "2026-12-17T03:11:18Z",
-   "item_count": 3,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_btc_breaking"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:126e3e720c1971e2c4fb40dad7b0212443abe17bb7c132cfa6e437e90f4ebd4a",
-    "sha256:dd2f15872a67952dfcc2e0b213207bd1d7acec0701690c7bb294e9cd2cfa94d9",
-    "sha256:2f39c4202ff63f2be83fa27a7fd0d56056aae937bfd0393c1ebb3c6a949258cc"
-   ]
-  },
-  {
-   "event_id": "event:f8d496f16cecbc75",
-   "cluster_id": "cluster:0058062cd0c0dcf6",
-   "headline": "BTC price range on Dec 16, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
-   "primary_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORTlxVnJ4SW9jUlFacjVfVWNGQXNWRGxYUWE4c1RWWldEQWhTQnlYMjlkSlBWM2Z0dzVDcVhKMUV0ZlRQZFlCYmV3WGlEb0lpUXF2RzBLd2FUUEVBTkx4MmZBOF9YMVAxWG5mQXFhaHJpcGtOUHN3RldhUXk5ZTZIYWwyMXJTMWE0N241c3hXd0RCSFBZb09RZTYteDlhYkhDRTRFUEs3T2pIdllqdXNyUWltNHFTdkU?oc=5",
-   "primary_category": "BTC_MARKET",
-   "categories": [
-    "BTC_MARKET",
-    "CRYPTO_INDUSTRY"
-   ],
-   "urgency": "P2_MONITOR",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "baseline_p2_monitor"
-   ],
-   "first_seen_at_utc": "2026-12-16T06:46:03Z",
-   "last_updated_at_utc": "2026-12-17T03:11:18Z",
-   "item_count": 4,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_btc_breaking"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:a6a2292350d8af9e6bbb431c67f50e77e19510ae3bc0ca29af24e6ba08dbcc22",
-    "sha256:5bd29f67136e7044ce1e9292b98aa5455c0296c36fa077e95bb17d084129b568",
-    "sha256:66fef1be602409014d5bc98bb7c10a7cc352b07485711e957f97e5fa136a98ea",
-    "sha256:86d4f5a0ce829d5af32fba54c5164a71b86e49f2e20170e7df4ce340d2f627ef"
-   ]
-  },
-  {
-   "event_id": "event:ae6c4f6df72a3bf0",
-   "cluster_id": "cluster:ad4518c258681657",
-   "headline": "Benjamin Cowen's No-CEO Case for Bitcoin Faces a 1.1 Million BTC Test - Yahoo Finance",
-   "primary_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPR2hDWVN5aFc1SkdWb01aTGdheEJRaUx1aXJVNUsxVlRiZFNXQWlFYTQ5MTVVcGtzc1ZQTmhLVWFZbWQxdXVxX2trTnZaTEpRdFl6bk9JaG51RnBNaXJOYWJMV2EyWkprZ3NrMHBrMEF4LWgweTNlb21ud05uVm5TcXlCdENnM012UE1OSzVRN3BtRkl5UXRv?oc=5",
-   "primary_category": "BTC_MARKET",
-   "categories": [
-    "BTC_MARKET"
-   ],
-   "urgency": "P2_MONITOR",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "baseline_p2_monitor"
-   ],
-   "first_seen_at_utc": "2026-12-17T10:26:51Z",
-   "last_updated_at_utc": "2026-12-17T03:03:00Z",
-   "item_count": 2,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_btc_breaking"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:54c15f75e1057ad1bbc07bad03694a62d721d3454ed7030eb929f510f3183261",
-    "sha256:7f57bc9dabb28c741d5f03b8a0b4e79f9ba9a62f4e4c3c3731ec6635edb2bb99"
-   ]
-  },
-  {
-   "event_id": "event:4be41aa2fbbee500",
-   "cluster_id": null,
-   "headline": "Bitcoin at $300,000? Anthony Scaramucci Says Either That or It Is Going to Zero - Benzinga",
-   "primary_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNME01ZExHVDJZMkdvNG5WWDlXOUE0UXlfQ2RkRGhSTlRBeHQxclZ4SlluSGxPeW82ZHhRcUt3UGVnTG9uaDBOTDAxUU9jYnJWQmUzcFhBM245WHdEQ3cwbGR3MVVGRm1KREtjZGtoZkN6NGFqMWtkcGhpRzh0TENtZUNKWnRwampzanFZdldWdjN6MTlwYnM3MUw0N0xKYzFsMlY0VWpZTFY0Z1N0c2ZtMVNfbkJTWVZRS1ZBN3BNVVlTUkw1QUlVX3puUEwyeUxWbzFvNTUxRHhEYjRkdmhnMXRkUQ?oc=5",
-   "primary_category": "BTC_MARKET",
-   "categories": [
-    "BTC_MARKET"
-   ],
-   "urgency": "P2_MONITOR",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "baseline_p2_monitor"
-   ],
-   "first_seen_at_utc": "2026-12-17T03:30:31Z",
-   "last_updated_at_utc": "2026-12-17T02:58:36Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_btc_breaking"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:2eea076983e2449c48602d939d8487a7e98f7761360b56b81f47bb2949e994b1"
-   ]
-  },
-  {
-   "event_id": "event:351663f667184a73",
-   "cluster_id": null,
-   "headline": "AI finds a new route to Bitcoin's private keys, but it is far slower than the old one - investingLive",
-   "primary_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQajZYU3paanVaZXdZN2RNMmJQTzNJemtab2dsNGprTGZoNlJFcUxnWnZFRG5OLVFEWmZ1RDRfUlc5Y2NYZzQtV3JMZVZZWGQzTUFrQmpIOFkzM3dURnFGTHk5VGhSRk9uNHh4MjRVdGU5bEhmOWpjVDRRTTVWcXB2SGxtUTMwQTJvcUwzajQwNC1KN3N0SFFCeE1uemdBQ0pzeXJzVFNiRlltWjhES2hVSG11U0F0RHg2b3JrQmJHenc0ZUxf?oc=5",
-   "primary_category": "BTC_MARKET",
-   "categories": [
-    "BTC_MARKET",
-    "CUSTODY_CYBERSECURITY"
-   ],
-   "urgency": "P2_MONITOR",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "baseline_p2_monitor"
-   ],
-   "first_seen_at_utc": "2026-12-17T10:26:51Z",
-   "last_updated_at_utc": "2026-12-17T02:54:35Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_btc_breaking"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:d6d7d439251b1d2909a1bdd1f4a7607f2f6b92dfd57aea706b96247f41fffd60"
-   ]
-  },
-  {
-   "event_id": "event:148417e6c7200925",
-   "cluster_id": null,
-   "headline": "Bitcoin ETF Investors Are Pulling Out. Are XRP Investors Doing the Same? - 24/7 Wall St.",
-   "primary_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUzdtVHFTYUNXdHBpdENIaEwzTVpnUXBpUmpMcDJ2T0JDb3RMU1VYelBtUFNJWWlUdXV5OHhZQl9feGppbHhWODR5OWljcEE1UTZ4QWd2LWNQUGtDUEw2SEpRQWpJc3FMSGVqTGtZeXNpWnczdlI3MFA0VE01dFBoOUg4TWZaQ0todlpaTzdXNkNhTi1mRjlaclktS01hbVY2TlM0d2RXbEVPZjkwU0U0Ni1PTWUxUE94alhtR0FEQnZsd0R0ZklNZQ?oc=5",
-   "primary_category": "BTC_MARKET",
-   "categories": [
-    "BTC_MARKET",
-    "ETF_INSTITUTIONAL"
-   ],
-   "urgency": "P2_MONITOR",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "baseline_p2_monitor"
-   ],
-   "first_seen_at_utc": "2026-12-17T03:30:31Z",
-   "last_updated_at_utc": "2026-12-17T02:53:00Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_btc_breaking"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:d2fc657751cefceabf2167e98dfa52c524e5a84bd77ed2c68f8c181b243517de"
-   ]
-  },
-  {
-   "event_id": "event:e89af3b8c6fc8369",
-   "cluster_id": "cluster:cc4d493e2865f558",
-   "headline": "SEC staff clarifies securities treatment of onchain lending pools - grafa.com",
-   "primary_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTmdIMm1acGRkTDJsMVpoT2IzTGFxbWRUMnRYTk5ObVpBekNHNUtPVVQ4TDhaanROQ0FZLVNaYUNjcUd0eXZsX2MtUWY4MFZDaWFCR24xSnFId0wxdjB5YjFQVkFhcXlXdE0xc2IybVBYNGlhcHRJRWxJNTUtbmJZSlRsM09NNXVzN1FTb0lKV2IxMUdfUWFWc0FadDI3NEE?oc=5",
-   "primary_category": "REGULATION_LEGAL",
-   "categories": [
-    "REGULATION_LEGAL"
-   ],
-   "urgency": "P2_MONITOR",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "baseline_p2_monitor"
-   ],
-   "first_seen_at_utc": "2026-12-17T03:30:31Z",
-   "last_updated_at_utc": "2026-12-17T02:36:01Z",
-   "item_count": 2,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_crypto_regulation"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:ab1da91af1f84ccfd851a59ef23b01c7c2075a2e035a1998e44857ab7f8a4b8a",
-    "sha256:600826421e0b8541131d05d986ee263ac35c37b186e285a5fa714bd3b894d99e"
-   ]
-  },
-  {
-   "event_id": "event:1456a4b9e9c2b10f",
-   "cluster_id": null,
-   "headline": "10 Ways to Protect Your Money From Inflation – Start Where It Hits You Hardest - Money Crashers",
-   "primary_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oZHFmemRoWENld21LODNJWWZ2b3VQVnhKRV9zdjFLNEhUOWdjalZROTRBMUVjVzFRMnBHTnRGaDdoZXlGb2pBRFRJV0dVOF9rS2Q4YnZLUEk5LXo5ZGtNU19ZQ0NlNmt4aEtB?oc=5",
-   "primary_category": "MACRO_DATA_RELEASE",
-   "categories": [
-    "MACRO_DATA_RELEASE"
-   ],
-   "urgency": "P2_MONITOR",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "baseline_p2_monitor"
-   ],
-   "first_seen_at_utc": "2026-12-17T03:30:31Z",
-   "last_updated_at_utc": "2026-12-17T02:20:00Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_macro_fed"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:f637f9d347a51a1e933bacd34c3ce9859d03d576fee2e29dbd3660a8cd4c3375"
-   ]
-  },
-  {
-   "event_id": "event:bbc6ac5138fc2bcf",
-   "cluster_id": null,
-   "headline": "Fed tightening is 'better late than never' with inflation at nearly twice the 2% target, says expert - CNBC",
-   "primary_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa0NtUV9tUC0yTkdpb0IzekhheEh2dDE2N2FWYm5hQzVtX2JnT01lTWowOGtPekJuQ0NZTnpIeHdsLVF0N2I2QmpQNWVpbXNjTWs4NVVrSVdoc0hLRXB1SUFWMkx0ZGNPeDlRMHY5c21Ud080SVJodzQ0Z1E3RnBVbHQxYlF6eDhSaXAtRnpmMUZpS3RGTWtOZkdlbW9KYVVvT1ZlU0RnYXlKN1JmNE9qMw?oc=5",
-   "primary_category": "MACRO_DATA_RELEASE",
-   "categories": [
-    "MACRO_DATA_RELEASE",
-    "MACRO_POLICY"
-   ],
-   "urgency": "P2_MONITOR",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "baseline_p2_monitor"
-   ],
-   "first_seen_at_utc": "2026-12-17T03:30:31Z",
-   "last_updated_at_utc": "2026-12-17T02:16:57Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_macro_fed"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:d90e464001da9ee2327e99de161990e27e9e7527962257ec3a7d37e89e7c9006"
-   ]
-  },
-  {
-   "event_id": "event:14d16bb147c7e161",
-   "cluster_id": null,
-   "headline": "Southern California Wages — 2 in 3 Workers Fall Behind Inflation - The Korea Daily",
-   "primary_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuaHJNTTlQUzVOVmo4WVllcWRvZ2d5TDFGRGp4MkxIY3VNVmIwWU5zR2pvNm5YMEUwdGVxbE4xNTBFVFNVblBnR01nck1WcU9nSGE1VDB3ejg0X2loaXctUWJsdEQ5cnNMa1Nsa0ZUWQ?oc=5",
-   "primary_category": "MACRO_DATA_RELEASE",
-   "categories": [
-    "MACRO_DATA_RELEASE"
-   ],
-   "urgency": "P2_MONITOR",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "baseline_p2_monitor"
-   ],
-   "first_seen_at_utc": "2026-12-17T03:30:31Z",
-   "last_updated_at_utc": "2026-12-17T02:16:15Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_macro_fed"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:2bff6deb1ea36d8825637effe0fd251ebd3a0ef8f7460042c8a3d83692e50b9a"
-   ]
-  },
-  {
-   "event_id": "event:54357c9da7b21830",
-   "cluster_id": null,
-   "headline": "Inflation drives up costs of holiday meal favorites - FOX One",
-   "primary_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSGdpN0RRQ2RGb0liSkkzZm14RVkxZ2VRcy1NVFNHYndzRFhOWlRwYTBWTkdZM3VRT3ZycXB5eVBzYW03NnZ6M0c0WWZoNUk2bEFoR29FQ3VXeHlDLURyMDBQNVQtanBuSUpNSkV2U1dLZW4wTEpzT3FfNlJIRE83UkJScjlpeWVXQjMzTGxjcGNZNnBxVmNhMXBzWGdBSzJ0VkdxVENn?oc=5",
-   "primary_category": "MACRO_DATA_RELEASE",
-   "categories": [
-    "MACRO_DATA_RELEASE"
-   ],
-   "urgency": "P2_MONITOR",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "baseline_p2_monitor"
-   ],
-   "first_seen_at_utc": "2026-12-17T03:30:31Z",
-   "last_updated_at_utc": "2026-12-17T02:13:40Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_macro_fed"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:1ab646ca89ad428391554e7402f48a3c4730e1a0f9e70333562d19b8c38e6375"
-   ]
-  },
-  {
-   "event_id": "event:867231c42c76d1a0",
-   "cluster_id": "cluster:f9290bfc9b4d4d47",
-   "headline": "A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed? - The Globe and Mail",
-   "primary_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMVN6ZWR2bGpzMmw2SEE5WmhlM1VDeEVoQnZNdC1ETXd3ZWtxa3dSQk9maWJST0t2c1NDMzZiNTdLU1BDNDNzOU93eE1RZUgybEZnRko2MndSa0NhankwS3RrbDJoS1Z5WWExMFR4b3NpZHRoR01JVDlHc1pIRmZmSlJkOUl6eWQwSklEYWt5MEx1QnJhdmFvYy1TQUYyTXNOQkx5djJjOEpIeEJobmFzaXBHOUpnZWFfaXpqZUk3ZU5kTUhBRFMtTmRLRWtDOFd1bV9IQWRORW5xR1pXRU1ITDZnaFQ1aW8yTXFvS3ZGbHdCUkxp?oc=5",
-   "primary_category": "BTC_MARKET",
-   "categories": [
-    "BTC_MARKET"
-   ],
-   "urgency": "P2_MONITOR",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "baseline_p2_monitor"
-   ],
-   "first_seen_at_utc": "2026-12-17T03:30:31Z",
-   "last_updated_at_utc": "2026-12-17T02:07:06Z",
-   "item_count": 3,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_btc_breaking"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:066aabf6b5ec62f5db854cd08cc029b2def8fec6d26c9f08124b46067641bff6",
-    "sha256:71133fe1c0bc3ae966ae6ddbb62a7d0757cfdcb3818e02ff1e57b8f87198cd60",
-    "sha256:0837b90bf52d9faeb6127bd3db46d6152b3eb7ffff0e67520e8a410ed7736a93"
-   ]
-  },
-  {
-   "event_id": "event:bc56013ace1a50ce",
-   "cluster_id": null,
-   "headline": "Bitcoin, Dogecoin Inch Up, While Ethereum, XRP Slip: Whales Loading Up on BTC Again, Says Popular Analyst - Benzinga",
-   "primary_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaDZGN3E2dmVUNXJ6NFJhOHF3SGszeVlwMGNVSmVOYUdwU3J1TjU3LWt4bnktbk9vc1V6SUsxeHcyNklIbTZKdXkyQThjZWxpWTBHSGVxWDlLWkpqWDVTTmpuYm9OemYySThsSGRlTzBDSEpHY3kwdGtHdlNVdVlpY0hSZGpkY2hmZ01JWjg1bnR6RG9CVUt2X1AtS2FTRkM1TFZnVFJxOERxODlO?oc=5",
-   "primary_category": "BTC_MARKET",
-   "categories": [
-    "BTC_MARKET",
-    "CRYPTO_INDUSTRY"
-   ],
-   "urgency": "P2_MONITOR",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "baseline_p2_monitor"
-   ],
-   "first_seen_at_utc": "2026-12-17T03:30:31Z",
-   "last_updated_at_utc": "2026-12-17T02:00:13Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_btc_breaking"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:ed0ca72783e259bf831b9189582c392badb6232b02eb9e87f889691489f57483"
-   ]
-  },
-  {
-   "event_id": "event:75bf433d9020da44",
-   "cluster_id": null,
-   "headline": "SEC Again Rejects Bitcoin ETF Proposed By Winklevoss Twins - Legal 500",
-   "primary_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdDh3UWlIbjE3WlZhTnV4UmV6OGRZT0txalNHSmRmNVpUQm1FczJNMGtoNWtsay1tMS1DS0pReGxvSTViUWFQa3lnbW9xa0xvRG51cTY5YnJQU051MV9mVG9kY1JacnJhVzRlUExvVW8tUm1WZERvRi1hOHdNWHhMQ3ZxaUNlcWFTOEVkUGpZNmFFR2JadkhJcGY3R0VZN0RJb0J5b2M3amxhdWlYYVRsanNJOFBYWkxrc1pseHhB?oc=5",
-   "primary_category": "BTC_MARKET",
-   "categories": [
-    "BTC_MARKET",
-    "ETF_INSTITUTIONAL",
-    "REGULATION_LEGAL"
-   ],
-   "urgency": "P2_MONITOR",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "baseline_p2_monitor"
-   ],
-   "first_seen_at_utc": "2026-12-17T16:52:52Z",
-   "last_updated_at_utc": "2026-12-17T01:41:41Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_btc_etf_institutional"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:4cb05470fd0363cab87b4a60a7cffacd57b2b0b67cb6d9feee71cdb90288a632"
-   ]
-  },
-  {
-   "event_id": "event:a688084523b66083",
-   "cluster_id": null,
-   "headline": "The Brewing Turf War In Crypto Regulation (CoinDesk TV) (Video) - Legal 500",
-   "primary_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQR3BsUDJ6TjlhVk1ZbFgxMmlpRUdLdFpCYlE0TkVzTWxhYlZ6cFdUN0RzYTFvTnAta0hzbjR5WG1rRVZvOHZ5NUcybjM1NTJ0VEdqdGxEc0ZQNWtDZnU2SW43LTlDR3FxSWxodFNIMlhZWll1Z2taVTRJNHhwY3UzY2s4MHRxV2RmWE9VQU05MUc4VUhCbXlwS3Z3T2owNjI1LUVYcFZDSWhNYlk1UGxCeGdlbjJjcExYWWV1aUxUdTh3cGZMSldFa3N6dw?oc=5",
-   "primary_category": "CRYPTO_INDUSTRY",
-   "categories": [
-    "CRYPTO_INDUSTRY",
-    "GEOPOLITICAL_SYSTEMIC",
-    "REGULATION_LEGAL"
-   ],
-   "urgency": "P2_MONITOR",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "baseline_p2_monitor"
-   ],
-   "first_seen_at_utc": "2026-12-17T21:06:51Z",
-   "last_updated_at_utc": "2026-12-17T01:40:04Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_crypto_regulation"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:d788ea08c7f804b64844e131050729c278b3aa05cc9d138e00320d8346de345f"
-   ]
-  },
-  {
-   "event_id": "event:243f9a98cc75607b",
-   "cluster_id": null,
-   "headline": "SEC Staff Carves Out A Path: Crypto Interface Providers May Not Be Broker-Dealers - Legal 500",
-   "primary_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMDFicXNDeVRBUVhIQU51Qml0WDhIMUVzOS1KY21zMjZKc2FZUUJWVWMwbXU4UjlMNEVWQVVmSU5rQU1mSHo2WVgzMHZYNWZPcDRIUkR1MnhQRzZRUHEzRXNlZ0d1eW9Fem1STV9EZE5oOXFOMDhfekZBS2owN0pIaEFUT0RnYVJTaGhnR0VCSmNPanRoOVVNeHlqVE41RHY4WnNXU1VGVUcyci0xXzVrQmlCUFZBNXlMQmFPRy1RY1ZReGd4YXRubXUxSnM2TjdwMVo0cjJsMzNQbVE?oc=5",
-   "primary_category": "CRYPTO_INDUSTRY",
-   "categories": [
-    "CRYPTO_INDUSTRY",
-    "REGULATION_LEGAL"
-   ],
-   "urgency": "P2_MONITOR",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "baseline_p2_monitor"
-   ],
-   "first_seen_at_utc": "2026-12-17T21:06:51Z",
-   "last_updated_at_utc": "2026-12-17T01:39:18Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_crypto_regulation"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:f1cde6188b57b4db3c092f6242064dcbea30b6b0748323e59c62a604df768293"
-   ]
-  },
-  {
-   "event_id": "event:fa8b5018d8569705",
-   "cluster_id": null,
-   "headline": "SEC staff says certain DeFi lending activities don’t require registration - Cryptonews.net",
-   "primary_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oNWZFbG15dlFhV0p0T3pKaHVlUF9PWEU4dXJ0OEVZclZpMnZTZGE1MFg2NFc2aEtva3NsWTAtenZyaTJNc1pxUjR2a1BwbU0weG1GTg?oc=5",
-   "primary_category": "CRYPTO_INDUSTRY",
-   "categories": [
-    "CRYPTO_INDUSTRY",
-    "REGULATION_LEGAL"
-   ],
-   "urgency": "P2_MONITOR",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "baseline_p2_monitor"
-   ],
-   "first_seen_at_utc": "2026-12-17T03:30:31Z",
-   "last_updated_at_utc": "2026-12-17T01:32:39Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_crypto_regulation"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:f19a37640f81e85fbb87e00df87e38c9d6e3c2a51187c8f1715e44fc1deded1b"
-   ]
-  },
-  {
-   "event_id": "event:5cd2d8c8d432c220",
-   "cluster_id": null,
-   "headline": "CFTC's Selig Defends Prediction Markets as 24 States Sue - CoinMarketCap",
-   "primary_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTUlkNDA1aktWTG5IZjFqR2dfMUtVWUUtM2plNGVrT3JrcVVuRVpLVjNqNnJjQlRaaHExMmpFZTRSQWdlMHBHeDZFbkpIVTBVZGlJRUhVRF9MMVJXa3U5T1gySTUxVjhzLUkyWHpOb3dyMFQtVGVFelBPN0xRYjZ6SHdHWXpsd3ZvMHJ1VzJLcVZ2WVZxTS1iVVNfdUhUQQ?oc=5",
-   "primary_category": "REGULATION_LEGAL",
-   "categories": [
-    "REGULATION_LEGAL"
-   ],
-   "urgency": "P2_MONITOR",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "baseline_p2_monitor"
-   ],
-   "first_seen_at_utc": "2026-12-17T10:26:51Z",
-   "last_updated_at_utc": "2026-12-17T01:30:00Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_crypto_regulation"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:e37329a87fe96a64f5926dc6a69b97ee2959e42c1d4947e3fd8f815c88541145"
-   ]
-  },
-  {
-   "event_id": "event:ce1ec5e6fd47e771",
-   "cluster_id": null,
-   "headline": "Crypto Legislation Facing Long Odds In Lame-Duck Congress - Legal 500",
-   "primary_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWlJwaVdTbGxFdTI1MnIxYTFTVW1sLUg5S2N1VHQ2QjRRbXNRSmZTdUxFaV85aDFPemtEeVpySWc4WC1McTAwbV9CTERNVzEtN3hUWEZYUkwwY2szNngxbjFlb1BsUjNvMUNTcXp4aG8xMDlFWGdsTWthN1dlSURWT3RVRU9NNm1Qd2dZQlh3ZHNqMFFyRk5PLTRjVjZoZmxBUndFdWZuQW4tQV8zVW40SEVrTVgyWnBPUzg3Mg?oc=5",
-   "primary_category": "CRYPTO_INDUSTRY",
-   "categories": [
-    "CRYPTO_INDUSTRY",
-    "REGULATION_LEGAL"
-   ],
-   "urgency": "P2_MONITOR",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "baseline_p2_monitor"
-   ],
-   "first_seen_at_utc": "2026-12-17T10:26:51Z",
-   "last_updated_at_utc": "2026-12-17T00:58:23Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_crypto_regulation"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:23e4cc3f3bbd06d41f475bb390d0795f4f51b670c2a809c01497d7bcbeebf953"
-   ]
-  },
-  {
-   "event_id": "event:7fa8b6dc27d4020d",
-   "cluster_id": "cluster:a39cac7b34f46306",
-   "headline": "Michael Saylor Calls Bitcoin a Bargain. Is BTC A Buy Right Now? - Yahoo Finance",
-   "primary_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaGRjZ3lHcFpEWDl2OGhfQlZMblBlcjFhM0VjaGpCdFlJRVU0TXZoOTFQalBrT05HWV9jbjl0b3lKd3R0czNJV2tvUEhQdFdaOVVQRGJPbFdOUEtKMEhhQmloNVlrTXZWbWVUaDJ5c1NGS3d3cE40cVJjSW9VUzZ2V25WcEotS3dvdGhIZ3B2bFBBeUN3Qkt6U2phOE16Zm9aVHpB?oc=5",
-   "primary_category": "BTC_MARKET",
-   "categories": [
-    "BTC_MARKET"
-   ],
-   "urgency": "P2_MONITOR",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "baseline_p2_monitor"
-   ],
-   "first_seen_at_utc": "2026-12-17T03:30:31Z",
-   "last_updated_at_utc": "2026-12-17T00:23:00Z",
-   "item_count": 2,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_btc_breaking"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:2ff9fc0a05ed311ade95f64c7e8dfe8c033eff302bbaf0cf1aed1adf8f2b9060",
-    "sha256:ddcc4149084da2145f89a79b80b3a06d504daeee15d686d8111c34f2a57c8a72"
+    "sha256:f648b981b01b0b6905d336fb4795cbe4945d3a7498e9cdacea4b440df30a002b"
    ]
   },
   {
@@ -23625,7 +23582,7 @@
    ],
    "urgency": "P3_INFO",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "baseline_p3_info"
    ],
@@ -23654,7 +23611,7 @@
    ],
    "urgency": "P3_INFO",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "DETECTED",
+   "lifecycle_state": "TRACKING",
    "triage_reasons": [
     "baseline_p3_info"
    ],
@@ -24485,119 +24442,34 @@
    ]
   },
   {
-   "event_id": "event:54026ecb217ea3f3",
+   "event_id": "event:3dcc5f8baf6d800c",
    "cluster_id": null,
-   "headline": "Can XRP Benefit From Franklin Templeton's New Tokenized Fund? - CryptoRank",
-   "primary_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN3ZZYnY2aGZleGE2MkllTkJ1OXRlY2xWTno3LUljXzFIY0Q0YzRJQ1djSTdoYUlaTTBsN1U0VjdSaVJaMnZmaWVIYjNUZlF3X3J6UG1BUlUwV0dYYWoxQU1ESl9MU0dkdks2YjRLNDZEMk9ra1hMOFZ2MEN1R3hndmlJRExTWWxuZFZxVzJwOFc1WVFvX2pqa1Vmc1J0Q00?oc=5",
-   "primary_category": "GENERAL_UNCLASSIFIED",
-   "categories": [
-    "GENERAL_UNCLASSIFIED"
-   ],
-   "urgency": "P3_INFO",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "baseline_p3_info"
-   ],
-   "first_seen_at_utc": "2026-12-17T10:26:51Z",
-   "last_updated_at_utc": "2026-12-17T05:18:48Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_stablecoin_liquidity"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:9786316ead61f8489be9174f2c93620eb9189fd2c136e74da7f8482342450732"
-   ]
-  },
-  {
-   "event_id": "event:3fd6f73e65d78a82",
-   "cluster_id": null,
-   "headline": "Dollar holds near 21-month high as focus turns to ECB, BoE meetings - CNBC",
-   "primary_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUWhLNHJQMFpiTnJkS1ZScWFZSW9yeU1YNmYtZ3dZQk1Sb01SN1UtLWdma1ZCbTBKR3oyTC11RlZqbjlUQm9Ic1BGTFR6N1ZyUmtDNm85NWQtVEc3dk1XdjJPMEdqUmx5YWVNY1lXcXY2c1hJdEpiQUNVMkx6SDk2T2J30gGHAUFVX3lxTE80OWgzX3pJd2FTOG93bXNobDh1VFlEZU4yZjl2Q1M5UkxEc2djeGJnZDQxdmMyamRWYzBMbHhXNHpoeWN5SnZqVWZVdVptbnFTdDYxMkV5NTMxdE1xak5ZTDk3WnJYb3lqX0xXaThtNUwyeVhyVkYxQWdOUG5tb013M0JkMXhZVQ?oc=5",
-   "primary_category": "GENERAL_UNCLASSIFIED",
-   "categories": [
-    "GENERAL_UNCLASSIFIED"
-   ],
-   "urgency": "P3_INFO",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "baseline_p3_info"
-   ],
-   "first_seen_at_utc": "2026-12-17T03:30:31Z",
-   "last_updated_at_utc": "2026-12-17T02:37:00Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_macro_fed"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:03e8af986fc489b8ce0356159a8ba01f7e9573add99f10b8517cc765aa198855"
-   ]
-  },
-  {
-   "event_id": "event:7460b2dadcbc0055",
-   "cluster_id": null,
-   "headline": "Ukraine sells seized crypto for $7.7 million - grafa.com",
-   "primary_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMzhvSm5ZRkpBNW9fTjFjQXZaeTVUanlUUVNCTEZmNWVXMnRLU256SnRIZ1VWTWtFc0wtdHdXS3BERk1QSHB4dVhiOGNqaEg1TXVkSC1hQnhsa01Dcm5FNV96Y3VKekNrY0V5czVScVJmZkx1aXNkNE00Xzhkd1pqeUR3?oc=5",
+   "headline": "Brazil's Senate approves crypto rules designed to keep customer assets out of an exchange's bankruptcy estate - Latin Times",
+   "primary_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS2xib2tMTHJsRG9oOC1hV3huQ3lZcFJFbEd0YS00MUFpNGMtNDVwTDF5cEpYbnE2T1lZN1hWcjhVdzB0bHc5RS0yRlZ0M2RybzBUNUpvUVd6QzdKUW1UZS1qNWpxVmFzQjRoZnZYSnVBa2tUanB6LTl6RWw0TFZZZUJfWl9GN1BFdnE2S0t4UQ?oc=5",
    "primary_category": "CRYPTO_INDUSTRY",
    "categories": [
-    "CRYPTO_INDUSTRY"
+    "CRYPTO_INDUSTRY",
+    "EXCHANGE_COUNTERPARTY",
+    "REGULATION_LEGAL"
    ],
-   "urgency": "P3_INFO",
+   "urgency": "P0_CRITICAL",
    "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
+   "lifecycle_state": "RESOLVED_QUIET",
    "triage_reasons": [
-    "baseline_p3_info"
+    "kw:bankruptcy"
    ],
    "first_seen_at_utc": "2026-12-17T10:26:51Z",
-   "last_updated_at_utc": "2026-12-17T01:25:57Z",
+   "last_updated_at_utc": "2026-12-17T05:09:57Z",
    "item_count": 1,
    "independent_source_count": 1,
    "source_ids": [
-    "gn_crypto_regulation"
+    "gn_crypto_exchange_risk"
    ],
    "source_tiers": [
     "T3"
    ],
    "item_ids": [
-    "sha256:9b0796ea203711c8abeb5fdc03a8017d8e431f0d8d08df05a43b262177183067"
-   ]
-  },
-  {
-   "event_id": "event:ecdc82229fbcbe05",
-   "cluster_id": null,
-   "headline": "Bank of England set to raise rates even as slowdown signs gather - WTVB",
-   "primary_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNGNLWGwtdFVfTEd0d2ZCeVhOazVHdVJ4VWlaT1RLZk5oWUJuWTI4aGpZSnc4NHh2ajhLRU0xOWR1TVpLOWJjWVNSRjk3RVVBZGJ2SVJqd2w2Rk9TWFZuZHhVaTZGeEJhOFZFMlludTR1REsyaFFVeS1kZ0FCOS00anAwWEljc1Noc2lndVlGVkczYmN0MHR2N19hMA?oc=5",
-   "primary_category": "GENERAL_UNCLASSIFIED",
-   "categories": [
-    "GENERAL_UNCLASSIFIED"
-   ],
-   "urgency": "P3_INFO",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "baseline_p3_info"
-   ],
-   "first_seen_at_utc": "2026-12-17T03:30:31Z",
-   "last_updated_at_utc": "2026-12-17T00:24:44Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_macro_fed"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:eef772bca7633355447fa86940e8bfad51b095488e216e66ab0ed78d8cbce827"
+    "sha256:dc54e675c069d171578e2f45bcd0ac1357444179775db1e787cde0a5bd2b0096"
    ]
   },
   {
@@ -26047,6 +25919,491 @@
    ],
    "item_ids": [
     "sha256:df3c6abfc9e4a0e7123e5a6ba1e93588ddfa229483e8f0a643fb203475a41577"
+   ]
+  },
+  {
+   "event_id": "event:e8379026434f7b58",
+   "cluster_id": null,
+   "headline": "AWS says new federal post-quantum encryption standards deployed across industry: Report - Cryptonews.net",
+   "primary_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1SLTJRa0tVZ3RfaUdjTjNQQ19QVkNSZENJWmd5VE0zSkpuUlBUVUhQRFhCeVFKdEM0bjZtOU96R0RIS0h2MUxNWmY3SkF6Q2VNcFU1X3Q1TQ?oc=5",
+   "primary_category": "PROTOCOL_QUANTUM_SECURITY",
+   "categories": [
+    "PROTOCOL_QUANTUM_SECURITY"
+   ],
+   "urgency": "P1_HIGH",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "kw:quantum",
+    "kw:post-quantum"
+   ],
+   "first_seen_at_utc": "2026-12-17T16:52:52Z",
+   "last_updated_at_utc": "2026-12-17T05:28:01Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_protocol_quantum"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:ad10ad50c9ac5ccb98bf794d89b7656786abef41490509b3f14851c8e531c95b"
+   ]
+  },
+  {
+   "event_id": "event:48368ffe573e0454",
+   "cluster_id": null,
+   "headline": "Major privacy coin debuts quantum defenses on its mainnet",
+   "primary_url": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
+   "primary_category": "PROTOCOL_QUANTUM_SECURITY",
+   "categories": [
+    "PROTOCOL_QUANTUM_SECURITY"
+   ],
+   "urgency": "P1_HIGH",
+   "credibility_class": "T2_ESTABLISHED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "established_publisher_t2",
+    "kw:quantum"
+   ],
+   "first_seen_at_utc": "2026-12-17T10:26:51Z",
+   "last_updated_at_utc": "2026-12-17T05:19:56Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "coindesk_all"
+   ],
+   "source_tiers": [
+    "T2"
+   ],
+   "item_ids": [
+    "sha256:f809d61023f1a606806c00d972626965c3277ffb9a53565b36e4f1872d4449b5"
+   ]
+  },
+  {
+   "event_id": "event:37ea9b546e544708",
+   "cluster_id": null,
+   "headline": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
+   "primary_url": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET",
+    "PROTOCOL_QUANTUM_SECURITY"
+   ],
+   "urgency": "P1_HIGH",
+   "credibility_class": "T2_ESTABLISHED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "established_publisher_t2",
+    "kw:quantum"
+   ],
+   "first_seen_at_utc": "2026-12-17T10:26:51Z",
+   "last_updated_at_utc": "2026-12-17T04:35:00Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "theblock_all"
+   ],
+   "source_tiers": [
+    "T2"
+   ],
+   "item_ids": [
+    "sha256:ca8879a8c20c88ea7dad9c4855d443ef0702be0dac0e265cc890bcac212792e9"
+   ]
+  },
+  {
+   "event_id": "event:07633d878e0c5e0b",
+   "cluster_id": null,
+   "headline": "Japan interest rates could climb above 2% next year, economists say - Financial Times",
+   "primary_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVHdyclNfNzRGVjNyWVJ0QnBvM0JSanVUWENPSUN5dnpVblRTdGVfcDEwVmhHQVJyTmdRYUZDYk9DeXdsdXBfQzE2NDZvMHFBVG83LU9fUElFejdxUWpXODlrRkJYLWxSVlEzeTZDcTBoaGhYZ25FNUJnZFVsa3N6aXNCU1A?oc=5",
+   "primary_category": "MACRO_POLICY",
+   "categories": [
+    "MACRO_POLICY"
+   ],
+   "urgency": "P1_HIGH",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "kw:interest rate"
+   ],
+   "first_seen_at_utc": "2026-12-17T21:06:51Z",
+   "last_updated_at_utc": "2026-12-17T03:52:36Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_macro_fed"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:99e7fa6f3ef9396a41e93162a6dd6f6b9a42d256f05cd0ee061514f2da16f977"
+   ]
+  },
+  {
+   "event_id": "event:5377340263b042bf",
+   "cluster_id": null,
+   "headline": "AWS says federal post-quantum cryptography standards ready for widespread use - Crypto Briefing",
+   "primary_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVk9qLUk5QVpSYm5Vb18wbkRsSHh0SHZzUl9Jd29kZUxxMVk4VVdJbkJjRDlGdkhyVkc2NjlZQjdTNTFDdUtVcjR5TURyTmVrQ252Q0FySlB5S0NZd2ktYU1HR3o4eEZLSk92VllPZTROZGRCdjVyWlFFc2J5TjZVVzQwbS05aEVPWVcxQnFrQlljZUI1SEpsdmpSRlM1aFZzdUJqM29aWVc?oc=5",
+   "primary_category": "CRYPTO_INDUSTRY",
+   "categories": [
+    "CRYPTO_INDUSTRY",
+    "PROTOCOL_QUANTUM_SECURITY"
+   ],
+   "urgency": "P1_HIGH",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "kw:quantum",
+    "kw:post-quantum"
+   ],
+   "first_seen_at_utc": "2026-12-17T10:26:51Z",
+   "last_updated_at_utc": "2026-12-17T03:41:00Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_protocol_quantum"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:eb01a8a247abc15735d742a82be3f12370ab507dbe5fe5bd9e16a6e4c5e9190e"
+   ]
+  },
+  {
+   "event_id": "event:4cc03c94903c8d96",
+   "cluster_id": null,
+   "headline": "‘Buy What Fear Has Put on Sale’: Strategy CEO Backs Bitcoin As Kevin O’Leary Sees Quantum Computing As Next Big Bet - Stocktwits",
+   "primary_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPR1paMExHZ2Q0TU9VV2doQ2NnLUFiSXd4ODZoUXhlUVJWMkdQN3VwTHVfajdZVENzVkt4Tl91bklCVmhDcnUxQTZVX0t3SVI5aFNYeFlfWXc4SVVZUnVQSjA1WVFQZm1qOTdNY1cwdHhEQWc5T29EckZpVzZ5Q1dLMlk2TEh3WUpsUXpfYmhVMndLQ2Z0WmprUzVMVHIyb1BjRm84aDBMem1WOFRyenRLUTZSekdvZUxKMGpwdTBMVXJTMHRlTm1QZ1FkdDFyMEZqRHhSNHRSQm0yZUxP?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET",
+    "PROTOCOL_QUANTUM_SECURITY"
+   ],
+   "urgency": "P1_HIGH",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "kw:quantum"
+   ],
+   "first_seen_at_utc": "2026-12-17T16:52:52Z",
+   "last_updated_at_utc": "2026-12-17T03:20:13Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_protocol_quantum"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:db571ce9ef37c3d5df6177767fb93ae46bd4b99d1d908c59df913d9bc2e84a0f"
+   ]
+  },
+  {
+   "event_id": "event:6f0d95d113cbb2ae",
+   "cluster_id": null,
+   "headline": "Zcash (ZEC) Funding Maintenance",
+   "primary_url": "https://status.kraken.com/incidents/4tkdgsfttm2g",
+   "primary_category": "PROTOCOL_QUANTUM_SECURITY",
+   "categories": [
+    "PROTOCOL_QUANTUM_SECURITY"
+   ],
+   "urgency": "P1_HIGH",
+   "credibility_class": "T1_OFFICIAL",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "official_t1_source"
+   ],
+   "first_seen_at_utc": "2026-12-16T17:38:08Z",
+   "last_updated_at_utc": "2026-12-17T03:00:00Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "kraken_status"
+   ],
+   "source_tiers": [
+    "T1"
+   ],
+   "item_ids": [
+    "sha256:a61c69733056ce006241b668f75f557a62de5c6f74a3e32d3f4c26e24f753eb0"
+   ]
+  },
+  {
+   "event_id": "event:bcecf9e870f085bd",
+   "cluster_id": null,
+   "headline": "Bank of England likely to raise interest rates despite steadier inflation - The Independent",
+   "primary_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNHNlcWdveFRUVUNXOE9OR212S3pucTNiNU04NE9jRUFPSHQtck5YN01rVVV3WFFSaml1UnVSQ3NUVFVRY1JzLXB4eDVQYllVRGtvWG9oX20wUFJ6bUtZSUlBS2hqWmlYelVIbU1ZdXJFN3BXdHpENmw4QWJQNGhXb25GRzZSNVdGYXpOcF9zRUpRSkhWVG9iNGVocWd6NkJfT20tV29DaDFQWDlacjRaaHN3?oc=5",
+   "primary_category": "MACRO_DATA_RELEASE",
+   "categories": [
+    "MACRO_DATA_RELEASE",
+    "MACRO_POLICY"
+   ],
+   "urgency": "P1_HIGH",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "kw:interest rate"
+   ],
+   "first_seen_at_utc": "2026-12-17T03:30:31Z",
+   "last_updated_at_utc": "2026-12-17T02:45:00Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_macro_fed"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:d56bc223b5fa45574ca6f2ff272243d8bcbbd0b9c7f88218f4d82a2b0b7e93fb"
+   ]
+  },
+  {
+   "event_id": "event:0da0d12e0ea848d4",
+   "cluster_id": null,
+   "headline": "Researchers Identify 410,000 Bitcoin Private Keys Without Quantum Computing, Exposing Flawed Signature Vulnerability - BigGo Finance",
+   "primary_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BSHpzQXkzemthckE0R3F6QkJ2Tk1jSzBPZ1pNdFYwT2FrWDRHVEkybHlkMDlDcHYzVHNOZVQ3LVZxTVhodHJ6am8zYlMwdS0tMGVaaHpwNGV2QUZlblNGd1hQcC1IU2dUQkFhVkRuZE5KaGw2d0E?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET",
+    "CUSTODY_CYBERSECURITY",
+    "PROTOCOL_QUANTUM_SECURITY"
+   ],
+   "urgency": "P1_HIGH",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "kw:vulnerability",
+    "kw:quantum"
+   ],
+   "first_seen_at_utc": "2026-12-17T10:26:51Z",
+   "last_updated_at_utc": "2026-12-17T02:39:42Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_protocol_quantum"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:1b227644034f0b780bb6caf8c341279754064a0af969739202c2b7ad951a88f7"
+   ]
+  },
+  {
+   "event_id": "event:3b16114627a69df8",
+   "cluster_id": null,
+   "headline": "AWS says federal post-quantum cryptography standards are now deployed - Crypto Briefing",
+   "primary_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84cG01dzlveTI2YmZXNTZzYzUyUkoyTVZ6QlA2bXRHa2Z2bzY0ejl6VUJGd3poT19VTFBKOFh0YmdMWkp5ZElkWlRHTUFzbTdlcE81UlI1U3I2X0xLQTV4WGIxV1hKMTltVVJ2aHFHRTRleTM4ZDc4NzV3aEVEd00?oc=5",
+   "primary_category": "CRYPTO_INDUSTRY",
+   "categories": [
+    "CRYPTO_INDUSTRY",
+    "PROTOCOL_QUANTUM_SECURITY"
+   ],
+   "urgency": "P1_HIGH",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "kw:quantum",
+    "kw:post-quantum"
+   ],
+   "first_seen_at_utc": "2026-12-17T03:30:31Z",
+   "last_updated_at_utc": "2026-12-17T02:09:39Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_protocol_quantum"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:ae3a457cd14bd2713a492d1e027b2710f910f4220ab1fb2d3d5acbf201b962a9"
+   ]
+  },
+  {
+   "event_id": "event:a9561cd40cce5a09",
+   "cluster_id": null,
+   "headline": "Binance Post-Quantum Overhaul Is 80% Done, With One American Wildcard - BeInCrypto",
+   "primary_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LTmlaU3VZZkZBTk42eVR5LWtsaGZ6Z1laemJBa3V3U01vVEFtbS1NSjJQX1c3dm1VQ1ktNHprUXVITjdkaDVVZkhpZzdJYV9wcENtOXhvNmpYWmVFTkw3NDdCRzhHQW1qd2h6ZEJLaFVkdEE?oc=5",
+   "primary_category": "EXCHANGE_COUNTERPARTY",
+   "categories": [
+    "EXCHANGE_COUNTERPARTY",
+    "PROTOCOL_QUANTUM_SECURITY"
+   ],
+   "urgency": "P1_HIGH",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "kw:quantum",
+    "kw:post-quantum"
+   ],
+   "first_seen_at_utc": "2026-12-17T21:06:51Z",
+   "last_updated_at_utc": "2026-12-17T01:50:27Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_protocol_quantum"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:94061bd3a686cbb75cfa85c943e87a163b972669fa8095130e1ab926fd80920a"
+   ]
+  },
+  {
+   "event_id": "event:4e2fc27de42f6a97",
+   "cluster_id": "cluster:0130fbf89e47f593",
+   "headline": "Why Bitcoin’s Post-Quantum Migration Could Wipe Out Billions Even If Nodes Agree - Cryptonews.net",
+   "primary_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80QlRjV3M3dG5MVWdfYXZaZWFUT2lBWk9wbi1EMEpvZ1ZHS1ZQcTQwci0yWVpkYm94VmFaT1FSTl9JUG8zWXhHektreEhzX0ZPcm1FU2kyRko?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET",
+    "PROTOCOL_QUANTUM_SECURITY"
+   ],
+   "urgency": "P1_HIGH",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "kw:quantum",
+    "kw:post-quantum"
+   ],
+   "first_seen_at_utc": "2026-12-17T03:30:31Z",
+   "last_updated_at_utc": "2026-12-17T01:32:59Z",
+   "item_count": 2,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_protocol_quantum"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:f38d8f67914bdeb9eb3a5582ebe00a5a29d97faf48391ee26f06555c08635046",
+    "sha256:503f5cce47955414db089c2a47ea9a01053893b56f8575eb01feed0e76dbcdae"
+   ]
+  },
+  {
+   "event_id": "event:139cdfb0cf3603fa",
+   "cluster_id": null,
+   "headline": "$485 Million in Liquidations! Bitcoin Falls Below $43,000; Kirkley Warns of Potential Test of $40,000 by Year-End - Moomoo",
+   "primary_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcjZJcWpqVzVpdTB3a0ZVdi1TcDltVi1SdW9YenB6WFBoQ0diVWlkZXdiQUpKSkNnVS1MZkpiU29aWmdweERZcEQzODQ4d3NvekhxQnVrQk9CU0RlblFCSE1BUUVIelVEYW9sMGo3SHpDd2RLT0dpaC1qeEt6eDk4OS03VWNNZGNfeGdMY29HaDR1a1dyMzZIdjliejJ0UXZKQ1ZRNWIweVJqc2FVZWtjeA?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET"
+   ],
+   "urgency": "P1_HIGH",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "kw:liquidation"
+   ],
+   "first_seen_at_utc": "2026-12-17T03:30:31Z",
+   "last_updated_at_utc": "2026-12-17T00:47:11Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_breaking"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:cf0377504a86ff5da8ee43f92b8517fac5e81dd86d6e4ac119f7d4530a74aeb3"
+   ]
+  },
+  {
+   "event_id": "event:50f29a8329234009",
+   "cluster_id": null,
+   "headline": "The Dallas Federal Reserve Energy Survey Oil And Gas Outlook Fourth Quarter Results (SPY) - Seeking Alpha",
+   "primary_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcy1HdlQ4ZTVvNmxJVnlma0JWdlRqNXR6QzJYS2xpSkZxd1Jla1pFaXNXaDVsN1Q4RzJ6TllJejNwNm1KSzJHUkpRY1hsMGhIT01Ebnk3a1pTbHhaU3VuakVpYlpFbzZmSnJ1Z3FMUmYxTW1VdGJ3bmk1eFRzdHBhbGZHOWFTWTVuS2VjcFJWcEF4SnVjdXNmc2phVkpaS2Q1NHVhaVQ0N2pKS0tTT0p1aU1iQ283SGt2S0p6ZkRRT3o2QQ?oc=5",
+   "primary_category": "MACRO_POLICY",
+   "categories": [
+    "MACRO_POLICY"
+   ],
+   "urgency": "P1_HIGH",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "kw:federal reserve"
+   ],
+   "first_seen_at_utc": "2026-12-17T03:30:31Z",
+   "last_updated_at_utc": "2026-12-17T00:46:31Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_macro_fed"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:0dd44e626d665d91c46bc2e294f30ce3ba507c2ec3e3713b51b36c06aa909cf2"
+   ]
+  },
+  {
+   "event_id": "event:377f587b3b998eca",
+   "cluster_id": null,
+   "headline": "Bitcoin Holds Near $44,000 as ETF Outflows and Quantum Risks Weigh on Market - Businesskorea",
+   "primary_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ranB4RmYzZzdnbU9SZlZZOVFHcWE0RDloTVQzbnVWUE9zOTZZTExNS2IzZDNxRFRlbUt0R3lfdmpGNDhQOWx3d2p5SjM0bllSaXkxcnUtandJcVpNdlNfeWtvRktyNWRGcE5NVVhWX0VHd3pj?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET",
+    "ETF_INSTITUTIONAL",
+    "PROTOCOL_QUANTUM_SECURITY"
+   ],
+   "urgency": "P1_HIGH",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "kw:quantum"
+   ],
+   "first_seen_at_utc": "2026-12-17T03:30:31Z",
+   "last_updated_at_utc": "2026-12-17T00:40:51Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_protocol_quantum"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:9677bea3313c4c25e63dc19c04074cf8c74df53f890fe152bfc62a846979830e"
+   ]
+  },
+  {
+   "event_id": "event:b2056f1e8c264c6b",
+   "cluster_id": null,
+   "headline": "[Insights] NSA Ramps Up Post-Quantum Cryptography Push, Setting the Stage for Chip and Networking Vendors - Howl.Link",
+   "primary_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BaDFiZlBwYmw4WnZ2T29Gc21SUHRqenFqblNyMElVR0pMNS1wbUROWExBRXFyczRLYXU4?oc=5",
+   "primary_category": "PROTOCOL_QUANTUM_SECURITY",
+   "categories": [
+    "PROTOCOL_QUANTUM_SECURITY"
+   ],
+   "urgency": "P1_HIGH",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "kw:quantum",
+    "kw:post-quantum"
+   ],
+   "first_seen_at_utc": "2026-12-17T03:30:31Z",
+   "last_updated_at_utc": "2026-12-17T00:27:13Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_protocol_quantum"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:6123a0b792ffc331abd41b3383f24a62b5fe12e9a1fbd077ae37947ce5f23908"
    ]
   },
   {
@@ -41715,6 +42072,909 @@
    ]
   },
   {
+   "event_id": "event:53d3195909c2b601",
+   "cluster_id": "cluster:87e1ddffeb9214c5",
+   "headline": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
+   "primary_url": "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
+   "primary_category": "CRYPTO_INDUSTRY",
+   "categories": [
+    "CRYPTO_INDUSTRY"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T2_ESTABLISHED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "established_publisher_t2",
+    "multi_source:2"
+   ],
+   "first_seen_at_utc": "2026-12-17T10:26:51Z",
+   "last_updated_at_utc": "2026-12-17T05:09:21Z",
+   "item_count": 2,
+   "independent_source_count": 2,
+   "source_ids": [
+    "gn_crypto_regulation",
+    "theblock_all"
+   ],
+   "source_tiers": [
+    "T2",
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:674ae196647e0848192ae20788a4f848dcd2291bdb08b2a506202ec2f27c86d0",
+    "sha256:339539f3a0b464c0bc6a3639b0aa3ed5bab48704e54206af1524bdd65b1a4bf6"
+   ]
+  },
+  {
+   "event_id": "event:fa1b01addee20daa",
+   "cluster_id": null,
+   "headline": "REGULATION | Robinhood Seeks U.S National Bank Charter to Expand Crypto Custody Services - BitKE",
+   "primary_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1V01pdU5ldDd6UnJqLW9pS0ZqYTdRajRoMGZtX1J3TTA2aUoxWlFfMDJpRzBHUHBGUjJwdTRGdmRBQ3lKejljTW1tMlhxV3Q2NFNwNEg4TGNJTjhJaWxDbVM2a0Rpd1o5Qi15UHB0SmkzZzR5NHpWOUl3?oc=5",
+   "primary_category": "CRYPTO_INDUSTRY",
+   "categories": [
+    "CRYPTO_INDUSTRY",
+    "CUSTODY_CYBERSECURITY",
+    "REGULATION_LEGAL"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-17T10:26:51Z",
+   "last_updated_at_utc": "2026-12-17T05:00:12Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_crypto_regulation"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:b0742881c560931903c37e4550af756dbafcc6e2de377e8d653fc1293781f5cc"
+   ]
+  },
+  {
+   "event_id": "event:3e614e342548f756",
+   "cluster_id": null,
+   "headline": "What Can You Determine from Canton’s Stablecoin Assessments? - WEEX",
+   "primary_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdWt0Tk92OEI4c1V5STYyc09rNFJ5bnlHSmtSbXdlS3dndGZYM3h2V3FTaDNLcFhHUDY0cXJVcG5YOW1CdF9NRUlSendzLWZDYkdiQXlzZVJaald0THRQY0d2djVKblgtRWFkMkN3NVRnNEN2YnhrcEMyTmFHSWNrYU9kLURocnVCZVpsYzJsNUxSaUVBYzJtSTlXZF9HVmpzTnB5d2dCVzNIX1JWZHJndTB5eTlIZmc?oc=5",
+   "primary_category": "STABLECOIN_LIQUIDITY",
+   "categories": [
+    "STABLECOIN_LIQUIDITY"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-18T11:39:28Z",
+   "last_updated_at_utc": "2026-12-17T04:49:50Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_stablecoin_liquidity"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:96dc92ef94a9528f993a4be8a2ced3bebd5855879d68554f48c79a945280f515"
+   ]
+  },
+  {
+   "event_id": "event:3829810cabc56604",
+   "cluster_id": null,
+   "headline": "What Can a Stablecoin Risk Score Decide on Canton? - Phemex",
+   "primary_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Kejk5M2k2ZVk1eXY1dTRCaXZDWUt2bHlkdG1WUWlLaFF1aWl5V3RMZEhNS1g3cXRlTVQ5XzlVM2xsMERsZWt0Z0lKdGVhS25EbDBsSW5YR21hX2pUc2RKRDdHRWNQWHZQa2dwdU82VTNRWUYyVy13akpHYmJFZw?oc=5",
+   "primary_category": "STABLECOIN_LIQUIDITY",
+   "categories": [
+    "STABLECOIN_LIQUIDITY"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-17T21:06:51Z",
+   "last_updated_at_utc": "2026-12-17T04:41:06Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_stablecoin_liquidity"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:c59243d28ab19da9e127fbc366a5e256f52285500d4740e94c5dced54eb7908b"
+   ]
+  },
+  {
+   "event_id": "event:0679030bce076ea5",
+   "cluster_id": null,
+   "headline": "SEC Says Certain DeFi Lending Pools Don’t Need Securities Registration - Cryptopolitan",
+   "primary_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAtaUx4RTFfS25xQ1phTlBMYzh0ZVdWQmtiOXFpZDREdHNtRlBVei1lZGxFMWttQTlFTTVQVC11Q3FTNzFtMG9NU0pqeFRUUGhNeE0zR0FRQWVJTW9VS21OOG8zUjFjOGUzY2RqWGxvdmpRMU95bVEzUlVaR25Bdw?oc=5",
+   "primary_category": "CRYPTO_INDUSTRY",
+   "categories": [
+    "CRYPTO_INDUSTRY",
+    "REGULATION_LEGAL"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-17T10:26:51Z",
+   "last_updated_at_utc": "2026-12-17T04:28:12Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_crypto_regulation"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:3d2b7a0fe75917217970cff515a65d8bebdf4f097f0e84a49e6cd8ac16ef24f8"
+   ]
+  },
+  {
+   "event_id": "event:d6f698a37fa26a33",
+   "cluster_id": null,
+   "headline": "Brazil’s Senate Passes Crypto Customer Protection Bill - The Defiant",
+   "primary_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUEc2MVMxSVhucktjTFplLVFDSnBzZXMyd0Z5RnN3NmtVRXlPcjRVdlh5TjJsV0tVQjl1RlUxTUIxbzdoVUxGa09aZ1loTHplQVkxaWpNb3lvR3ZyU1d0NGlhdThNcEp0UE4yLTAyRXU5QTRENkcteElhaVQ5YlJERGlLZGpabnJ1WG5adFplbmI3Y09jRWdv?oc=5",
+   "primary_category": "CRYPTO_INDUSTRY",
+   "categories": [
+    "CRYPTO_INDUSTRY",
+    "REGULATION_LEGAL"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-17T10:26:51Z",
+   "last_updated_at_utc": "2026-12-17T04:24:27Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_crypto_exchange_risk"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:f45136b99d5bd06f7f4498cc33cd63a44627cc3be66028aa5d9446b756ba2aa9"
+   ]
+  },
+  {
+   "event_id": "event:10a850d2273ddd3a",
+   "cluster_id": null,
+   "headline": "Halving Costs to Double in 2028: Is Bitcoin Mining Facing Its Darkest Hour? - Moomoo",
+   "primary_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbEFNZWJBck9UcU9qS25YTFA5RUZkTmhFcWMwY0o3TUlOS1JFQmloX1pWSkd0QS1za0U5Zko3TG1ZS2I0U25tb3paVGN5aFk0T1BKbHowNWd6bEU1NlY0a2hYNFAwVXNzNEFIUjV6UVdDZ3R5TlNibkx1ZERidTVMTWNZMTQ1QnpzRTdXUm5RaGlDZXB2YXAyeGRnNDFqOWx2Vmc?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-17T10:26:51Z",
+   "last_updated_at_utc": "2026-12-17T03:52:24Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_breaking"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:0b16980c36d7b2a89663722e49133aa3ce87c2a4029358653c77360bf4a03f9c"
+   ]
+  },
+  {
+   "event_id": "event:5b6dd63fb2507c14",
+   "cluster_id": null,
+   "headline": "Strategy stock hits lowest since February 2024 as Bitcoin losses mount - FXStreet",
+   "primary_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT0VBUWlyekh3UGEycjVrLXRRYkZyY25lS0d2QV9fSnJ1UjZJYUxZc3hFRU5wUzRDRW5SV043SEJHMTN0UkpaYUVld3BUc1JXb0J2bnR3VEZpa3VUZ2x0cE5vME1TLUtsVWh6aUdPLUpBSl9yaV9IOWNuX3N1UVFwN2tqY3JDdS1RcEtweTJxd0JvRmZaZFctdjlCUU9qa2Ixc0lxcDBwZWdFWlJkZE9kTHdMN1FuX01YaHl4TUs4Y1A3emw5bTMwUG9n?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-17T10:26:51Z",
+   "last_updated_at_utc": "2026-12-17T03:41:07Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_breaking"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:959dfa1cf894937e1a0ad9b364c4513fe4ec1f139dfed1004f9db1ff99b0adc3"
+   ]
+  },
+  {
+   "event_id": "event:9020303cf00e1419",
+   "cluster_id": "cluster:59404c5ad5751189",
+   "headline": "Cryptocurrencies: Bitcoin Remains Below $50K - Seeking Alpha",
+   "primary_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWDIwcmRvRTl6dzJNRFRHQldNd2Y0VnJLam41SXpKUmhRYV9RcWhzMHN1QXU3TmZqRmI4LVJkXy0xV0M5TEFKTlBxazlJU1c3T0FSSDNqOWtfNFA5el9ZbmhyQjdhR0dqZGVBeENuQkpwUV9mOGM4UU9JdWVpb0RubmR4VHkxY0tMaThn?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET",
+    "ETF_INSTITUTIONAL"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-16T17:38:08Z",
+   "last_updated_at_utc": "2026-12-17T03:40:00Z",
+   "item_count": 2,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_breaking"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:0629a41ad5f8cee8e1f9e3c6a4d52c28f3a068b2a9fcdecba1478606a1626a25",
+    "sha256:c59a51f53a7550739bae3db808bbb1d4bbaaa6ff1e134363e5a6a6b198e8fdd1"
+   ]
+  },
+  {
+   "event_id": "event:5d6b0851144988c1",
+   "cluster_id": null,
+   "headline": "3x Bitcoin ETF (BITH) ETF Price and Holdings - Business Insider",
+   "primary_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5uTGNKTkJVUnIzejRHcUZCb0pGS29YY1lMb2hEbWJsQ01WUENqbHRGZVRGajN6TEgtTnViamdoOC1zWE0yRmR3ZVRlb2k1MDBLVGdNWHZIOXo5UG1wdHZJbE5zZmR1bWRDZEw0bUcydTd5X0toN3dkeGtoYl8?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET",
+    "ETF_INSTITUTIONAL"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-17T10:26:51Z",
+   "last_updated_at_utc": "2026-12-17T03:19:07Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_etf_institutional"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:697d828e478a10ead8b7e54acb200f090f559d9000c581e1314c8e4ba0c3ed95"
+   ]
+  },
+  {
+   "event_id": "event:7c6ddf3eb92477de",
+   "cluster_id": "cluster:016120057ac883f0",
+   "headline": "BTC price at 11 PM EST on Dec 16, 2026 - Robinhood",
+   "primary_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRVlUQ2xKRENEa2hxVkh0Vk91M2p3OTZjUnJ6WkowQmVNdS1va3hvNGxLWko0bWNCOGM0eHA1UjJhNnB2a1ZxMjc5QkR2M2JoZEVZSElxU0dYRTJoam9STVNOOTZxZ2dJckoxelJYTkZmTzZsdlA5YkNQcjFXenM5Y3k2ZDNDTEpNTFZEV0FRZkM2VlJ6ZTFrdlRXYWlMSUZFbVVQUTM1VDRLTnBXUDgtRg?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-16T17:38:08Z",
+   "last_updated_at_utc": "2026-12-17T03:11:18Z",
+   "item_count": 3,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_breaking"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:126e3e720c1971e2c4fb40dad7b0212443abe17bb7c132cfa6e437e90f4ebd4a",
+    "sha256:dd2f15872a67952dfcc2e0b213207bd1d7acec0701690c7bb294e9cd2cfa94d9",
+    "sha256:2f39c4202ff63f2be83fa27a7fd0d56056aae937bfd0393c1ebb3c6a949258cc"
+   ]
+  },
+  {
+   "event_id": "event:f8d496f16cecbc75",
+   "cluster_id": "cluster:0058062cd0c0dcf6",
+   "headline": "BTC price range on Dec 16, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
+   "primary_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORTlxVnJ4SW9jUlFacjVfVWNGQXNWRGxYUWE4c1RWWldEQWhTQnlYMjlkSlBWM2Z0dzVDcVhKMUV0ZlRQZFlCYmV3WGlEb0lpUXF2RzBLd2FUUEVBTkx4MmZBOF9YMVAxWG5mQXFhaHJpcGtOUHN3RldhUXk5ZTZIYWwyMXJTMWE0N241c3hXd0RCSFBZb09RZTYteDlhYkhDRTRFUEs3T2pIdllqdXNyUWltNHFTdkU?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET",
+    "CRYPTO_INDUSTRY"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-16T06:46:03Z",
+   "last_updated_at_utc": "2026-12-17T03:11:18Z",
+   "item_count": 4,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_breaking"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:a6a2292350d8af9e6bbb431c67f50e77e19510ae3bc0ca29af24e6ba08dbcc22",
+    "sha256:5bd29f67136e7044ce1e9292b98aa5455c0296c36fa077e95bb17d084129b568",
+    "sha256:66fef1be602409014d5bc98bb7c10a7cc352b07485711e957f97e5fa136a98ea",
+    "sha256:86d4f5a0ce829d5af32fba54c5164a71b86e49f2e20170e7df4ce340d2f627ef"
+   ]
+  },
+  {
+   "event_id": "event:ae6c4f6df72a3bf0",
+   "cluster_id": "cluster:ad4518c258681657",
+   "headline": "Benjamin Cowen's No-CEO Case for Bitcoin Faces a 1.1 Million BTC Test - Yahoo Finance",
+   "primary_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPR2hDWVN5aFc1SkdWb01aTGdheEJRaUx1aXJVNUsxVlRiZFNXQWlFYTQ5MTVVcGtzc1ZQTmhLVWFZbWQxdXVxX2trTnZaTEpRdFl6bk9JaG51RnBNaXJOYWJMV2EyWkprZ3NrMHBrMEF4LWgweTNlb21ud05uVm5TcXlCdENnM012UE1OSzVRN3BtRkl5UXRv?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-17T10:26:51Z",
+   "last_updated_at_utc": "2026-12-17T03:03:00Z",
+   "item_count": 2,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_breaking"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:54c15f75e1057ad1bbc07bad03694a62d721d3454ed7030eb929f510f3183261",
+    "sha256:7f57bc9dabb28c741d5f03b8a0b4e79f9ba9a62f4e4c3c3731ec6635edb2bb99"
+   ]
+  },
+  {
+   "event_id": "event:4be41aa2fbbee500",
+   "cluster_id": null,
+   "headline": "Bitcoin at $300,000? Anthony Scaramucci Says Either That or It Is Going to Zero - Benzinga",
+   "primary_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNME01ZExHVDJZMkdvNG5WWDlXOUE0UXlfQ2RkRGhSTlRBeHQxclZ4SlluSGxPeW82ZHhRcUt3UGVnTG9uaDBOTDAxUU9jYnJWQmUzcFhBM245WHdEQ3cwbGR3MVVGRm1KREtjZGtoZkN6NGFqMWtkcGhpRzh0TENtZUNKWnRwampzanFZdldWdjN6MTlwYnM3MUw0N0xKYzFsMlY0VWpZTFY0Z1N0c2ZtMVNfbkJTWVZRS1ZBN3BNVVlTUkw1QUlVX3puUEwyeUxWbzFvNTUxRHhEYjRkdmhnMXRkUQ?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-17T03:30:31Z",
+   "last_updated_at_utc": "2026-12-17T02:58:36Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_breaking"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:2eea076983e2449c48602d939d8487a7e98f7761360b56b81f47bb2949e994b1"
+   ]
+  },
+  {
+   "event_id": "event:351663f667184a73",
+   "cluster_id": null,
+   "headline": "AI finds a new route to Bitcoin's private keys, but it is far slower than the old one - investingLive",
+   "primary_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQajZYU3paanVaZXdZN2RNMmJQTzNJemtab2dsNGprTGZoNlJFcUxnWnZFRG5OLVFEWmZ1RDRfUlc5Y2NYZzQtV3JMZVZZWGQzTUFrQmpIOFkzM3dURnFGTHk5VGhSRk9uNHh4MjRVdGU5bEhmOWpjVDRRTTVWcXB2SGxtUTMwQTJvcUwzajQwNC1KN3N0SFFCeE1uemdBQ0pzeXJzVFNiRlltWjhES2hVSG11U0F0RHg2b3JrQmJHenc0ZUxf?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET",
+    "CUSTODY_CYBERSECURITY"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-17T10:26:51Z",
+   "last_updated_at_utc": "2026-12-17T02:54:35Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_breaking"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:d6d7d439251b1d2909a1bdd1f4a7607f2f6b92dfd57aea706b96247f41fffd60"
+   ]
+  },
+  {
+   "event_id": "event:148417e6c7200925",
+   "cluster_id": null,
+   "headline": "Bitcoin ETF Investors Are Pulling Out. Are XRP Investors Doing the Same? - 24/7 Wall St.",
+   "primary_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUzdtVHFTYUNXdHBpdENIaEwzTVpnUXBpUmpMcDJ2T0JDb3RMU1VYelBtUFNJWWlUdXV5OHhZQl9feGppbHhWODR5OWljcEE1UTZ4QWd2LWNQUGtDUEw2SEpRQWpJc3FMSGVqTGtZeXNpWnczdlI3MFA0VE01dFBoOUg4TWZaQ0todlpaTzdXNkNhTi1mRjlaclktS01hbVY2TlM0d2RXbEVPZjkwU0U0Ni1PTWUxUE94alhtR0FEQnZsd0R0ZklNZQ?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET",
+    "ETF_INSTITUTIONAL"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-17T03:30:31Z",
+   "last_updated_at_utc": "2026-12-17T02:53:00Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_breaking"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:d2fc657751cefceabf2167e98dfa52c524e5a84bd77ed2c68f8c181b243517de"
+   ]
+  },
+  {
+   "event_id": "event:e89af3b8c6fc8369",
+   "cluster_id": "cluster:cc4d493e2865f558",
+   "headline": "SEC staff clarifies securities treatment of onchain lending pools - grafa.com",
+   "primary_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTmdIMm1acGRkTDJsMVpoT2IzTGFxbWRUMnRYTk5ObVpBekNHNUtPVVQ4TDhaanROQ0FZLVNaYUNjcUd0eXZsX2MtUWY4MFZDaWFCR24xSnFId0wxdjB5YjFQVkFhcXlXdE0xc2IybVBYNGlhcHRJRWxJNTUtbmJZSlRsM09NNXVzN1FTb0lKV2IxMUdfUWFWc0FadDI3NEE?oc=5",
+   "primary_category": "REGULATION_LEGAL",
+   "categories": [
+    "REGULATION_LEGAL"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-17T03:30:31Z",
+   "last_updated_at_utc": "2026-12-17T02:36:01Z",
+   "item_count": 2,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_crypto_regulation"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:ab1da91af1f84ccfd851a59ef23b01c7c2075a2e035a1998e44857ab7f8a4b8a",
+    "sha256:600826421e0b8541131d05d986ee263ac35c37b186e285a5fa714bd3b894d99e"
+   ]
+  },
+  {
+   "event_id": "event:1456a4b9e9c2b10f",
+   "cluster_id": null,
+   "headline": "10 Ways to Protect Your Money From Inflation – Start Where It Hits You Hardest - Money Crashers",
+   "primary_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oZHFmemRoWENld21LODNJWWZ2b3VQVnhKRV9zdjFLNEhUOWdjalZROTRBMUVjVzFRMnBHTnRGaDdoZXlGb2pBRFRJV0dVOF9rS2Q4YnZLUEk5LXo5ZGtNU19ZQ0NlNmt4aEtB?oc=5",
+   "primary_category": "MACRO_DATA_RELEASE",
+   "categories": [
+    "MACRO_DATA_RELEASE"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-17T03:30:31Z",
+   "last_updated_at_utc": "2026-12-17T02:20:00Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_macro_fed"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:f637f9d347a51a1e933bacd34c3ce9859d03d576fee2e29dbd3660a8cd4c3375"
+   ]
+  },
+  {
+   "event_id": "event:bbc6ac5138fc2bcf",
+   "cluster_id": null,
+   "headline": "Fed tightening is 'better late than never' with inflation at nearly twice the 2% target, says expert - CNBC",
+   "primary_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa0NtUV9tUC0yTkdpb0IzekhheEh2dDE2N2FWYm5hQzVtX2JnT01lTWowOGtPekJuQ0NZTnpIeHdsLVF0N2I2QmpQNWVpbXNjTWs4NVVrSVdoc0hLRXB1SUFWMkx0ZGNPeDlRMHY5c21Ud080SVJodzQ0Z1E3RnBVbHQxYlF6eDhSaXAtRnpmMUZpS3RGTWtOZkdlbW9KYVVvT1ZlU0RnYXlKN1JmNE9qMw?oc=5",
+   "primary_category": "MACRO_DATA_RELEASE",
+   "categories": [
+    "MACRO_DATA_RELEASE",
+    "MACRO_POLICY"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-17T03:30:31Z",
+   "last_updated_at_utc": "2026-12-17T02:16:57Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_macro_fed"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:d90e464001da9ee2327e99de161990e27e9e7527962257ec3a7d37e89e7c9006"
+   ]
+  },
+  {
+   "event_id": "event:14d16bb147c7e161",
+   "cluster_id": null,
+   "headline": "Southern California Wages — 2 in 3 Workers Fall Behind Inflation - The Korea Daily",
+   "primary_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuaHJNTTlQUzVOVmo4WVllcWRvZ2d5TDFGRGp4MkxIY3VNVmIwWU5zR2pvNm5YMEUwdGVxbE4xNTBFVFNVblBnR01nck1WcU9nSGE1VDB3ejg0X2loaXctUWJsdEQ5cnNMa1Nsa0ZUWQ?oc=5",
+   "primary_category": "MACRO_DATA_RELEASE",
+   "categories": [
+    "MACRO_DATA_RELEASE"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-17T03:30:31Z",
+   "last_updated_at_utc": "2026-12-17T02:16:15Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_macro_fed"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:2bff6deb1ea36d8825637effe0fd251ebd3a0ef8f7460042c8a3d83692e50b9a"
+   ]
+  },
+  {
+   "event_id": "event:54357c9da7b21830",
+   "cluster_id": null,
+   "headline": "Inflation drives up costs of holiday meal favorites - FOX One",
+   "primary_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSGdpN0RRQ2RGb0liSkkzZm14RVkxZ2VRcy1NVFNHYndzRFhOWlRwYTBWTkdZM3VRT3ZycXB5eVBzYW03NnZ6M0c0WWZoNUk2bEFoR29FQ3VXeHlDLURyMDBQNVQtanBuSUpNSkV2U1dLZW4wTEpzT3FfNlJIRE83UkJScjlpeWVXQjMzTGxjcGNZNnBxVmNhMXBzWGdBSzJ0VkdxVENn?oc=5",
+   "primary_category": "MACRO_DATA_RELEASE",
+   "categories": [
+    "MACRO_DATA_RELEASE"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-17T03:30:31Z",
+   "last_updated_at_utc": "2026-12-17T02:13:40Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_macro_fed"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:1ab646ca89ad428391554e7402f48a3c4730e1a0f9e70333562d19b8c38e6375"
+   ]
+  },
+  {
+   "event_id": "event:867231c42c76d1a0",
+   "cluster_id": "cluster:f9290bfc9b4d4d47",
+   "headline": "A Bitcoin Wallet From 2011 Just Moved 1,000 BTC. How Much Has Its Value Changed? - The Globe and Mail",
+   "primary_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMVN6ZWR2bGpzMmw2SEE5WmhlM1VDeEVoQnZNdC1ETXd3ZWtxa3dSQk9maWJST0t2c1NDMzZiNTdLU1BDNDNzOU93eE1RZUgybEZnRko2MndSa0NhankwS3RrbDJoS1Z5WWExMFR4b3NpZHRoR01JVDlHc1pIRmZmSlJkOUl6eWQwSklEYWt5MEx1QnJhdmFvYy1TQUYyTXNOQkx5djJjOEpIeEJobmFzaXBHOUpnZWFfaXpqZUk3ZU5kTUhBRFMtTmRLRWtDOFd1bV9IQWRORW5xR1pXRU1ITDZnaFQ1aW8yTXFvS3ZGbHdCUkxp?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-17T03:30:31Z",
+   "last_updated_at_utc": "2026-12-17T02:07:06Z",
+   "item_count": 3,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_breaking"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:066aabf6b5ec62f5db854cd08cc029b2def8fec6d26c9f08124b46067641bff6",
+    "sha256:71133fe1c0bc3ae966ae6ddbb62a7d0757cfdcb3818e02ff1e57b8f87198cd60",
+    "sha256:0837b90bf52d9faeb6127bd3db46d6152b3eb7ffff0e67520e8a410ed7736a93"
+   ]
+  },
+  {
+   "event_id": "event:bc56013ace1a50ce",
+   "cluster_id": null,
+   "headline": "Bitcoin, Dogecoin Inch Up, While Ethereum, XRP Slip: Whales Loading Up on BTC Again, Says Popular Analyst - Benzinga",
+   "primary_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaDZGN3E2dmVUNXJ6NFJhOHF3SGszeVlwMGNVSmVOYUdwU3J1TjU3LWt4bnktbk9vc1V6SUsxeHcyNklIbTZKdXkyQThjZWxpWTBHSGVxWDlLWkpqWDVTTmpuYm9OemYySThsSGRlTzBDSEpHY3kwdGtHdlNVdVlpY0hSZGpkY2hmZ01JWjg1bnR6RG9CVUt2X1AtS2FTRkM1TFZnVFJxOERxODlO?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET",
+    "CRYPTO_INDUSTRY"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-17T03:30:31Z",
+   "last_updated_at_utc": "2026-12-17T02:00:13Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_breaking"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:ed0ca72783e259bf831b9189582c392badb6232b02eb9e87f889691489f57483"
+   ]
+  },
+  {
+   "event_id": "event:75bf433d9020da44",
+   "cluster_id": null,
+   "headline": "SEC Again Rejects Bitcoin ETF Proposed By Winklevoss Twins - Legal 500",
+   "primary_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdDh3UWlIbjE3WlZhTnV4UmV6OGRZT0txalNHSmRmNVpUQm1FczJNMGtoNWtsay1tMS1DS0pReGxvSTViUWFQa3lnbW9xa0xvRG51cTY5YnJQU051MV9mVG9kY1JacnJhVzRlUExvVW8tUm1WZERvRi1hOHdNWHhMQ3ZxaUNlcWFTOEVkUGpZNmFFR2JadkhJcGY3R0VZN0RJb0J5b2M3amxhdWlYYVRsanNJOFBYWkxrc1pseHhB?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET",
+    "ETF_INSTITUTIONAL",
+    "REGULATION_LEGAL"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-17T16:52:52Z",
+   "last_updated_at_utc": "2026-12-17T01:41:41Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_etf_institutional"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:4cb05470fd0363cab87b4a60a7cffacd57b2b0b67cb6d9feee71cdb90288a632"
+   ]
+  },
+  {
+   "event_id": "event:a688084523b66083",
+   "cluster_id": null,
+   "headline": "The Brewing Turf War In Crypto Regulation (CoinDesk TV) (Video) - Legal 500",
+   "primary_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQR3BsUDJ6TjlhVk1ZbFgxMmlpRUdLdFpCYlE0TkVzTWxhYlZ6cFdUN0RzYTFvTnAta0hzbjR5WG1rRVZvOHZ5NUcybjM1NTJ0VEdqdGxEc0ZQNWtDZnU2SW43LTlDR3FxSWxodFNIMlhZWll1Z2taVTRJNHhwY3UzY2s4MHRxV2RmWE9VQU05MUc4VUhCbXlwS3Z3T2owNjI1LUVYcFZDSWhNYlk1UGxCeGdlbjJjcExYWWV1aUxUdTh3cGZMSldFa3N6dw?oc=5",
+   "primary_category": "CRYPTO_INDUSTRY",
+   "categories": [
+    "CRYPTO_INDUSTRY",
+    "GEOPOLITICAL_SYSTEMIC",
+    "REGULATION_LEGAL"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-17T21:06:51Z",
+   "last_updated_at_utc": "2026-12-17T01:40:04Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_crypto_regulation"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:d788ea08c7f804b64844e131050729c278b3aa05cc9d138e00320d8346de345f"
+   ]
+  },
+  {
+   "event_id": "event:243f9a98cc75607b",
+   "cluster_id": null,
+   "headline": "SEC Staff Carves Out A Path: Crypto Interface Providers May Not Be Broker-Dealers - Legal 500",
+   "primary_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMDFicXNDeVRBUVhIQU51Qml0WDhIMUVzOS1KY21zMjZKc2FZUUJWVWMwbXU4UjlMNEVWQVVmSU5rQU1mSHo2WVgzMHZYNWZPcDRIUkR1MnhQRzZRUHEzRXNlZ0d1eW9Fem1STV9EZE5oOXFOMDhfekZBS2owN0pIaEFUT0RnYVJTaGhnR0VCSmNPanRoOVVNeHlqVE41RHY4WnNXU1VGVUcyci0xXzVrQmlCUFZBNXlMQmFPRy1RY1ZReGd4YXRubXUxSnM2TjdwMVo0cjJsMzNQbVE?oc=5",
+   "primary_category": "CRYPTO_INDUSTRY",
+   "categories": [
+    "CRYPTO_INDUSTRY",
+    "REGULATION_LEGAL"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-17T21:06:51Z",
+   "last_updated_at_utc": "2026-12-17T01:39:18Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_crypto_regulation"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:f1cde6188b57b4db3c092f6242064dcbea30b6b0748323e59c62a604df768293"
+   ]
+  },
+  {
+   "event_id": "event:fa8b5018d8569705",
+   "cluster_id": null,
+   "headline": "SEC staff says certain DeFi lending activities don’t require registration - Cryptonews.net",
+   "primary_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oNWZFbG15dlFhV0p0T3pKaHVlUF9PWEU4dXJ0OEVZclZpMnZTZGE1MFg2NFc2aEtva3NsWTAtenZyaTJNc1pxUjR2a1BwbU0weG1GTg?oc=5",
+   "primary_category": "CRYPTO_INDUSTRY",
+   "categories": [
+    "CRYPTO_INDUSTRY",
+    "REGULATION_LEGAL"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-17T03:30:31Z",
+   "last_updated_at_utc": "2026-12-17T01:32:39Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_crypto_regulation"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:f19a37640f81e85fbb87e00df87e38c9d6e3c2a51187c8f1715e44fc1deded1b"
+   ]
+  },
+  {
+   "event_id": "event:5cd2d8c8d432c220",
+   "cluster_id": null,
+   "headline": "CFTC's Selig Defends Prediction Markets as 24 States Sue - CoinMarketCap",
+   "primary_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTUlkNDA1aktWTG5IZjFqR2dfMUtVWUUtM2plNGVrT3JrcVVuRVpLVjNqNnJjQlRaaHExMmpFZTRSQWdlMHBHeDZFbkpIVTBVZGlJRUhVRF9MMVJXa3U5T1gySTUxVjhzLUkyWHpOb3dyMFQtVGVFelBPN0xRYjZ6SHdHWXpsd3ZvMHJ1VzJLcVZ2WVZxTS1iVVNfdUhUQQ?oc=5",
+   "primary_category": "REGULATION_LEGAL",
+   "categories": [
+    "REGULATION_LEGAL"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-17T10:26:51Z",
+   "last_updated_at_utc": "2026-12-17T01:30:00Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_crypto_regulation"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:e37329a87fe96a64f5926dc6a69b97ee2959e42c1d4947e3fd8f815c88541145"
+   ]
+  },
+  {
+   "event_id": "event:ce1ec5e6fd47e771",
+   "cluster_id": null,
+   "headline": "Crypto Legislation Facing Long Odds In Lame-Duck Congress - Legal 500",
+   "primary_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWlJwaVdTbGxFdTI1MnIxYTFTVW1sLUg5S2N1VHQ2QjRRbXNRSmZTdUxFaV85aDFPemtEeVpySWc4WC1McTAwbV9CTERNVzEtN3hUWEZYUkwwY2szNngxbjFlb1BsUjNvMUNTcXp4aG8xMDlFWGdsTWthN1dlSURWT3RVRU9NNm1Qd2dZQlh3ZHNqMFFyRk5PLTRjVjZoZmxBUndFdWZuQW4tQV8zVW40SEVrTVgyWnBPUzg3Mg?oc=5",
+   "primary_category": "CRYPTO_INDUSTRY",
+   "categories": [
+    "CRYPTO_INDUSTRY",
+    "REGULATION_LEGAL"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-17T10:26:51Z",
+   "last_updated_at_utc": "2026-12-17T00:58:23Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_crypto_regulation"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:23e4cc3f3bbd06d41f475bb390d0795f4f51b670c2a809c01497d7bcbeebf953"
+   ]
+  },
+  {
+   "event_id": "event:7fa8b6dc27d4020d",
+   "cluster_id": "cluster:a39cac7b34f46306",
+   "headline": "Michael Saylor Calls Bitcoin a Bargain. Is BTC A Buy Right Now? - Yahoo Finance",
+   "primary_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaGRjZ3lHcFpEWDl2OGhfQlZMblBlcjFhM0VjaGpCdFlJRVU0TXZoOTFQalBrT05HWV9jbjl0b3lKd3R0czNJV2tvUEhQdFdaOVVQRGJPbFdOUEtKMEhhQmloNVlrTXZWbWVUaDJ5c1NGS3d3cE40cVJjSW9VUzZ2V25WcEotS3dvdGhIZ3B2bFBBeUN3Qkt6U2phOE16Zm9aVHpB?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-17T03:30:31Z",
+   "last_updated_at_utc": "2026-12-17T00:23:00Z",
+   "item_count": 2,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_breaking"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:2ff9fc0a05ed311ade95f64c7e8dfe8c033eff302bbaf0cf1aed1adf8f2b9060",
+    "sha256:ddcc4149084da2145f89a79b80b3a06d504daeee15d686d8111c34f2a57c8a72"
+   ]
+  },
+  {
    "event_id": "event:c70765f9413a03e4",
    "cluster_id": null,
    "headline": "We want enough bad news to tame inflation, but not enough to derail the economy, says Jim Cramer - CNBC",
@@ -55350,6 +56610,35 @@
    ]
   },
   {
+   "event_id": "event:fa6ba962613731cf",
+   "cluster_id": null,
+   "headline": "OCC Accepting Applications and Waiver Requests for Payment Stablecoin Issuers - Office of the Comptroller of the Currency (OCC) (.gov)",
+   "primary_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fZnNJWWkxX2p0QnFiUDc1MFJDUGdvZGpyN0dBclNLc2RBQ0o1NllZV3lHbWdqY3luV1BmTmZiZ3lrUVdXR2dlb0lSeUZTUFMtZC1jT0I4YzliZFI2MVdUQzRrbjJuYnNBUm5lVFZ0QklRSG5sajlmd3dRZ2lyZEk?oc=5",
+   "primary_category": "STABLECOIN_LIQUIDITY",
+   "categories": [
+    "STABLECOIN_LIQUIDITY"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-14T18:48:53Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_stablecoin_liquidity"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:cae4593c3917d44b76acc512db3429de0086178d990afe42669ad23139ffb6f3"
+   ]
+  },
+  {
    "event_id": "event:b142b40c05118775",
    "cluster_id": null,
    "headline": "Kevin McCallister's 'Home Alone' grocery run now costs $65.21, 31% more than inflation explains - Fortune",
@@ -66453,6 +67742,36 @@
    ]
   },
   {
+   "event_id": "event:6b6577fd3cc6f907",
+   "cluster_id": null,
+   "headline": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say - Decrypt",
+   "primary_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOW9PZmRXaEF3ejJjcUR6djNMUHhlSFljcFlWX0o3ektBOUJwOVR0OE1uYl8zeEZnUDBYZU5VUllwTXlObzZKRnZVVENRbFJaMDNLaWxZUE5pZERFVUFuZDg0V2N2ZnJ1UURzZWNqcjFnaGwzNWN3ckN2alczdGNEbl9SNUF3ekpSQlBwRXhZdjUxQ0RvRWdiZQ?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET",
+    "ETF_INSTITUTIONAL"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-12-02T08:00:00Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_etf_institutional"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:39eb12a85235f9c035fdedb73f31a938bde2acee69f690ab1bb6bf73f430a8ff"
+   ]
+  },
+  {
    "event_id": "event:14216c75f3e8b725",
    "cluster_id": null,
    "headline": "Shariah Bitcoin ETF Lists on Bursa Malaysia in World First - FinanceX Magazine",
@@ -68420,6 +69739,35 @@
    ]
   },
   {
+   "event_id": "event:9fbdcec35167b960",
+   "cluster_id": null,
+   "headline": "Stablecoin Issuer Circle Cuts 5% Jobs - The Information",
+   "primary_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNHR2R1M2OVZMUlFkT3FzOVQwVW1TQTNhOVFzb0dreDBrdDhnaXRxVmJ0UHlNZ1ZCRkI0Z1FUOTBaaUJGOEpLdkp6ZUVHa1ZoQl9xbTUwbDk5VDJVS19mTF9IeTE3ZmZQUDA3dEE2TEJzTHBlZ19TVTVuM1NrcE80bkJkYw?oc=5",
+   "primary_category": "STABLECOIN_LIQUIDITY",
+   "categories": [
+    "STABLECOIN_LIQUIDITY"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-19T05:28:45Z",
+   "last_updated_at_utc": "2026-11-04T08:00:00Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_stablecoin_liquidity"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:cb6753ff47bedd8ff73abc5a7f3dbe637fb94fccc1723b211fdb48a477f9e205"
+   ]
+  },
+  {
    "event_id": "event:b6f7dae5c1eba3d2",
    "cluster_id": null,
    "headline": "What the 2026 Midterms Mean for Crypto, Banks and Stablecoin Regulation - PYMNTS.com",
@@ -69849,6 +71197,122 @@
    ],
    "item_ids": [
     "sha256:b18520658a3a5c3f16bddd0f3ea5230910653a67d89fa39a5d5fc62ab00a41e7"
+   ]
+  },
+  {
+   "event_id": "event:54026ecb217ea3f3",
+   "cluster_id": null,
+   "headline": "Can XRP Benefit From Franklin Templeton's New Tokenized Fund? - CryptoRank",
+   "primary_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN3ZZYnY2aGZleGE2MkllTkJ1OXRlY2xWTno3LUljXzFIY0Q0YzRJQ1djSTdoYUlaTTBsN1U0VjdSaVJaMnZmaWVIYjNUZlF3X3J6UG1BUlUwV0dYYWoxQU1ESl9MU0dkdks2YjRLNDZEMk9ra1hMOFZ2MEN1R3hndmlJRExTWWxuZFZxVzJwOFc1WVFvX2pqa1Vmc1J0Q00?oc=5",
+   "primary_category": "GENERAL_UNCLASSIFIED",
+   "categories": [
+    "GENERAL_UNCLASSIFIED"
+   ],
+   "urgency": "P3_INFO",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p3_info"
+   ],
+   "first_seen_at_utc": "2026-12-17T10:26:51Z",
+   "last_updated_at_utc": "2026-12-17T05:18:48Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_stablecoin_liquidity"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:9786316ead61f8489be9174f2c93620eb9189fd2c136e74da7f8482342450732"
+   ]
+  },
+  {
+   "event_id": "event:3fd6f73e65d78a82",
+   "cluster_id": null,
+   "headline": "Dollar holds near 21-month high as focus turns to ECB, BoE meetings - CNBC",
+   "primary_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUWhLNHJQMFpiTnJkS1ZScWFZSW9yeU1YNmYtZ3dZQk1Sb01SN1UtLWdma1ZCbTBKR3oyTC11RlZqbjlUQm9Ic1BGTFR6N1ZyUmtDNm85NWQtVEc3dk1XdjJPMEdqUmx5YWVNY1lXcXY2c1hJdEpiQUNVMkx6SDk2T2J30gGHAUFVX3lxTE80OWgzX3pJd2FTOG93bXNobDh1VFlEZU4yZjl2Q1M5UkxEc2djeGJnZDQxdmMyamRWYzBMbHhXNHpoeWN5SnZqVWZVdVptbnFTdDYxMkV5NTMxdE1xak5ZTDk3WnJYb3lqX0xXaThtNUwyeVhyVkYxQWdOUG5tb013M0JkMXhZVQ?oc=5",
+   "primary_category": "GENERAL_UNCLASSIFIED",
+   "categories": [
+    "GENERAL_UNCLASSIFIED"
+   ],
+   "urgency": "P3_INFO",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p3_info"
+   ],
+   "first_seen_at_utc": "2026-12-17T03:30:31Z",
+   "last_updated_at_utc": "2026-12-17T02:37:00Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_macro_fed"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:03e8af986fc489b8ce0356159a8ba01f7e9573add99f10b8517cc765aa198855"
+   ]
+  },
+  {
+   "event_id": "event:7460b2dadcbc0055",
+   "cluster_id": null,
+   "headline": "Ukraine sells seized crypto for $7.7 million - grafa.com",
+   "primary_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMzhvSm5ZRkpBNW9fTjFjQXZaeTVUanlUUVNCTEZmNWVXMnRLU256SnRIZ1VWTWtFc0wtdHdXS3BERk1QSHB4dVhiOGNqaEg1TXVkSC1hQnhsa01Dcm5FNV96Y3VKekNrY0V5czVScVJmZkx1aXNkNE00Xzhkd1pqeUR3?oc=5",
+   "primary_category": "CRYPTO_INDUSTRY",
+   "categories": [
+    "CRYPTO_INDUSTRY"
+   ],
+   "urgency": "P3_INFO",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p3_info"
+   ],
+   "first_seen_at_utc": "2026-12-17T10:26:51Z",
+   "last_updated_at_utc": "2026-12-17T01:25:57Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_crypto_regulation"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:9b0796ea203711c8abeb5fdc03a8017d8e431f0d8d08df05a43b262177183067"
+   ]
+  },
+  {
+   "event_id": "event:ecdc82229fbcbe05",
+   "cluster_id": null,
+   "headline": "Bank of England set to raise rates even as slowdown signs gather - WTVB",
+   "primary_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNGNLWGwtdFVfTEd0d2ZCeVhOazVHdVJ4VWlaT1RLZk5oWUJuWTI4aGpZSnc4NHh2ajhLRU0xOWR1TVpLOWJjWVNSRjk3RVVBZGJ2SVJqd2w2Rk9TWFZuZHhVaTZGeEJhOFZFMlludTR1REsyaFFVeS1kZ0FCOS00anAwWEljc1Noc2lndVlGVkczYmN0MHR2N19hMA?oc=5",
+   "primary_category": "GENERAL_UNCLASSIFIED",
+   "categories": [
+    "GENERAL_UNCLASSIFIED"
+   ],
+   "urgency": "P3_INFO",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p3_info"
+   ],
+   "first_seen_at_utc": "2026-12-17T03:30:31Z",
+   "last_updated_at_utc": "2026-12-17T00:24:44Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_macro_fed"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:eef772bca7633355447fa86940e8bfad51b095488e216e66ab0ed78d8cbce827"
    ]
   },
   {
