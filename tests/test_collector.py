@@ -201,3 +201,17 @@ def test_corrupt_archive_stops_the_run_instead_of_being_overwritten(project):
     with pytest.raises(state_store.StateError):
         run(cfg, FakeNet(default_routes()))
     assert cfg.archive_path.read_text(encoding="utf-8") == "{ not json"
+
+
+def test_commentary_style_tagging_is_non_destructive_and_respects_overrides():
+    from btc_news_radar.categorise import Categoriser
+    cf = {
+        "drop_terms": ["could", "may", "warns", "price prediction", "ahead of"],
+        "decision_maker_overrides": ["powell", "fed chair"],
+    }
+    cat = Categoriser({}, commentary_filter=cf)
+    assert cat.classify_headline_style("Bitcoin Price Prediction: Could BTC Fall?") == (True, ["could", "price prediction"])
+    assert cat.classify_headline_style("Powell warns inflation may stay elevated") == (False, ["may", "warns"])
+    assert cat.classify_headline_style("CPI report in May 2027 comes in line") == (False, [])
+    assert cat.classify_headline_style("Federal Reserve releases FOMC statement") == (False, [])
+    assert cat.classify_headline_style(None) == (False, [])

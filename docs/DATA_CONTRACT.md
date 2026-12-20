@@ -33,6 +33,7 @@ provenance travels with every item.
 | `fetched_at_utc` | When it was fetched in the run that first saw it |
 | `feed_categories` | Tags supplied by the feed |
 | `category_candidates`, `matched_keywords`, `category_origin` | Keyword **heuristics** (`"rule_based_heuristic"`). Not analysis, not a signal. `GENERAL_UNCLASSIFIED` if nothing matched. |
+| `is_commentary_like`, `matched_commentary_terms` | Optional non-destructive keyword hint for speculation/opinion phrases in the headline (e.g. `could`, `price prediction`, `ahead of`), unless a decision-maker override term (e.g. `Powell`, `Fed Chair`, `Lagarde`) also appears. Items are **never** deleted or hidden; the dashboard lets you filter them. |
 | `related_cluster_id` | Conservative headline-similarity group id or `null`. Items in one cluster are *not* independent confirmations (they may be syndicated). Nothing is merged or deleted. |
 | `is_backfill`, `first_run_baseline` | `true` for items loaded in a source's first-run baseline (up to 20 newest). Treat them as background, not as new developments. |
 | `verification_status` | always `NOT_VERIFIED_BY_COLLECTOR` |

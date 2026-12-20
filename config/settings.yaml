@@ -52,3 +52,36 @@ categories:
   WHALE_TREASURY_FLOWS: ["mt gox", "mt. gox", "doj bitcoin", "seized bitcoin", "government transfer", "sovereign selling", "miner capitulation", "treasury selling", "whale transfer", "large transfer", "dormant wallet", "satoshi-era"]
   GEOPOLITICAL_SYSTEMIC: ["war", "sanction", "sanctions", "geopolitical", "banking crisis", "bank run", "bank failure", "sovereign debt", "debt ceiling", "tariff", "tariffs", "conflict", "financial crisis", "contagion", "recession"]
   CRYPTO_INDUSTRY: ["crypto", "cryptocurrency", "blockchain", "ethereum", "solana", "defi", "token", "tokens", "altcoin", "web3", "nft", "layer 2"]
+
+# Non-destructive headline-style hints (never deletes or hides items, never issues trading verdicts).
+# Items matching a speculation/opinion phrase in the title are flagged `is_commentary_like: true`
+# unless a decision-maker override phrase also appears in the title.
+commentary_filter:
+  drop_terms:
+    - "could"
+    - "might"
+    - "may"
+    - "warns"
+    - "fears"
+    - "predicts"
+    - "analyst says"
+    - "strategist"
+    - "preview"
+    - "what to watch"
+    - "ahead of"
+    - "poll shows"
+    - "survey"
+    - "why bitcoin"
+    - "price prediction"
+    - "opinion"
+    - "op-ed"
+  decision_maker_overrides:
+    - "fed chair"
+    - "powell"
+    - "treasury secretary"
+    - "boj governor"
+    - "ueda"
+    - "ecb president"
+    - "lagarde"
+    - "us president"
+    - "white house statement"

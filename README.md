@@ -105,6 +105,9 @@ GitHub → **Actions** → **Refresh and deploy** → **Run workflow** → **Run
 
 Additional neutral topic categories (`PROTOCOL_QUANTUM_SECURITY`, `WHALE_TREASURY_FLOWS`) and 8 official/status/discovery feeds (Bitcoin Core releases, Bitcoin Optech, NIST, CISA, Coinbase Status, Kraken Status, plus Google News protocol/quantum and treasury streams) are included. The V1.1 urgency-triage labels (`P0_CRITICAL`–`P3_INFO`) and event-lifecycle state were removed to stay within the V1 collection-only boundary.
 
+* **Workflow push-conflict fix:** delayed scheduled runs now check out the latest `main` commit instead of a stale queued SHA, and abort a failed rebase cleanly (never force-pushing).
+* **Commentary-like headline tagging:** optional non-destructive keyword hint (`is_commentary_like`, `matched_commentary_terms`) flags speculation/opinion phrasing in headlines unless a decision-maker override term appears. Nothing is deleted; use the **Headline style** filter on the dashboard to hide or inspect them.
+
 Every document carries `"schema_version": "1.0"`. Field definitions: [docs/DATA_CONTRACT.md](docs/DATA_CONTRACT.md);
 machine-checkable schema: [docs/schemas/btc_news_radar_v1.schema.json](docs/schemas/btc_news_radar_v1.schema.json).
 A consumer must not treat category hints as verified facts, nor syndicated copies as independent confirmation.

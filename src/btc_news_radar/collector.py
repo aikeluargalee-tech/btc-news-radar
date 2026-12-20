@@ -100,7 +100,7 @@ def run_once(config: Config, now: datetime | None = None, client: HttpClient | N
                 results[src.id] = (FetchResult("FAILED_NETWORK", error_code="UNEXPECTED_ERROR",
                                                error_message=f"Unexpected {type(exc).__name__}"), None)
 
-    categoriser = Categoriser(s.categories)
+    categoriser = Categoriser(s.categories, s.get("commentary_filter"))
     retention_cutoff = now - timedelta(days=int(s.get("retention", "archive_days")))
     baseline_n = int(s.get("collection", "baseline_items_per_source"))
     max_entries = int(s.get("collection", "max_items_per_fetch"))
@@ -181,6 +181,7 @@ def run_once(config: Config, now: datetime | None = None, client: HttpClient | N
                 totals["too_old"] += 1  # older than the retention window: remembered, not archived
                 continue
             item["category_candidates"], item["matched_keywords"] = categoriser.categorise(item["title"], item["summary"])
+            item["is_commentary_like"], item["matched_commentary_terms"] = categoriser.classify_headline_style(item["title"])
             new_items.append(item)
             rec.new_items += 1
             if first_run_for_source:

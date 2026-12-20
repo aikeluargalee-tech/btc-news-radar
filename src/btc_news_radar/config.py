@@ -139,6 +139,13 @@ def validate_settings(raw: dict) -> None:
                  f"settings.yaml: unknown category '{name}'")
         _require(isinstance(phrases, list) and all(isinstance(p, str) and p.strip() for p in phrases),
                  f"settings.yaml: categories.{name} must be a list of non-empty strings")
+    cf = raw.get("commentary_filter")
+    if cf is not None:
+        _require(isinstance(cf, dict), "settings.yaml: commentary_filter must be a mapping")
+        for key in ("drop_terms", "decision_maker_overrides"):
+            vals = cf.get(key, [])
+            _require(isinstance(vals, list) and all(isinstance(p, str) and p.strip() for p in vals),
+                     f"settings.yaml: commentary_filter.{key} must be a list of non-empty strings")
 
 
 def validate_sources(raw: dict) -> list[Source]:

@@ -47,6 +47,15 @@ assert.deepStrictEqual(f({ query: 'bitcoin hack' }), []);                       
 assert.deepStrictEqual(f({ query: 'hack', tier: 'T3', window: '24h' }), ['Exchange hack reported']); // combined
 assert.deepStrictEqual(app.applyFilters(items, app.defaultFilters(), NOW).length, 4); // reset
 
+// Commentary-like filter (non-destructive).
+const styled = [
+  item({ title: 'Fed announces rate decision', is_commentary_like: false }),
+  item({ title: 'Bitcoin price prediction: could BTC fall?', is_commentary_like: true, matched_commentary_terms: ['could', 'price prediction'] })
+];
+assert.deepStrictEqual(app.applyFilters(styled, { style: 'all' }, NOW).length, 2);
+assert.deepStrictEqual(app.applyFilters(styled, { style: 'hide_commentary' }, NOW).map((i) => i.title), ['Fed announces rate decision']);
+assert.deepStrictEqual(app.applyFilters(styled, { style: 'only_commentary' }, NOW).map((i) => i.title), ['Bitcoin price prediction: could BTC fall?']);
+
 // Freshness thresholds (30 / 60 minutes); never "LIVE".
 const mk = (mins, overall) => ({ overall_status: overall || 'HEALTHY',
   last_successful_cycle_at_utc: new Date(NOW - mins * 60000).toISOString(),

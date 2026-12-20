@@ -35,7 +35,11 @@ jobs:
       artifact_ready: ${{ steps.ready.outputs.value }}
     steps:
       # actions/checkout v7.0.1
+      # Always check out the live tip of the default branch (not a stale queued SHA)
+      # so delayed scheduled runs start from the newest committed data/ state.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ github.ref_name }}
 
       # actions/setup-python v7.1.0
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
@@ -81,8 +85,8 @@ jobs:
           else
             git add data
             git commit -m "chore(data): update collected news state"
-            # No force-push. One safe rebase-and-retry if the remote moved.
-            git push || { git pull --rebase origin "$GITHUB_REF_NAME" && git push; }
+            # No force-push. One safe rebase-and-retry if the remote moved; abort cleanly on conflict.
+            git push || { git pull --rebase origin "$GITHUB_REF_NAME" && git push || { git rebase --abort 2>/dev/null || true; exit 1; }; }
           fi
 
       - name: Build site data
