@@ -94,10 +94,6 @@ class Config:
         return self.root / "data" / "state" / "source_validators.json"
 
     @property
-    def events_state_path(self) -> Path:
-        return self.root / "data" / "state" / "event_lifecycle.json"
-
-    @property
     def site_data_dir(self) -> Path:
         return self.root / "site" / "data"
 

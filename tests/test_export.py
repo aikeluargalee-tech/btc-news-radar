@@ -10,8 +10,7 @@ from test_collector import RSS, T0, run
 
 SCHEMA = json.loads((REPO_ROOT / "docs" / "schemas" / "btc_news_radar_v1.schema.json").read_text(encoding="utf-8"))
 DOC_FOR = {"latest_news.json": "latest_news", "news_archive.json": "news_archive",
-           "collector_status.json": "collector_status", "source_health.json": "source_health",
-           "news_events.json": "news_events"}
+           "collector_status.json": "collector_status", "source_health.json": "source_health"}
 
 
 def validate(doc, name):

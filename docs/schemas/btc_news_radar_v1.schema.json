@@ -96,49 +96,6 @@
           }
         }}
       }
-    },
-    "event": {
-      "type": "object",
-      "additionalProperties": false,
-      "required": [
-        "event_id", "cluster_id", "headline", "primary_url", "primary_category",
-        "categories", "urgency", "credibility_class", "lifecycle_state",
-        "triage_reasons", "first_seen_at_utc", "last_updated_at_utc",
-        "item_count", "independent_source_count", "source_ids", "source_tiers", "item_ids"
-      ],
-      "properties": {
-        "event_id": {"type": "string", "pattern": "^event:[0-9a-f]{16}$"},
-        "cluster_id": {"type": ["string", "null"]},
-        "headline": {"type": "string"},
-        "primary_url": {"type": ["string", "null"]},
-        "primary_category": {"$ref": "#/$defs/category"},
-        "categories": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/category"}},
-        "urgency": {"enum": ["P0_CRITICAL", "P1_HIGH", "P2_MONITOR", "P3_INFO"]},
-        "credibility_class": {"enum": ["T1_OFFICIAL", "T2_ESTABLISHED", "T3_DISCOVERY_UNCORROBORATED"]},
-        "lifecycle_state": {"enum": ["DETECTED", "TRACKING", "CORROBORATED", "RESOLVED_QUIET"]},
-        "triage_reasons": {"type": "array", "items": {"type": "string"}},
-        "first_seen_at_utc": {"$ref": "#/$defs/utc_ts"},
-        "last_updated_at_utc": {"$ref": "#/$defs/utc_ts"},
-        "item_count": {"type": "integer", "minimum": 1},
-        "independent_source_count": {"type": "integer", "minimum": 1},
-        "source_ids": {"type": "array", "minItems": 1, "items": {"type": "string"}},
-        "source_tiers": {"type": "array", "minItems": 1, "items": {"enum": ["T1", "T2", "T3"]}},
-        "item_ids": {"type": "array", "minItems": 1, "items": {"type": "string"}}
-      }
-    },
-    "news_events": {
-      "type": "object",
-      "required": ["schema_version", "generated_at_utc", "collector_status", "event_count", "active_count", "by_urgency", "by_credibility", "events"],
-      "properties": {
-        "schema_version": {"const": "1.0"},
-        "generated_at_utc": {"$ref": "#/$defs/utc_ts"},
-        "collector_status": {"enum": ["HEALTHY", "DEGRADED", "FAILED"]},
-        "event_count": {"type": "integer", "minimum": 0},
-        "active_count": {"type": "integer", "minimum": 0},
-        "by_urgency": {"type": "object"},
-        "by_credibility": {"type": "object"},
-        "events": {"type": "array", "items": {"$ref": "#/$defs/event"}}
-      }
     }
   }
 }

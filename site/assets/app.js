@@ -14,7 +14,8 @@
     BTC_MARKET: 'BTC market', ETF_INSTITUTIONAL: 'ETF / institutional', MACRO_POLICY: 'Macro policy',
     MACRO_DATA_RELEASE: 'Macro data release', REGULATION_LEGAL: 'Regulation / legal',
     EXCHANGE_COUNTERPARTY: 'Exchange / counterparty', STABLECOIN_LIQUIDITY: 'Stablecoin / liquidity',
-    CUSTODY_CYBERSECURITY: 'Custody / cybersecurity', GEOPOLITICAL_SYSTEMIC: 'Geopolitical / systemic',
+    CUSTODY_CYBERSECURITY: 'Custody / cybersecurity', PROTOCOL_QUANTUM_SECURITY: 'Protocol / quantum security',
+    WHALE_TREASURY_FLOWS: 'Whale / treasury flows', GEOPOLITICAL_SYSTEMIC: 'Geopolitical / systemic',
     CRYPTO_INDUSTRY: 'Crypto industry', GENERAL_UNCLASSIFIED: 'Unclassified'
   };
   var TIER_LABELS = { T1: 'T1 official', T2: 'T2 publisher', T3: 'T3 discovery' };

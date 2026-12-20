@@ -90,7 +90,7 @@ jobs:
 
       - name: Check site contents
         run: |
-          for f in index.html assets/app.js assets/app.css data/latest_news.json data/news_archive.json data/collector_status.json data/source_health.json data/news_events.json; do
+          for f in index.html assets/app.js assets/app.css data/latest_news.json data/news_archive.json data/collector_status.json data/source_health.json; do
             test -s "site/$f" || { echo "::error::site/$f is missing"; exit 1; }
           done
 

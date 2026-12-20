@@ -12,7 +12,6 @@ from btc_news_radar import state_store
 from btc_news_radar.categorise import Categoriser
 from btc_news_radar.config import Config, Source
 from btc_news_radar.deduplicate import assign_clusters, is_duplicate, prune_seen, register_keys
-from btc_news_radar.events import build_and_update_events
 from btc_news_radar.feed_parser import ParsedFeed, parse_feed
 from btc_news_radar.health import SUCCESS_STATES, SourceRecord, state_from_parse_error, summarise
 from btc_news_radar.http_client import FetchResult, HttpClient, build_user_agent
@@ -81,7 +80,6 @@ def run_once(config: Config, now: datetime | None = None, client: HttpClient | N
     seen: dict[str, str] = dict(state["seen"])
     baselined: set[str] = set(state["baselined_sources"])
     validators = state_store.load_validators(config.validators_path)
-    old_events = state_store.load_events(config.events_state_path)
     prev_health = _load_previous_health(config.site_data_dir)
     prev_status = load_previous_status(config.site_data_dir)
 
@@ -198,7 +196,6 @@ def run_once(config: Config, now: datetime | None = None, client: HttpClient | N
               if (parse_iso_z(sort_time(i)) or now) >= retention_cutoff]
     merged = merged[: int(s.get("retention", "archive_max_items"))]
     seen = prune_seen(seen, now, int(s.get("retention", "seen_id_days")), int(s.get("retention", "seen_id_max")))
-    events = build_and_update_events(merged, old_events, now)
 
     # 9. Persist. Files are written only when content changed, so unchanged cycles cause no Git diff.
     persisted_changed = False
@@ -210,9 +207,6 @@ def run_once(config: Config, now: datetime | None = None, client: HttpClient | N
     if (seen != old_state["seen"] or sorted(baselined) != sorted(old_state["baselined_sources"])
             or not config.state_path.exists()):
         state_store.save_state(config.state_path, seen, sorted(baselined))
-        persisted_changed = True
-    if events != old_events or not config.events_state_path.exists():
-        state_store.save_events(config.events_state_path, events)
         persisted_changed = True
     # HTTP validators are written only alongside other changes, to avoid a commit on every cycle
     # when a server issues a fresh ETag for unchanged content.
@@ -236,7 +230,7 @@ def run_once(config: Config, now: datetime | None = None, client: HttpClient | N
         **summary,
     }
     export.write_run_report(config, report, records)
-    export.build_site_data(config, report, records, merged, generated_at=now, events=events)
+    export.build_site_data(config, report, records, merged, generated_at=now)
     return RunResult(exit_code, report, records)
 
 
