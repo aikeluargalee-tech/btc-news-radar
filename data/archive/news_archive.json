@@ -680,6 +680,42 @@
   },
   {
    "schema_version": "1.0",
+   "item_id": "sha256:09c4f77831ec7867f1feb1f2c5e02ace341533f6afbbac2ab4569d275e3af00c",
+   "source": {
+    "source_id": "gn_stablecoin_liquidity",
+    "name": "Google News â€” Stablecoins & liquidity",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=stablecoin%20%28depeg%20OR%20redemption%20OR%20reserves%20OR%20issuer%20OR%20%22banking%20access%22%20OR%20liquidity%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMieEFVX3lxTE95S0hJWGFSTG1CSjRzOFNLSzlvWDZUN1p3LWUySS1Femg0YllGLTR4MmtFWEZGc1Q3X0xTOHVOYmFSTWs0dG1PZy0wb2dqZGFJUTFuc0xQekRHZkx2MjFDeGhhOGJkRzhwcDEzQWloY2hQRFV1Yk9QNA",
+   "title": "Arbitrum (ARB) Stablecoin Supply Shrinks by $922 Million in One Month - Kriptofoni",
+   "summary": null,
+   "publisher": "Kriptofoni",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95S0hJWGFSTG1CSjRzOFNLSzlvWDZUN1p3LWUySS1Femg0YllGLTR4MmtFWEZGc1Q3X0xTOHVOYmFSTWs0dG1PZy0wb2dqZGFJUTFuc0xQekRHZkx2MjFDeGhhOGJkRzhwcDEzQWloY2hQRFV1Yk9QNA?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95S0hJWGFSTG1CSjRzOFNLSzlvWDZUN1p3LWUySS1Femg0YllGLTR4MmtFWEZGc1Q3X0xTOHVOYmFSTWs0dG1PZy0wb2dqZGFJUTFuc0xQekRHZkx2MjFDeGhhOGJkRzhwcDEzQWloY2hQRFV1Yk9QNA?oc=5",
+   "published_at_raw": "Sun, 20 Dec 2026 11:45:00 GMT",
+   "published_at_utc": "2026-12-20T11:45:00Z",
+   "first_seen_at_utc": "2026-12-20T13:10:32Z",
+   "fetched_at_utc": "2026-12-20T13:10:32Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "STABLECOIN_LIQUIDITY"
+   ],
+   "matched_keywords": [
+    "stablecoin"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:5020222cca7e11d880fb91905bf8738a29a2127b0bce51acece44de422d2af5a",
    "source": {
     "source_id": "gn_btc_breaking",
@@ -2040,6 +2076,44 @@
    ],
    "matched_keywords": [
     "bitcoin"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:3e5f2db9e05eb05e92229a9382f06199f5f279e06e91effc19d9a1293791a437",
+   "source": {
+    "source_id": "gn_btc_breaking",
+    "name": "Google News â€” Bitcoin developments",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMie0FVX3lxTE5oSC1rMEdtRFVPM2xuWk9iMU1pWEJHSUZIMEc5cy11WkROdTl3U0pXOTh4a21tbElvQXpMZHRXcTJla185NzdveFlJdGxHOXhSXzdzaGxYNXNtX0NUZnh4U0kzMFZOWFcwRnJoOGwzTFhMaEVoUklsNUExMA",
+   "title": "Bitcoin Pharaoh’s wife given 30 days to surrender crypto keys for release - Crypto News",
+   "summary": null,
+   "publisher": "Crypto News",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oSC1rMEdtRFVPM2xuWk9iMU1pWEJHSUZIMEc5cy11WkROdTl3U0pXOTh4a21tbElvQXpMZHRXcTJla185NzdveFlJdGxHOXhSXzdzaGxYNXNtX0NUZnh4U0kzMFZOWFcwRnJoOGwzTFhMaEVoUklsNUExMA?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oSC1rMEdtRFVPM2xuWk9iMU1pWEJHSUZIMEc5cy11WkROdTl3U0pXOTh4a21tbElvQXpMZHRXcTJla185NzdveFlJdGxHOXhSXzdzaGxYNXNtX0NUZnh4U0kzMFZOWFcwRnJoOGwzTFhMaEVoUklsNUExMA?oc=5",
+   "published_at_raw": "Sun, 20 Dec 2026 07:03:00 GMT",
+   "published_at_utc": "2026-12-20T07:03:00Z",
+   "first_seen_at_utc": "2026-12-20T13:10:32Z",
+   "fetched_at_utc": "2026-12-20T13:10:32Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET",
+    "CRYPTO_INDUSTRY"
+   ],
+   "matched_keywords": [
+    "bitcoin",
+    "crypto"
    ],
    "category_origin": "rule_based_heuristic",
    "related_cluster_id": null,
@@ -103488,6 +103562,42 @@
   },
   {
    "schema_version": "1.0",
+   "item_id": "sha256:ff1df85be41c36ebac4c4823ecf9ee701b65a6a0e979cd61f5cb548900b7762d",
+   "source": {
+    "source_id": "gn_stablecoin_liquidity",
+    "name": "Google News â€” Stablecoins & liquidity",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=stablecoin%20%28depeg%20OR%20redemption%20OR%20reserves%20OR%20issuer%20OR%20%22banking%20access%22%20OR%20liquidity%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMiiwFBVV95cUxNbGJVRjN3bzNvZUltcmgwaTJXb2FONHY0ZTVmbFZFRnVPNE9vUjhmeERYT3hEcm1UcEhseGJ0dEVOUkc5OUxmejg5WTNIbUY1ZmV0SzZSbHdFYkdRZ3ktSnFBbTFReUhvbmhCeU5UOXhuQUZYakM3YkFwQkhtRk42ZWhCdUgtai1XaENR",
+   "title": "Bank backed stablecoin Qivalis starts phased launch - Ledger Insights",
+   "summary": null,
+   "publisher": "Ledger Insights",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbGJVRjN3bzNvZUltcmgwaTJXb2FONHY0ZTVmbFZFRnVPNE9vUjhmeERYT3hEcm1UcEhseGJ0dEVOUkc5OUxmejg5WTNIbUY1ZmV0SzZSbHdFYkdRZ3ktSnFBbTFReUhvbmhCeU5UOXhuQUZYakM3YkFwQkhtRk42ZWhCdUgtai1XaENR?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbGJVRjN3bzNvZUltcmgwaTJXb2FONHY0ZTVmbFZFRnVPNE9vUjhmeERYT3hEcm1UcEhseGJ0dEVOUkc5OUxmejg5WTNIbUY1ZmV0SzZSbHdFYkdRZ3ktSnFBbTFReUhvbmhCeU5UOXhuQUZYakM3YkFwQkhtRk42ZWhCdUgtai1XaENR?oc=5",
+   "published_at_raw": "Tue, 08 Dec 2026 08:00:00 GMT",
+   "published_at_utc": "2026-12-08T08:00:00Z",
+   "first_seen_at_utc": "2026-12-20T13:10:32Z",
+   "fetched_at_utc": "2026-12-20T13:10:32Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "STABLECOIN_LIQUIDITY"
+   ],
+   "matched_keywords": [
+    "stablecoin"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED"
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:8b5886b2a892fa016e282ab0dca5508264df271b7d40cf95d165515e6747ab5a",
    "source": {
     "source_id": "gn_btc_protocol_quantum",
@@ -112953,124 +113063,6 @@
    ],
    "matched_keywords": [
     "geopolitical"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED"
-  },
-  {
-   "schema_version": "1.0",
-   "item_id": "sha256:1d3a611dd2503a3061601d0310b5fefadc34acf9eb74c79dda3726248353bd0e",
-   "source": {
-    "source_id": "gn_crypto_exchange_risk",
-    "name": "Google News — Crypto exchange risk",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=crypto%20exchange%20%28insolvency%20OR%20bankruptcy%20OR%20%22withdrawals%20suspended%22%20OR%20hack%20OR%20exploit%20OR%20%22proof%20of%20reserves%22%20OR%20outage%29&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMiowFBVV95cUxPWDIweFVpeWJwY0FXWnpIaVFvMFAwN21hLWctbkdYMTZ1U2Jpd1lRa1hWQldMbE9iYkpjM3ZoTHhFT2pWeUtsUXZIRWVxblBZc0JIY3pXMThaOWNmQ2FOejZrMm1DbGNUZC0xRFc4a25laENfX3JBNHFNZzY5alNwLS1mZEx5bXFSYTN4U045V2lvWmdQdmhUamlnMEEzckFucHJR",
-   "title": "How big a deal is the $6.3bn Binance crypto heist, who did it, and are investments safe? - The Guardian",
-   "summary": null,
-   "publisher": "The Guardian",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWDIweFVpeWJwY0FXWnpIaVFvMFAwN21hLWctbkdYMTZ1U2Jpd1lRa1hWQldMbE9iYkpjM3ZoTHhFT2pWeUtsUXZIRWVxblBZc0JIY3pXMThaOWNmQ2FOejZrMm1DbGNUZC0xRFc4a25laENfX3JBNHFNZzY5alNwLS1mZEx5bXFSYTN4U045V2lvWmdQdmhUamlnMEEzckFucHJR?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWDIweFVpeWJwY0FXWnpIaVFvMFAwN21hLWctbkdYMTZ1U2Jpd1lRa1hWQldMbE9iYkpjM3ZoTHhFT2pWeUtsUXZIRWVxblBZc0JIY3pXMThaOWNmQ2FOejZrMm1DbGNUZC0xRFc4a25laENfX3JBNHFNZzY5alNwLS1mZEx5bXFSYTN4U045V2lvWmdQdmhUamlnMEEzckFucHJR?oc=5",
-   "published_at_raw": "Fri, 30 Oct 2026 07:00:00 GMT",
-   "published_at_utc": "2026-10-30T07:00:00Z",
-   "first_seen_at_utc": "2026-12-15T13:30:33Z",
-   "fetched_at_utc": "2026-12-15T13:30:33Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "EXCHANGE_COUNTERPARTY",
-    "CRYPTO_INDUSTRY"
-   ],
-   "matched_keywords": [
-    "binance",
-    "crypto"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED"
-  },
-  {
-   "schema_version": "1.0",
-   "item_id": "sha256:c1f712bf12739fc04f99470f1299c0764afcdaa7aa95419476bdaba9c385b563",
-   "source": {
-    "source_id": "gn_crypto_exchange_risk",
-    "name": "Google News — Crypto exchange risk",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=crypto%20exchange%20%28insolvency%20OR%20bankruptcy%20OR%20%22withdrawals%20suspended%22%20OR%20hack%20OR%20exploit%20OR%20%22proof%20of%20reserves%22%20OR%20outage%29&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMic0FVX3lxTFAyUEVsWWRXQy1KRWYxSEpia0lYb29BQlhjOGZWbVdoXzd6NmpwVzdEVlpBbmZUMDVQRlp3aldhbEZRcHQ2TEM5ZFJPcDRybGNZTUQ1ZTBhNWVRaXl2Y1NpNWlmR1VUS09BMmhyQXQ0cEVUdUU",
-   "title": "Binance crypto hack: North Korea suspected to be behind biggest-ever heist | CNN Business - CNN",
-   "summary": null,
-   "publisher": "CNN",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyUEVsWWRXQy1KRWYxSEpia0lYb29BQlhjOGZWbVdoXzd6NmpwVzdEVlpBbmZUMDVQRlp3aldhbEZRcHQ2TEM5ZFJPcDRybGNZTUQ1ZTBhNWVRaXl2Y1NpNWlmR1VUS09BMmhyQXQ0cEVUdUU?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyUEVsWWRXQy1KRWYxSEpia0lYb29BQlhjOGZWbVdoXzd6NmpwVzdEVlpBbmZUMDVQRlp3aldhbEZRcHQ2TEM5ZFJPcDRybGNZTUQ1ZTBhNWVRaXl2Y1NpNWlmR1VUS09BMmhyQXQ0cEVUdUU?oc=5",
-   "published_at_raw": "Fri, 30 Oct 2026 07:00:00 GMT",
-   "published_at_utc": "2026-10-30T07:00:00Z",
-   "first_seen_at_utc": "2026-12-14T17:39:42Z",
-   "fetched_at_utc": "2026-12-14T17:39:42Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "EXCHANGE_COUNTERPARTY",
-    "CUSTODY_CYBERSECURITY",
-    "CRYPTO_INDUSTRY"
-   ],
-   "matched_keywords": [
-    "binance",
-    "hack",
-    "crypto"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED"
-  },
-  {
-   "schema_version": "1.0",
-   "item_id": "sha256:af761d5cae0147b2077bc47c90dd22a3a570b093deea9e0b7c3eaab0ebbe8a92",
-   "source": {
-    "source_id": "gn_crypto_exchange_risk",
-    "name": "Google News — Crypto exchange risk",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=crypto%20exchange%20%28insolvency%20OR%20bankruptcy%20OR%20%22withdrawals%20suspended%22%20OR%20hack%20OR%20exploit%20OR%20%22proof%20of%20reserves%22%20OR%20outage%29&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMiwAFBVV95cUxQN3cxaEM1ZmRqM3hlY2pzLVFQb3JsUzJGVmFxVE85NjJXS2N2eTRIWjhxN1M3dnpweERHaGhwN3ptNmNpeG1QY1BYTWhfOVlsNnMwbUR6X0JxZjZ1ZWFfWER5RWZ6SjVMdWlYbHVzWm9VX3BzWTlaNVFseG9fWFZWWlVvSnN3ZS1wOVhjSmdEbmp5Z0FBWlRKQ3JoQzlFdlF4Z3hKZWo2d0tiWG1wam5weTk3Mm5pUmxnQmJJamNMTjU",
-   "title": "Binance Says $3 Billion Frozen After Hack’s $6.3 Billion Estimated Impact - Bitcoin Foundation",
-   "summary": null,
-   "publisher": "Bitcoin Foundation",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN3cxaEM1ZmRqM3hlY2pzLVFQb3JsUzJGVmFxVE85NjJXS2N2eTRIWjhxN1M3dnpweERHaGhwN3ptNmNpeG1QY1BYTWhfOVlsNnMwbUR6X0JxZjZ1ZWFfWER5RWZ6SjVMdWlYbHVzWm9VX3BzWTlaNVFseG9fWFZWWlVvSnN3ZS1wOVhjSmdEbmp5Z0FBWlRKQ3JoQzlFdlF4Z3hKZWo2d0tiWG1wam5weTk3Mm5pUmxnQmJJamNMTjU?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN3cxaEM1ZmRqM3hlY2pzLVFQb3JsUzJGVmFxVE85NjJXS2N2eTRIWjhxN1M3dnpweERHaGhwN3ptNmNpeG1QY1BYTWhfOVlsNnMwbUR6X0JxZjZ1ZWFfWER5RWZ6SjVMdWlYbHVzWm9VX3BzWTlaNVFseG9fWFZWWlVvSnN3ZS1wOVhjSmdEbmp5Z0FBWlRKQ3JoQzlFdlF4Z3hKZWo2d0tiWG1wam5weTk3Mm5pUmxnQmJJamNMTjU?oc=5",
-   "published_at_raw": "Fri, 30 Oct 2026 07:00:00 GMT",
-   "published_at_utc": "2026-10-30T07:00:00Z",
-   "first_seen_at_utc": "2026-12-14T17:39:42Z",
-   "fetched_at_utc": "2026-12-14T17:39:42Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "BTC_MARKET",
-    "EXCHANGE_COUNTERPARTY",
-    "CUSTODY_CYBERSECURITY"
-   ],
-   "matched_keywords": [
-    "bitcoin",
-    "binance",
-    "hack"
    ],
    "category_origin": "rule_based_heuristic",
    "related_cluster_id": null,

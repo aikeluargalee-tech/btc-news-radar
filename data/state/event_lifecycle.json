@@ -4461,37 +4461,6 @@
    ]
   },
   {
-   "event_id": "event:dacb6b149ce43364",
-   "cluster_id": null,
-   "headline": "Bitcoin’s 2027 Post-Quantum Reckoning: Developers, Treasury Companies and a $25 Billion Loss - BigGo Finance",
-   "primary_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQbEdZemR3QWtMZW1IV2RHa2VZNHBnYmpWZ0dBMTFSNU5qTVFkSWZhc0VEaHBHem5DeGFNeld0VlE2bFJUZFpELUJ1ckJUN2R0aGI4a3J0RUNOSEE?oc=5",
-   "primary_category": "BTC_MARKET",
-   "categories": [
-    "BTC_MARKET",
-    "PROTOCOL_QUANTUM_SECURITY"
-   ],
-   "urgency": "P1_HIGH",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "TRACKING",
-   "triage_reasons": [
-    "kw:quantum",
-    "kw:post-quantum"
-   ],
-   "first_seen_at_utc": "2026-12-18T21:03:11Z",
-   "last_updated_at_utc": "2026-12-18T13:08:00Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_btc_protocol_quantum"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:b7fdbafa84c5bd536ec518ea6a356fe71c811d8f4bdcc70a401edfede6664e01"
-   ]
-  },
-  {
    "event_id": "event:cdb6a2c0028a84e1",
    "cluster_id": "cluster:03aba10cb5aa7620",
    "headline": "BTC price range on Dec 20, 2026 at 9am EST Crypto Prediction Market - Robinhood",
@@ -4939,6 +4908,35 @@
    ],
    "item_ids": [
     "sha256:73b7544a5305d6248b03370e747f002f0bbc0a3cdcc476cd43237b9ad8e16bbb"
+   ]
+  },
+  {
+   "event_id": "event:f69fdc252bf7e2d3",
+   "cluster_id": null,
+   "headline": "Arbitrum (ARB) Stablecoin Supply Shrinks by $922 Million in One Month - Kriptofoni",
+   "primary_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95S0hJWGFSTG1CSjRzOFNLSzlvWDZUN1p3LWUySS1Femg0YllGLTR4MmtFWEZGc1Q3X0xTOHVOYmFSTWs0dG1PZy0wb2dqZGFJUTFuc0xQekRHZkx2MjFDeGhhOGJkRzhwcDEzQWloY2hQRFV1Yk9QNA?oc=5",
+   "primary_category": "STABLECOIN_LIQUIDITY",
+   "categories": [
+    "STABLECOIN_LIQUIDITY"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-20T13:10:32Z",
+   "last_updated_at_utc": "2026-12-20T11:45:00Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_stablecoin_liquidity"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:09c4f77831ec7867f1feb1f2c5e02ace341533f6afbbac2ab4569d275e3af00c"
    ]
   },
   {
@@ -5624,6 +5622,36 @@
    ],
    "item_ids": [
     "sha256:7362d1c9b7071c78d2d8f86ab32f9b0b4fb3a01bb7a17581c675cfbf45cb7ce0"
+   ]
+  },
+  {
+   "event_id": "event:849da93a387ea765",
+   "cluster_id": null,
+   "headline": "Bitcoin Pharaoh’s wife given 30 days to surrender crypto keys for release - Crypto News",
+   "primary_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oSC1rMEdtRFVPM2xuWk9iMU1pWEJHSUZIMEc5cy11WkROdTl3U0pXOTh4a21tbElvQXpMZHRXcTJla185NzdveFlJdGxHOXhSXzdzaGxYNXNtX0NUZnh4U0kzMFZOWFcwRnJoOGwzTFhMaEVoUklsNUExMA?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET",
+    "CRYPTO_INDUSTRY"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "DETECTED",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-20T13:10:32Z",
+   "last_updated_at_utc": "2026-12-20T07:03:00Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_breaking"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:3e5f2db9e05eb05e92229a9382f06199f5f279e06e91effc19d9a1293791a437"
    ]
   },
   {
@@ -16742,6 +16770,37 @@
    ],
    "item_ids": [
     "sha256:91dbff5b9079910e4b9f4bc46803db1b1d16adc71ae89b7d657da91d08d81eb7"
+   ]
+  },
+  {
+   "event_id": "event:dacb6b149ce43364",
+   "cluster_id": null,
+   "headline": "Bitcoin’s 2027 Post-Quantum Reckoning: Developers, Treasury Companies and a $25 Billion Loss - BigGo Finance",
+   "primary_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQbEdZemR3QWtMZW1IV2RHa2VZNHBnYmpWZ0dBMTFSNU5qTVFkSWZhc0VEaHBHem5DeGFNeld0VlE2bFJUZFpELUJ1ckJUN2R0aGI4a3J0RUNOSEE?oc=5",
+   "primary_category": "BTC_MARKET",
+   "categories": [
+    "BTC_MARKET",
+    "PROTOCOL_QUANTUM_SECURITY"
+   ],
+   "urgency": "P1_HIGH",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "kw:quantum",
+    "kw:post-quantum"
+   ],
+   "first_seen_at_utc": "2026-12-18T21:03:11Z",
+   "last_updated_at_utc": "2026-12-18T13:08:00Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_btc_protocol_quantum"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:b7fdbafa84c5bd536ec518ea6a356fe71c811d8f4bdcc70a401edfede6664e01"
    ]
   },
   {
@@ -38097,37 +38156,6 @@
    ]
   },
   {
-   "event_id": "event:52360b06cb000bc9",
-   "cluster_id": null,
-   "headline": "Binance crypto hack: North Korea suspected to be behind biggest-ever heist | CNN Business - CNN",
-   "primary_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyUEVsWWRXQy1KRWYxSEpia0lYb29BQlhjOGZWbVdoXzd6NmpwVzdEVlpBbmZUMDVQRlp3aldhbEZRcHQ2TEM5ZFJPcDRybGNZTUQ1ZTBhNWVRaXl2Y1NpNWlmR1VUS09BMmhyQXQ0cEVUdUU?oc=5",
-   "primary_category": "CRYPTO_INDUSTRY",
-   "categories": [
-    "CRYPTO_INDUSTRY",
-    "CUSTODY_CYBERSECURITY",
-    "EXCHANGE_COUNTERPARTY"
-   ],
-   "urgency": "P1_HIGH",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "RESOLVED_QUIET",
-   "triage_reasons": [
-    "kw:hack"
-   ],
-   "first_seen_at_utc": "2026-12-14T17:39:42Z",
-   "last_updated_at_utc": "2026-10-30T07:00:00Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_crypto_exchange_risk"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:c1f712bf12739fc04f99470f1299c0764afcdaa7aa95419476bdaba9c385b563"
-   ]
-  },
-  {
    "event_id": "event:ac84ee751e3b0bf7",
    "cluster_id": null,
    "headline": "The Binance hack explained: How much cryptocurrency was stolen, who’s behind the attack, and was a single compromised laptop to blame? - IT Pro",
@@ -38156,37 +38184,6 @@
    ],
    "item_ids": [
     "sha256:7d7be27d79edfb65a2443a6d5fe785fc52624d28ae410c60182f94b4da8dcf15"
-   ]
-  },
-  {
-   "event_id": "event:b78aa76035ee6825",
-   "cluster_id": null,
-   "headline": "Binance Says $3 Billion Frozen After Hack’s $6.3 Billion Estimated Impact - Bitcoin Foundation",
-   "primary_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN3cxaEM1ZmRqM3hlY2pzLVFQb3JsUzJGVmFxVE85NjJXS2N2eTRIWjhxN1M3dnpweERHaGhwN3ptNmNpeG1QY1BYTWhfOVlsNnMwbUR6X0JxZjZ1ZWFfWER5RWZ6SjVMdWlYbHVzWm9VX3BzWTlaNVFseG9fWFZWWlVvSnN3ZS1wOVhjSmdEbmp5Z0FBWlRKQ3JoQzlFdlF4Z3hKZWo2d0tiWG1wam5weTk3Mm5pUmxnQmJJamNMTjU?oc=5",
-   "primary_category": "BTC_MARKET",
-   "categories": [
-    "BTC_MARKET",
-    "CUSTODY_CYBERSECURITY",
-    "EXCHANGE_COUNTERPARTY"
-   ],
-   "urgency": "P1_HIGH",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "RESOLVED_QUIET",
-   "triage_reasons": [
-    "kw:hack"
-   ],
-   "first_seen_at_utc": "2026-12-14T17:39:42Z",
-   "last_updated_at_utc": "2026-10-30T07:00:00Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_crypto_exchange_risk"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:af761d5cae0147b2077bc47c90dd22a3a570b093deea9e0b7c3eaab0ebbe8a92"
    ]
   },
   {
@@ -74006,6 +74003,35 @@
    ]
   },
   {
+   "event_id": "event:8a7335c820ddbc2c",
+   "cluster_id": null,
+   "headline": "Bank backed stablecoin Qivalis starts phased launch - Ledger Insights",
+   "primary_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbGJVRjN3bzNvZUltcmgwaTJXb2FONHY0ZTVmbFZFRnVPNE9vUjhmeERYT3hEcm1UcEhseGJ0dEVOUkc5OUxmejg5WTNIbUY1ZmV0SzZSbHdFYkdRZ3ktSnFBbTFReUhvbmhCeU5UOXhuQUZYakM3YkFwQkhtRk42ZWhCdUgtai1XaENR?oc=5",
+   "primary_category": "STABLECOIN_LIQUIDITY",
+   "categories": [
+    "STABLECOIN_LIQUIDITY"
+   ],
+   "urgency": "P2_MONITOR",
+   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
+   "lifecycle_state": "RESOLVED_QUIET",
+   "triage_reasons": [
+    "baseline_p2_monitor"
+   ],
+   "first_seen_at_utc": "2026-12-20T13:10:32Z",
+   "last_updated_at_utc": "2026-12-08T08:00:00Z",
+   "item_count": 1,
+   "independent_source_count": 1,
+   "source_ids": [
+    "gn_stablecoin_liquidity"
+   ],
+   "source_tiers": [
+    "T3"
+   ],
+   "item_ids": [
+    "sha256:ff1df85be41c36ebac4c4823ecf9ee701b65a6a0e979cd61f5cb548900b7762d"
+   ]
+  },
+  {
    "event_id": "event:2930845c673b65c8",
    "cluster_id": null,
    "headline": "Bitcoin Optech Newsletter #434 Recap Podcast",
@@ -77299,36 +77325,6 @@
    ],
    "item_ids": [
     "sha256:fd5d73af335acae514dd732200ff97a5620ce9aeda76b36d24e6de18ea78a8a5"
-   ]
-  },
-  {
-   "event_id": "event:4848d2e3cfcb929a",
-   "cluster_id": null,
-   "headline": "How big a deal is the $6.3bn Binance crypto heist, who did it, and are investments safe? - The Guardian",
-   "primary_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWDIweFVpeWJwY0FXWnpIaVFvMFAwN21hLWctbkdYMTZ1U2Jpd1lRa1hWQldMbE9iYkpjM3ZoTHhFT2pWeUtsUXZIRWVxblBZc0JIY3pXMThaOWNmQ2FOejZrMm1DbGNUZC0xRFc4a25laENfX3JBNHFNZzY5alNwLS1mZEx5bXFSYTN4U045V2lvWmdQdmhUamlnMEEzckFucHJR?oc=5",
-   "primary_category": "CRYPTO_INDUSTRY",
-   "categories": [
-    "CRYPTO_INDUSTRY",
-    "EXCHANGE_COUNTERPARTY"
-   ],
-   "urgency": "P2_MONITOR",
-   "credibility_class": "T3_DISCOVERY_UNCORROBORATED",
-   "lifecycle_state": "RESOLVED_QUIET",
-   "triage_reasons": [
-    "baseline_p2_monitor"
-   ],
-   "first_seen_at_utc": "2026-12-15T13:30:33Z",
-   "last_updated_at_utc": "2026-10-30T07:00:00Z",
-   "item_count": 1,
-   "independent_source_count": 1,
-   "source_ids": [
-    "gn_crypto_exchange_risk"
-   ],
-   "source_tiers": [
-    "T3"
-   ],
-   "item_ids": [
-    "sha256:1d3a611dd2503a3061601d0310b5fefadc34acf9eb74c79dda3726248353bd0e"
    ]
   },
   {
