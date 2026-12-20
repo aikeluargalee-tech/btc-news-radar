@@ -1312,6 +1312,44 @@
   },
   {
    "schema_version": "1.0",
+   "item_id": "sha256:287c799c0e0782eb8e75478acc512fcb390cfcf8407dbd17355cd86e96a9c13f",
+   "source": {
+    "source_id": "gn_btc_breaking",
+    "name": "Google News â€” Bitcoin developments",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMi3wFBVV95cUxPVVRwd0NINkJPeWRwd2s1dUpCN3U0TkVKT1RHSUs3cUVZRE11eXRGWThfV2hsaWRFb3JONXIzTGJhM1hvMmgzY05jNnBRX0Z0cTRqOWRRLXcwWjRRb1E5TThSalJVZF9sNGFpNWRoSUhYRzY3WUd0eTU3ckxHNDkzVnNKYURxcGZBWnJPZk9iUENnSmd2WnRhQm1KSUxmc1E5ZXJtTXBwWEJ4cFRvSHhlTmNGVUhacnZKV0JKTWFmVjg2SExVN1U2YTdVUmRUc2Rfb2tlVU5EM3FhX0lYZFM4",
+   "title": "Billionaires and Long-Time Bitcoin Investors Are Selling. Should You? - The Globe and Mail",
+   "summary": null,
+   "publisher": "The Globe and Mail",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVVRwd0NINkJPeWRwd2s1dUpCN3U0TkVKT1RHSUs3cUVZRE11eXRGWThfV2hsaWRFb3JONXIzTGJhM1hvMmgzY05jNnBRX0Z0cTRqOWRRLXcwWjRRb1E5TThSalJVZF9sNGFpNWRoSUhYRzY3WUd0eTU3ckxHNDkzVnNKYURxcGZBWnJPZk9iUENnSmd2WnRhQm1KSUxmc1E5ZXJtTXBwWEJ4cFRvSHhlTmNGVUhacnZKV0JKTWFmVjg2SExVN1U2YTdVUmRUc2Rfb2tlVU5EM3FhX0lYZFM4?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVVRwd0NINkJPeWRwd2s1dUpCN3U0TkVKT1RHSUs3cUVZRE11eXRGWThfV2hsaWRFb3JONXIzTGJhM1hvMmgzY05jNnBRX0Z0cTRqOWRRLXcwWjRRb1E5TThSalJVZF9sNGFpNWRoSUhYRzY3WUd0eTU3ckxHNDkzVnNKYURxcGZBWnJPZk9iUENnSmd2WnRhQm1KSUxmc1E5ZXJtTXBwWEJ4cFRvSHhlTmNGVUhacnZKV0JKTWFmVjg2SExVN1U2YTdVUmRUc2Rfb2tlVU5EM3FhX0lYZFM4?oc=5",
+   "published_at_raw": "Sun, 20 Dec 2026 10:12:09 GMT",
+   "published_at_utc": "2026-12-20T10:12:09Z",
+   "first_seen_at_utc": "2026-12-20T13:18:22Z",
+   "fetched_at_utc": "2026-12-20T13:18:22Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET"
+   ],
+   "matched_keywords": [
+    "bitcoin"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": "cluster:746c09a0b5a698fa",
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:b0f15bb9db0605820240ed6d1a3eeb4fd1c3137c30e5fe84032af150e5b280c8",
    "source": {
     "source_id": "gn_btc_breaking",
@@ -119640,44 +119678,6 @@
    "matched_keywords": [
     "binance",
     "hack"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
-  },
-  {
-   "schema_version": "1.0",
-   "item_id": "sha256:8cf636cc23f797d0554aa54880843f3f4c136e9b6f9a705fba71d075be399732",
-   "source": {
-    "source_id": "gn_geopolitical_financial",
-    "name": "Google News — Geopolitical & financial-system stress",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=geopolitical%20OR%20sanctions%20OR%20%22banking%20crisis%22%20OR%20%22bank%20failure%22%20OR%20%22sovereign%20debt%22%20financial%20markets&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMiZ0FVX3lxTE9uOVRLdGhueW80ZWtEOVhEWUl4VmtySWk2M2xqLWhid0ZGbUFSVEJVb3hhWXNtT1FDRGNqM2djaVhPUnM5RzdhajJkLXBkRG55d21yVE1pREZTLVdUMFIxc0JxY3luYUU",
-   "title": "G20 Foreign Ministers’ Meeting Session 1: \"Geopolitical Issues\" - Ministry of Foreign Affairs of Japan",
-   "summary": null,
-   "publisher": "Ministry of Foreign Affairs of Japan",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uOVRLdGhueW80ZWtEOVhEWUl4VmtySWk2M2xqLWhid0ZGbUFSVEJVb3hhWXNtT1FDRGNqM2djaVhPUnM5RzdhajJkLXBkRG55d21yVE1pREZTLVdUMFIxc0JxY3luYUU?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uOVRLdGhueW80ZWtEOVhEWUl4VmtySWk2M2xqLWhid0ZGbUFSVEJVb3hhWXNtT1FDRGNqM2djaVhPUnM5RzdhajJkLXBkRG55d21yVE1pREZTLVdUMFIxc0JxY3luYUU?oc=5",
-   "published_at_raw": "Fri, 30 Oct 2026 07:00:00 GMT",
-   "published_at_utc": "2026-10-30T07:00:00Z",
-   "first_seen_at_utc": "2026-12-15T13:30:33Z",
-   "fetched_at_utc": "2026-12-15T13:30:33Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "GEOPOLITICAL_SYSTEMIC"
-   ],
-   "matched_keywords": [
-    "geopolitical"
    ],
    "category_origin": "rule_based_heuristic",
    "related_cluster_id": null,
