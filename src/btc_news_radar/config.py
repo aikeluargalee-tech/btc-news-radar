@@ -47,7 +47,6 @@ class Source:
     type: str
     url: str
     enabled: bool
-    poll_interval_minutes: int
     category_hints: tuple[str, ...]
     summary_max_chars: int
     query: str | None = None
@@ -164,8 +163,9 @@ def validate_sources(raw: dict) -> list[Source]:
         _require(e.get("tier") in TIERS, f"{where}: tier must be one of {sorted(TIERS)} (T4 is not auto-collected)")
         _require(e.get("type") in SOURCE_TYPES, f"{where}: type must be one of {sorted(SOURCE_TYPES)}")
         _require(isinstance(e.get("enabled"), bool), f"{where}: enabled must be true or false")
-        interval = e.get("poll_interval_minutes")
-        _require(isinstance(interval, int) and interval >= 15, f"{where}: poll_interval_minutes must be an integer >= 15")
+        _require("poll_interval_minutes" not in e,
+                 f"{where}: 'poll_interval_minutes' is no longer supported (every enabled source is fetched on each "
+                 "scheduled run); remove it")
         hints = e.get("category_hints", [])
         _require(isinstance(hints, list) and all(h in CATEGORIES for h in hints), f"{where}: unknown category hint")
         smc = e.get("summary_max_chars")
@@ -184,7 +184,7 @@ def validate_sources(raw: dict) -> list[Source]:
             _require(note == "DISABLED_PENDING_REVALIDATION", f"{where}: unknown status_note")
         out.append(Source(
             id=sid, name=e["name"].strip(), tier=e["tier"], type=e["type"], url=url,
-            enabled=e["enabled"], poll_interval_minutes=interval,
+            enabled=e["enabled"],
             category_hints=tuple(hints), summary_max_chars=smc, query=query,
             status_note=note, needs_contact_user_agent=bool(e.get("needs_contact_user_agent", False)),
         ))

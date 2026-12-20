@@ -2,7 +2,7 @@
 
 Registry file: `config/sources.yaml` (schema checked by `python -m btc_news_radar check-config`).
 Each source has: `id`, `name`, `tier`, `type`, `url` (or `query` for Google News), `enabled`,
-`poll_interval_minutes`, `category_hints`, `summary_max_chars`.
+`category_hints`, `summary_max_chars`.
 
 Tiers are provenance labels, not truth ratings: **T1** official/primary, **T2** established publisher,
 **T3** discovery/aggregator (Google News — leads, not proof). **T4** (social/manual, e.g. X) is never collected

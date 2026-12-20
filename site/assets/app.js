@@ -105,7 +105,35 @@
     } catch (e) { return null; }
   }
 
+  // Drop anything that is not a usable record and repair optional fields, so one bad record
+  // can never break the page. Returns null if the container itself is not a list.
+  function sanitizeItems(list) {
+    if (!Array.isArray(list)) return null;
+    var out = [];
+    list.forEach(function (it) {
+      if (!it || typeof it !== 'object' || Array.isArray(it)) return;
+      if (typeof it.title !== 'string' && typeof it.original_url !== 'string' && typeof it.canonical_url !== 'string') return;
+      var c = Object.assign({}, it);
+      c.source = (it.source && typeof it.source === 'object') ? it.source : {};
+      c.category_candidates = Array.isArray(it.category_candidates) ? it.category_candidates.filter(function (x) { return typeof x === 'string'; }) : [];
+      c.summary = typeof it.summary === 'string' ? it.summary : null;
+      c.title = typeof it.title === 'string' ? it.title : null;
+      out.push(c);
+    });
+    return out;
+  }
+
+  function sanitizeSources(list) {
+    if (!Array.isArray(list)) return null;
+    return list.filter(function (s) { return s && typeof s === 'object' && typeof s.source_id === 'string'; })
+      .map(function (s) {
+        return Object.assign({ name: s.source_id, tier: '?', status: 'UNKNOWN', enabled: true,
+                               items_fetched: 0, new_items: 0 }, s);
+      });
+  }
+
   var api = {
+    sanitizeItems: sanitizeItems, sanitizeSources: sanitizeSources,
     resolveDataUrl: resolveDataUrl, applyFilters: applyFilters, defaultFilters: defaultFilters,
     freshness: freshness, formatMYT: formatMYT, formatUTC: formatUTC, relativeAge: relativeAge,
     safeHref: safeHref, itemTime: itemTime, DATA_FILES: DATA_FILES, CATEGORY_LABELS: CATEGORY_LABELS
@@ -139,7 +167,18 @@
     var jobs = [['status', DATA_FILES.status], ['health', DATA_FILES.health], ['latest', DATA_FILES.latest]];
     state.errors = [];
     return Promise.all(jobs.map(function (j) {
-      return fetchJson(j[1]).then(function (d) { state[j[0]] = d; })
+      return fetchJson(j[1]).then(function (d) {
+        if (!d || typeof d !== 'object' || Array.isArray(d)) throw new Error(j[1] + ': invalid format');
+        if (j[0] === 'latest') {
+          d.items = sanitizeItems(d.items);
+          if (d.items === null) throw new Error(j[1] + ': invalid format (items is not a list)');
+        }
+        if (j[0] === 'health') {
+          d.sources = sanitizeSources(d.sources);
+          if (d.sources === null) throw new Error(j[1] + ': invalid format (sources is not a list)');
+        }
+        state[j[0]] = d;
+      })
         .catch(function (e) { state.errors.push(String(e.message || e)); });
     })).then(function () {
       state.archive = null; // archive is loaded lazily when its tab is opened
@@ -151,8 +190,13 @@
   function ensureArchive() {
     if (state.archive) return Promise.resolve();
     $('list-note').textContent = 'Loading archive…';
-    return fetchJson(DATA_FILES.archive).then(function (d) { state.archive = d; renderAll(); })
-      .catch(function (e) { state.errors.push(String(e.message || e)); renderAll(); });
+    state.archiveFailed = false;
+    return fetchJson(DATA_FILES.archive).then(function (d) {
+      var items = d && typeof d === 'object' ? sanitizeItems(d.items) : null;
+      if (items === null) throw new Error(DATA_FILES.archive + ': invalid format');
+      d.items = items; state.archive = d; renderAll();
+    })
+      .catch(function (e) { state.archiveFailed = true; state.errors.push(String(e.message || e)); renderAll(); });
   }
 
   function badge(text, cls) { return el('span', 'badge ' + (cls || ''), text); }
@@ -203,7 +247,7 @@
   }
 
   function currentItems() {
-    if (state.view === 'archive') return state.archive ? state.archive.items : null;
+    if (state.view === 'archive') return state.archive ? state.archive.items : (state.archiveFailed ? [] : null);
     return state.latest ? state.latest.items : [];
   }
 
@@ -272,6 +316,9 @@
     if (items === null) { note.textContent = 'Loading archive…'; more.hidden = true; return; }
     if (!state.latest && state.view === 'latest') {
       note.textContent = 'Latest news could not be loaded.'; more.hidden = true; return;
+    }
+    if (state.view === 'archive' && !state.archive) {
+      note.textContent = 'The archive could not be loaded. Try again later.'; more.hidden = true; return;
     }
     var filtered = applyFilters(items, state.filters, Date.now());
     var total = items.length;

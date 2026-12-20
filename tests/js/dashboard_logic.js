@@ -67,4 +67,23 @@ assert.strictEqual(app.formatUTC('2026-12-12T06:00:00Z'), '2026-12-12 06:00 UTC'
 assert.strictEqual(app.safeHref('javascript:alert(1)'), null);
 assert.strictEqual(app.safeHref('https://example.test/a'), 'https://example.test/a');
 
+// Invalid / empty / partial data never throws and never crashes filtering.
+assert.strictEqual(app.sanitizeItems(null), null);
+assert.strictEqual(app.sanitizeItems({}), null);
+assert.deepStrictEqual(app.sanitizeItems([]), []);
+const dirty = app.sanitizeItems([null, 7, 'x', [], {}, { foo: 1 },
+  { title: 'No source, bad categories', category_candidates: 'MACRO_POLICY', source: 'oops', summary: 5 },
+  { title: 'Fine', source: { tier: 'T1' }, category_candidates: ['MACRO_POLICY', 3] }]);
+assert.strictEqual(dirty.length, 2);
+assert.deepStrictEqual(dirty[0].category_candidates, []);
+assert.deepStrictEqual(dirty[0].source, {});
+assert.strictEqual(dirty[0].summary, null);
+assert.deepStrictEqual(dirty[1].category_candidates, ['MACRO_POLICY']);
+assert.doesNotThrow(() => app.applyFilters(dirty, { category: 'MACRO_POLICY', tier: 'T1', query: 'fine', window: '24h' }, NOW));
+assert.deepStrictEqual(app.applyFilters([], { query: 'x' }, NOW), []);
+assert.strictEqual(app.sanitizeSources('nope'), null);
+const srcs = app.sanitizeSources([null, { name: 'no id' }, { source_id: 'a' }]);
+assert.strictEqual(srcs.length, 1);
+assert.strictEqual(srcs[0].status, 'UNKNOWN');
+
 console.log('dashboard logic OK');

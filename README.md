@@ -162,7 +162,7 @@ comment; see [docs/OPERATIONS.md](docs/OPERATIONS.md) for how to update them.
 * Some official feeds block anonymous clients (see `docs/SOURCE_REGISTRY.md`). Blocks are reported, never bypassed.
 * Source "last success" times survive across runs by reading the previously published `source_health.json` from Pages; after a fresh deployment where Pages has never been published, they start empty.
 * Titles are stored as given; snippets are capped (350 chars) and disabled for Google News.
-* `poll_interval_minutes` is validated (≥ 15) and documented, but every enabled source is fetched on each 15-minute cycle.
+* Every enabled source is fetched on every scheduled run; there is no per-source polling interval (the setting was removed so the config cannot promise something the code does not do).
 * The first run per source stores up to 20 newest items as *baseline* (flagged `is_backfill`). Older entries in that first fetch are remembered as "seen" but not shown.
 
 ## Troubleshooting

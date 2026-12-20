@@ -5,10 +5,10 @@ http:
   # Descriptive, truthful User-Agent. If you set the environment variable
   # BTC_NEWS_RADAR_CONTACT (e.g. an email or URL) it is appended as a contact.
   # No contact identity is invented here.
-  user_agent: "BTCNewsRadar/1.0 (+https://github.com/btc-news-radar; personal news-feed collector)"
+  user_agent: "BTCNewsRadar/1.0 (personal news-feed collector)"
   connect_timeout_seconds: 10
   read_timeout_seconds: 15
-  max_response_bytes: 3000000
+  max_response_bytes: 8000000
   max_attempts: 3                # 1 try + up to 2 retries (transient errors only)
   backoff_base_seconds: 1.0
   backoff_max_seconds: 20.0

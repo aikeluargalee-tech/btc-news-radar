@@ -77,10 +77,10 @@ class FakeNet:
 
 TEST_SOURCES = [
     {"id": "src_rss", "name": "Fixture RSS", "tier": "T2", "type": "PUBLISHER_RSS",
-     "url": "https://feeds.example.test/rss.xml", "enabled": True, "poll_interval_minutes": 15,
+     "url": "https://feeds.example.test/rss.xml", "enabled": True,
      "category_hints": ["BTC_MARKET"], "summary_max_chars": 350},
     {"id": "src_atom", "name": "Fixture Atom", "tier": "T1", "type": "OFFICIAL_RSS",
-     "url": "https://feeds.example.test/atom.xml", "enabled": True, "poll_interval_minutes": 15,
+     "url": "https://feeds.example.test/atom.xml", "enabled": True,
      "category_hints": [], "summary_max_chars": 350},
 ]
 

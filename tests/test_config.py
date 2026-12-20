@@ -35,7 +35,7 @@ def _src(**over):
 
 @pytest.mark.parametrize("patch", [
     {"id": "Bad ID"}, {"tier": "T4"}, {"tier": "T9"}, {"type": "X_SCRAPER"}, {"url": "http://insecure.test/x"},
-    {"enabled": "yes"}, {"poll_interval_minutes": 5}, {"category_hints": ["BULLISH"]}, {"summary_max_chars": -1},
+    {"enabled": "yes"}, {"poll_interval_minutes": 15}, {"category_hints": ["BULLISH"]}, {"summary_max_chars": -1},
 ])
 def test_invalid_source_rejected(patch):
     with pytest.raises(ConfigError):
@@ -50,7 +50,7 @@ def test_duplicate_source_ids_rejected():
 
 def test_google_news_requires_query_and_t3():
     base = {"id": "gn_x", "name": "GN", "tier": "T3", "type": "GOOGLE_NEWS_RSS", "enabled": True,
-            "poll_interval_minutes": 15, "category_hints": [], "summary_max_chars": 0}
+            "category_hints": [], "summary_max_chars": 0}
     with pytest.raises(ConfigError):
         validate_sources({"schema_version": "1.0", "sources": [base]})
     ok_src = validate_sources({"schema_version": "1.0", "sources": [dict(base, query="bitcoin etf")]})
