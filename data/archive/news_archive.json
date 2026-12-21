@@ -3001,6 +3001,44 @@
   },
   {
    "schema_version": "1.0",
+   "item_id": "sha256:8313969785280c60a6da183654d52971c0ffd5f055894257539b14f736a24d43",
+   "source": {
+    "source_id": "gn_stablecoin_liquidity",
+    "name": "Google News â€” Stablecoins & liquidity",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=stablecoin%20%28depeg%20OR%20redemption%20OR%20reserves%20OR%20issuer%20OR%20%22banking%20access%22%20OR%20liquidity%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMicEFVX3lxTE1xTHhxMWd3MnNBOXVTWkMycENGUk5GdjYtdjRWVDhVNmk1OXVxLTFJUVJPSDVoaTZCZWFwRnh2X2dHSHZ6MGpqSHh4bHJPZ1VDTkxWTUowV1NWM0wtbnpoNEExZGlyMDFzM2lmdFVIaVk",
+   "title": "The GENIUS Act: New Rules Set to Transform the US Stablecoin Market in 2027 - MEXC",
+   "summary": null,
+   "publisher": "MEXC",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xTHhxMWd3MnNBOXVTWkMycENGUk5GdjYtdjRWVDhVNmk1OXVxLTFJUVJPSDVoaTZCZWFwRnh2X2dHSHZ6MGpqSHh4bHJPZ1VDTkxWTUowV1NWM0wtbnpoNEExZGlyMDFzM2lmdFVIaVk?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xTHhxMWd3MnNBOXVTWkMycENGUk5GdjYtdjRWVDhVNmk1OXVxLTFJUVJPSDVoaTZCZWFwRnh2X2dHSHZ6MGpqSHh4bHJPZ1VDTkxWTUowV1NWM0wtbnpoNEExZGlyMDFzM2lmdFVIaVk?oc=5",
+   "published_at_raw": "Mon, 21 Dec 2026 05:08:33 GMT",
+   "published_at_utc": "2026-12-21T05:08:33Z",
+   "first_seen_at_utc": "2026-12-21T08:34:15Z",
+   "fetched_at_utc": "2026-12-21T08:34:15Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "STABLECOIN_LIQUIDITY"
+   ],
+   "matched_keywords": [
+    "stablecoin"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:9f68f7f083e8baf716d5e64f465a9ca7fa7064703da9c2ffb99649c9b72859e4",
    "source": {
     "source_id": "gn_btc_breaking",
@@ -119340,62 +119378,6 @@
    ],
    "matched_keywords": [
     "stablecoins"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": true,
-   "first_run_baseline": true,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
-  },
-  {
-   "schema_version": "1.0",
-   "item_id": "sha256:4c6317808f21b69757656df5af801b5261e233667db2854ed15beb02b7453d0a",
-   "source": {
-    "source_id": "theblock_all",
-    "name": "The Block",
-    "tier": "T2",
-    "type": "PUBLISHER_RSS",
-    "feed_url": "https://www.theblock.co/rss.xml"
-   },
-   "source_item_id": "c65d087e-c5ed-5fb1-8cc7-1e3b37de3987",
-   "title": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
-   "summary": "Three Ethereum addresses moved over 90,000 ETH worth around $133 million after more than 10 years of dormancy.",
-   "publisher": "The Block",
-   "author": "James Hunt",
-   "original_url": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
-   "canonical_url": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
-   "published_at_raw": "Fri, 11 Dec 2026 11:45:59 +0000",
-   "published_at_utc": "2026-12-11T11:45:59Z",
-   "first_seen_at_utc": "2026-12-13T10:38:46Z",
-   "fetched_at_utc": "2026-12-13T10:38:46Z",
-   "feed_categories": [
-    "Companies",
-    "Crypto Ecosystems",
-    "Deals",
-    "Layer 1s",
-    "Markets",
-    "Metaverse & NFT",
-    "People",
-    "People",
-    "People",
-    "People",
-    "People",
-    "People",
-    "Policy",
-    "Token Projects",
-    "Bitcoin",
-    "Ethereum",
-    "News"
-   ],
-   "category_candidates": [
-    "CRYPTO_INDUSTRY"
-   ],
-   "matched_keywords": [
-    "ethereum"
    ],
    "category_origin": "rule_based_heuristic",
    "related_cluster_id": null,
