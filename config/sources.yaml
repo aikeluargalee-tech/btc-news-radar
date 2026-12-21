@@ -55,12 +55,20 @@ sources:
     needs_contact_user_agent: true
 
   - id: cftc_press_releases
-    name: "US CFTC â€” press releases"
+    name: "US CFTC — press releases"
     tier: T1
     type: OFFICIAL_RSS
     url: "https://www.cftc.gov/RSS/RSSGP/rssgp.xml"
-    enabled: false
-    status_note: DISABLED_PENDING_REVALIDATION
+    enabled: true
+    category_hints: [REGULATION_LEGAL]
+    summary_max_chars: 350
+
+  - id: cftc_enforcement
+    name: "US CFTC — enforcement releases"
+    tier: T1
+    type: OFFICIAL_RSS
+    url: "https://www.cftc.gov/RSS/RSSENF/rssenf.xml"
+    enabled: true
     category_hints: [REGULATION_LEGAL]
     summary_max_chars: 350
 
@@ -219,3 +227,68 @@ sources:
     enabled: true
     category_hints: [WHALE_TREASURY_FLOWS, ETF_INSTITUTIONAL]
     summary_max_chars: 0
+
+  # --- V1.2 Reactive Architecture Lightning T1/T2 Feeds (L10/L11/L13/L16) ---
+  - id: bitcoin_github_releases
+    name: "Bitcoin Core — GitHub releases (Atom)"
+    tier: T1
+    type: OFFICIAL_RSS
+    url: "https://github.com/bitcoin/bitcoin/releases.atom"
+    enabled: true
+    category_hints: [PROTOCOL_QUANTUM_SECURITY]
+    summary_max_chars: 350
+
+  - id: cloudflare_status
+    name: "Cloudflare — Incident & Outage Status"
+    tier: T1
+    type: OFFICIAL_RSS
+    url: "https://www.cloudflarestatus.com/history.rss"
+    enabled: true
+    category_hints: [CUSTODY_CYBERSECURITY]
+    summary_max_chars: 350
+
+  - id: aws_health_status
+    name: "AWS — Service Health Status"
+    tier: T1
+    type: OFFICIAL_RSS
+    url: "https://status.aws.amazon.com/rss/all.rss"
+    enabled: true
+    category_hints: [CUSTODY_CYBERSECURITY]
+    summary_max_chars: 350
+
+  - id: gcp_status
+    name: "Google Cloud — Service Health Status (Atom)"
+    tier: T1
+    type: OFFICIAL_RSS
+    url: "https://status.cloud.google.com/en/feed.atom"
+    enabled: true
+    category_hints: [CUSTODY_CYBERSECURITY]
+    summary_max_chars: 350
+
+  - id: ledger_status
+    name: "Ledger — Hardware Wallet & Service Status"
+    tier: T1
+    type: OFFICIAL_RSS
+    url: "https://status.ledger.com/history.rss"
+    enabled: true
+    category_hints: [CUSTODY_CYBERSECURITY, EXCHANGE_COUNTERPARTY]
+    summary_max_chars: 350
+
+  - id: trezor_blog
+    name: "Trezor — Official Blog & Security Updates"
+    tier: T2
+    type: PUBLISHER_RSS
+    url: "https://blog.trezor.io/feed"
+    enabled: true
+    category_hints: [CUSTODY_CYBERSECURITY]
+    summary_max_chars: 350
+
+  - id: bitcoin_github_advisories
+    name: "Bitcoin Core — GitHub Security Advisories (Atom)"
+    tier: T1
+    type: OFFICIAL_RSS
+    url: "https://github.com/bitcoin/bitcoin/security/advisories.atom"
+    enabled: false
+    status_note: DISABLED_PENDING_REVALIDATION
+    category_hints: [PROTOCOL_QUANTUM_SECURITY]
+    summary_max_chars: 350

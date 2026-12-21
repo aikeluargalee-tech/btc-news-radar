@@ -16,7 +16,9 @@ def test_real_configuration_is_valid():
                 "gn_macro_fed", "gn_stablecoin_liquidity", "gn_geopolitical_financial"):
         assert next(s for s in cfg.sources if s.id == sid).tier == "T3"
     cftc = next(s for s in cfg.sources if s.id == "cftc_press_releases")
-    assert cftc.enabled is False and cftc.status_note == "DISABLED_PENDING_REVALIDATION"
+    assert cftc.enabled is True and cftc.tier == "T1"
+    gh_adv = next(s for s in cfg.sources if s.id == "bitcoin_github_advisories")
+    assert gh_adv.enabled is False and gh_adv.status_note == "DISABLED_PENDING_REVALIDATION"
 
 
 def test_google_news_url_is_correctly_encoded():
