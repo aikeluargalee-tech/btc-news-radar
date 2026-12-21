@@ -329,6 +329,44 @@
   },
   {
    "schema_version": "1.0",
+   "item_id": "sha256:aef56859d336e4a6f6730fd045387d3230f1bbe285c6cdb6d53929d8fc5736d7",
+   "source": {
+    "source_id": "gn_macro_fed",
+    "name": "Google News â€” Fed, rates & macro",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%22Federal%20Reserve%22%20OR%20FOMC%20OR%20%22interest%20rates%22%20OR%20inflation%20OR%20%22jobs%20report%22%20OR%20%22Treasury%20yields%22%20OR%20%22dollar%20liquidity%22&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMi5AFBVV95cUxNQlQ3cnh1QjU0NnVrVHJ1WjZHYVBYU2s1bkd2OEhmcktUM2x6RnUzLWx3YW15Tmd3dnBXb0RNMEN2eEYxeHJORTJqYjhYWlhJQ3pmQ3hZQmRFdnNzVkZaM1Bfa0hpN3dKVW9NUTltNWhaam10WU0wUnJyVWFrWFlKcmxYbGc3TzhFZEFqbTRFc0s5cWppaWhsaHpiYmhfLVhrRmZHNHNwZDVjS3VHc3gwNV9WM0lERWt1RXVBbG1tUHBTaG9PZGpIZVpIUFRQZUJRazQtTVVMY2lXbHJPYWVNTmJOek4",
+   "title": "Federal Reserve Bank of Dallas: Outlook for Oil and Gas Explorati... - Industrial Info Resources",
+   "summary": null,
+   "publisher": "Industrial Info Resources",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQlQ3cnh1QjU0NnVrVHJ1WjZHYVBYU2s1bkd2OEhmcktUM2x6RnUzLWx3YW15Tmd3dnBXb0RNMEN2eEYxeHJORTJqYjhYWlhJQ3pmQ3hZQmRFdnNzVkZaM1Bfa0hpN3dKVW9NUTltNWhaam10WU0wUnJyVWFrWFlKcmxYbGc3TzhFZEFqbTRFc0s5cWppaWhsaHpiYmhfLVhrRmZHNHNwZDVjS3VHc3gwNV9WM0lERWt1RXVBbG1tUHBTaG9PZGpIZVpIUFRQZUJRazQtTVVMY2lXbHJPYWVNTmJOek4?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQlQ3cnh1QjU0NnVrVHJ1WjZHYVBYU2s1bkd2OEhmcktUM2x6RnUzLWx3YW15Tmd3dnBXb0RNMEN2eEYxeHJORTJqYjhYWlhJQ3pmQ3hZQmRFdnNzVkZaM1Bfa0hpN3dKVW9NUTltNWhaam10WU0wUnJyVWFrWFlKcmxYbGc3TzhFZEFqbTRFc0s5cWppaWhsaHpiYmhfLVhrRmZHNHNwZDVjS3VHc3gwNV9WM0lERWt1RXVBbG1tUHBTaG9PZGpIZVpIUFRQZUJRazQtTVVMY2lXbHJPYWVNTmJOek4?oc=5",
+   "published_at_raw": "Mon, 21 Dec 2026 08:31:21 GMT",
+   "published_at_utc": "2026-12-21T08:31:21Z",
+   "first_seen_at_utc": "2026-12-21T08:33:25Z",
+   "fetched_at_utc": "2026-12-21T08:33:25Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "MACRO_POLICY"
+   ],
+   "matched_keywords": [
+    "federal reserve"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:58b9275289961a68b7d7c48eaf5a4088aac45f988b0f78ea080a908fe95c11a3",
    "source": {
     "source_id": "theblock_all",
@@ -3979,7 +4017,7 @@
     "inflation"
    ],
    "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
+   "related_cluster_id": "cluster:7662cd67bda85d7e",
    "is_backfill": false,
    "first_run_baseline": false,
    "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
@@ -4426,6 +4464,46 @@
    "parse_status": "PARSED",
    "is_commentary_like": false,
    "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:b3a17b036d8715fe8f6e92ead4dd0ee2dfa8244616c83cfe2c394b39a6296dda",
+   "source": {
+    "source_id": "gn_macro_fed",
+    "name": "Google News â€” Fed, rates & macro",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%22Federal%20Reserve%22%20OR%20FOMC%20OR%20%22interest%20rates%22%20OR%20inflation%20OR%20%22jobs%20report%22%20OR%20%22Treasury%20yields%22%20OR%20%22dollar%20liquidity%22&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMixwFBVV95cUxNaGpER3FNNC1yMG04aWNNS0NkOWZJTTUzWF9sZVJsQ2RleHJLbUJ6cU40bmY1dk05ZWpyVEZWTHVBTHdOLUl2Q3prNTNiWGU5Mk1LdU13Sm9kdlZCZW9zNkR6X2h2cVhkXzd1M2dKcXFlMFJuVDRvQUt3bkViay1oeWRtR2xmZHI3YVd3X001cmZEMHF2SDJYcEZMZVhybDdwb2JndnJhSkJxbzFETFhaVE8ydVJSd2kwVEU4akNCMXpRVlRybTk4",
+   "title": "Gold rises on softer dollar ahead of key US inflation data - TradingView",
+   "summary": null,
+   "publisher": "TradingView",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaGpER3FNNC1yMG04aWNNS0NkOWZJTTUzWF9sZVJsQ2RleHJLbUJ6cU40bmY1dk05ZWpyVEZWTHVBTHdOLUl2Q3prNTNiWGU5Mk1LdU13Sm9kdlZCZW9zNkR6X2h2cVhkXzd1M2dKcXFlMFJuVDRvQUt3bkViay1oeWRtR2xmZHI3YVd3X001cmZEMHF2SDJYcEZMZVhybDdwb2JndnJhSkJxbzFETFhaVE8ydVJSd2kwVEU4akNCMXpRVlRybTk4?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaGpER3FNNC1yMG04aWNNS0NkOWZJTTUzWF9sZVJsQ2RleHJLbUJ6cU40bmY1dk05ZWpyVEZWTHVBTHdOLUl2Q3prNTNiWGU5Mk1LdU13Sm9kdlZCZW9zNkR6X2h2cVhkXzd1M2dKcXFlMFJuVDRvQUt3bkViay1oeWRtR2xmZHI3YVd3X001cmZEMHF2SDJYcEZMZVhybDdwb2JndnJhSkJxbzFETFhaVE8ydVJSd2kwVEU4akNCMXpRVlRybTk4?oc=5",
+   "published_at_raw": "Mon, 21 Dec 2026 02:17:00 GMT",
+   "published_at_utc": "2026-12-21T02:17:00Z",
+   "first_seen_at_utc": "2026-12-21T08:33:25Z",
+   "fetched_at_utc": "2026-12-21T08:33:25Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "MACRO_DATA_RELEASE"
+   ],
+   "matched_keywords": [
+    "inflation"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": "cluster:7662cd67bda85d7e",
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": true,
+   "matched_commentary_terms": [
+    "ahead of"
+   ]
   },
   {
    "schema_version": "1.0",
@@ -119318,93 +119396,6 @@
    ],
    "matched_keywords": [
     "ethereum"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": true,
-   "first_run_baseline": true,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
-  },
-  {
-   "schema_version": "1.0",
-   "item_id": "sha256:658b8e0a218395b50f91129baa02cfa7837b5e0d689ffbbd7364135d24596787",
-   "source": {
-    "source_id": "coindesk_all",
-    "name": "CoinDesk",
-    "tier": "T2",
-    "type": "PUBLISHER_RSS",
-    "feed_url": "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml"
-   },
-   "source_item_id": "92b9c728-f0c8-40a1-968c-d500d9079446",
-   "title": "Bitcoin nears record losing streak as quantum computing, AI selloff weigh on crypto",
-   "summary": null,
-   "publisher": "CoinDesk",
-   "author": "James Van Straten",
-   "original_url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto",
-   "canonical_url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto",
-   "published_at_raw": "Fri, 11 Dec 2026 11:02:33 +0000",
-   "published_at_utc": "2026-12-11T11:02:33Z",
-   "first_seen_at_utc": "2026-12-13T10:38:46Z",
-   "fetched_at_utc": "2026-12-13T10:38:46Z",
-   "feed_categories": [
-    "Markets",
-    "Bitcoin News",
-    "Markets",
-    "News"
-   ],
-   "category_candidates": [
-    "BTC_MARKET",
-    "PROTOCOL_QUANTUM_SECURITY",
-    "CRYPTO_INDUSTRY"
-   ],
-   "matched_keywords": [
-    "bitcoin",
-    "quantum",
-    "crypto"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": true,
-   "first_run_baseline": true,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
-  },
-  {
-   "schema_version": "1.0",
-   "item_id": "sha256:ac1df6350daa9fcb7cd681ad8d30cf5b4c7dd25bdf78cce40a080bd6193a4e5a",
-   "source": {
-    "source_id": "gn_crypto_regulation",
-    "name": "Google News — Crypto regulation & legal",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=%28Bitcoin%20OR%20crypto%29%20%28regulation%20OR%20SEC%20OR%20CFTC%20OR%20%22court%20ruling%22%20OR%20lawsuit%20OR%20legislation%29&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMisgFBVV95cUxPWUlDaUYzZ1RpV0Fib2s2LVJ6WG9JVmRhMUk2WWNBWk1DalJhd1RzU3JFak9CYWx4UUptZFA5N0wtY0NlYjZGajdSNEh0X0xFMUdVX1JKX0lWdjdvSTI3M0JPbGFHX3RGY2dSZURjTGdBeW9GQTl2LXNtZ2o1WG1GTl9wZnUxWUhvQXdYRUlsajA0UXUzRDVjSU5GM1hyTmZUSDlELXZmSmd2bnJCelppNEV3",
-   "title": "Quidax gets full SEC licence as Nigeria finally names its regulated crypto exchanges - Startup Fortune",
-   "summary": null,
-   "publisher": "Startup Fortune",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWUlDaUYzZ1RpV0Fib2s2LVJ6WG9JVmRhMUk2WWNBWk1DalJhd1RzU3JFak9CYWx4UUptZFA5N0wtY0NlYjZGajdSNEh0X0xFMUdVX1JKX0lWdjdvSTI3M0JPbGFHX3RGY2dSZURjTGdBeW9GQTl2LXNtZ2o1WG1GTl9wZnUxWUhvQXdYRUlsajA0UXUzRDVjSU5GM1hyTmZUSDlELXZmSmd2bnJCelppNEV3?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWUlDaUYzZ1RpV0Fib2s2LVJ6WG9JVmRhMUk2WWNBWk1DalJhd1RzU3JFak9CYWx4UUptZFA5N0wtY0NlYjZGajdSNEh0X0xFMUdVX1JKX0lWdjdvSTI3M0JPbGFHX3RGY2dSZURjTGdBeW9GQTl2LXNtZ2o1WG1GTl9wZnUxWUhvQXdYRUlsajA0UXUzRDVjSU5GM1hyTmZUSDlELXZmSmd2bnJCelppNEV3?oc=5",
-   "published_at_raw": "Fri, 11 Dec 2026 10:55:53 GMT",
-   "published_at_utc": "2026-12-11T10:55:53Z",
-   "first_seen_at_utc": "2026-12-13T10:38:46Z",
-   "fetched_at_utc": "2026-12-13T10:38:46Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "REGULATION_LEGAL",
-    "CRYPTO_INDUSTRY"
-   ],
-   "matched_keywords": [
-    "sec",
-    "crypto"
    ],
    "category_origin": "rule_based_heuristic",
    "related_cluster_id": null,
