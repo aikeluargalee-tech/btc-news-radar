@@ -283,6 +283,34 @@ sources:
     category_hints: [CUSTODY_CYBERSECURITY]
     summary_max_chars: 350
 
+  # --- V1.3 Reactive Architecture T08 (Energy/AI) & L14 (DOJ Seizures) T1 Feeds ---
+  - id: eia_today
+    name: "US EIA — Today in Energy"
+    tier: T1
+    type: OFFICIAL_RSS
+    url: "https://www.eia.gov/rss/todayinenergy.xml"
+    enabled: true
+    category_hints: [MACRO_POLICY]
+    summary_max_chars: 350
+
+  - id: eia_press
+    name: "US EIA — Press Releases"
+    tier: T1
+    type: OFFICIAL_RSS
+    url: "https://www.eia.gov/rss/press_rss.xml"
+    enabled: true
+    category_hints: [MACRO_POLICY]
+    summary_max_chars: 350
+
+  - id: doj_press
+    name: "US DOJ — Press Releases"
+    tier: T1
+    type: OFFICIAL_RSS
+    url: "https://www.justice.gov/news/rss?type=press_release&m=1"
+    enabled: true
+    category_hints: [REGULATION_LEGAL, WHALE_TREASURY_FLOWS]
+    summary_max_chars: 350
+
   - id: bitcoin_github_advisories
     name: "Bitcoin Core — GitHub Security Advisories (Atom)"
     tier: T1
