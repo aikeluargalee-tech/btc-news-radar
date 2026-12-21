@@ -289,7 +289,9 @@ sources:
     tier: T1
     type: OFFICIAL_RSS
     url: "https://www.eia.gov/rss/todayinenergy.xml"
-    enabled: true
+    enabled: false
+    status_note: DISABLED_PENDING_REVALIDATION
+    # HTTP 403 seen live on GitHub Actions runners; do not bypass.
     category_hints: [MACRO_POLICY]
     summary_max_chars: 350
 
@@ -298,7 +300,9 @@ sources:
     tier: T1
     type: OFFICIAL_RSS
     url: "https://www.eia.gov/rss/press_rss.xml"
-    enabled: true
+    enabled: false
+    status_note: DISABLED_PENDING_REVALIDATION
+    # HTTP 403 seen live on GitHub Actions runners; do not bypass.
     category_hints: [MACRO_POLICY]
     summary_max_chars: 350
 
