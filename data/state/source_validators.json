@@ -2,8 +2,8 @@
  "schema_version": "1.0",
  "validators": {
   "aws_health_status": {
-   "etag": "\"59fa4ff2d61896aa14d14d4f0aad39a9\"",
-   "last_modified": "Tue, 22 Dec 2026 02:53:36 GMT"
+   "etag": "\"6f1d98f3b91d8f6842de6baf499ea520\"",
+   "last_modified": "Tue, 22 Dec 2026 10:00:36 GMT"
   },
   "bitcoin_core_releases": {
    "etag": "\"6b0062d2-98a2c\"",
@@ -16,22 +16,22 @@
    "etag": "W/\"ce70d6576abedd51343978dff747d1a5-ssl\""
   },
   "cftc_enforcement": {
-   "etag": "W/\"1797885027\"",
-   "last_modified": "Mon, 21 Dec 2026 20:30:27 GMT"
+   "etag": "W/\"1797913828\"",
+   "last_modified": "Tue, 22 Dec 2026 04:30:28 GMT"
   },
   "cftc_press_releases": {
-   "etag": "W/\"1797885026\"",
-   "last_modified": "Mon, 21 Dec 2026 20:30:26 GMT"
+   "etag": "W/\"1797913827\"",
+   "last_modified": "Tue, 22 Dec 2026 04:30:27 GMT"
   },
   "cloudflare_status": {
-   "last_modified": "Tue, 22 Dec 2026 02:08:53 GMT"
+   "last_modified": "Tue, 22 Dec 2026 10:00:16 GMT"
   },
   "coinbase_status": {
-   "etag": "W/\"856cb4c58f3a587e892e7b4167cf48b7\""
+   "etag": "W/\"f355c4d62da19620de8cef855537cd87\""
   },
   "coindesk_all": {
-   "etag": "W/\"JVTfz6ABO-lDD9SyZTU1by-BeZh\"",
-   "last_modified": "Mon, 21 Dec 2026 20:52:58 GMT"
+   "etag": "W/\"Crf6BQH9UJE3t80lHUcpRsJMaD-\"",
+   "last_modified": "Tue, 22 Dec 2026 09:32:09 GMT"
   },
   "doj_press": {
    "etag": "\"1797906498\"",
@@ -46,25 +46,25 @@
    "last_modified": "Wed, 09 Dec 2026 19:00:03 GMT"
   },
   "gcp_status": {
-   "last_modified": "Tue, 22 Dec 2026 02:53:07 GMT"
+   "last_modified": "Tue, 22 Dec 2026 09:59:07 GMT"
   },
   "kraken_status": {
-   "etag": "W/\"7dbefaf04ac93eb0e0f26b9a881e4346\""
+   "etag": "W/\"1a5d347aa5a743577069d3fe3faee9e0\""
   },
   "ledger_status": {
-   "etag": "W/\"140e46f2616a5c58324508c7924b79f9\""
+   "etag": "W/\"a775e911b93de304468f00c490cfbb48\""
   },
   "nist_news": {
-   "etag": "\"1797906675-gzip\"",
-   "last_modified": "Tue, 22 Dec 2026 02:31:15 GMT"
+   "etag": "\"1797931885-gzip\"",
+   "last_modified": "Tue, 22 Dec 2026 09:31:25 GMT"
   },
   "sec_press_releases": {
-   "etag": "\"1797907504\"",
-   "last_modified": "Tue, 22 Dec 2026 02:45:04 GMT"
+   "etag": "\"1797933630\"",
+   "last_modified": "Tue, 22 Dec 2026 10:00:30 GMT"
   },
   "theblock_all": {
-   "etag": "W/\"a220301cc9ea515c5089c537bfec34e8\"",
-   "last_modified": "Mon, 21 Dec 2026 21:46:39 GMT"
+   "etag": "W/\"3095985e44ed0167b51ef5ef9529a268\"",
+   "last_modified": "Tue, 22 Dec 2026 07:43:19 GMT"
   }
  }
 }
