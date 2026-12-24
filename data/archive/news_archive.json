@@ -221,6 +221,163 @@
   },
   {
    "schema_version": "1.0",
+   "item_id": "sha256:54ac5ea275fd423173ab36355e8bd72bcd0b19d8bbf1b5c38d6488a62ebb6e3f",
+   "source": {
+    "source_id": "theblock_all",
+    "name": "The Block",
+    "tier": "T2",
+    "type": "PUBLISHER_RSS",
+    "feed_url": "https://www.theblock.co/rss.xml"
+   },
+   "source_item_id": "bda8d539-401f-5d61-af7f-4416517df691",
+   "title": "The year in data: 5 charts that show how crypto changed in 2026",
+   "summary": "Tracking crypto's biggest shifts, from ETF withdrawals and stalled stablecoin growth to prediction market records and corporate treasuries.",
+   "publisher": "The Block",
+   "author": "James Hunt",
+   "original_url": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
+   "canonical_url": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
+   "published_at_raw": "Thu, 24 Dec 2026 20:01:02 +0000",
+   "published_at_utc": "2026-12-24T20:01:02Z",
+   "first_seen_at_utc": "2026-12-24T21:15:04Z",
+   "fetched_at_utc": "2026-12-24T21:15:04Z",
+   "feed_categories": [
+    "Crypto Ecosystems",
+    "DeFi",
+    "Funds",
+    "Layer 1s",
+    "Markets",
+    "Public Equities",
+    "Stablecoins",
+    "Token Projects",
+    "Web3",
+    "Bitcoin",
+    "Bitcoin ETF",
+    "Crypto Treasuries",
+    "Prediction Markets",
+    "Tokenization",
+    "News"
+   ],
+   "category_candidates": [
+    "ETF_INSTITUTIONAL",
+    "EXCHANGE_COUNTERPARTY",
+    "STABLECOIN_LIQUIDITY",
+    "CRYPTO_INDUSTRY"
+   ],
+   "matched_keywords": [
+    "etf",
+    "withdrawals",
+    "stablecoin",
+    "crypto"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:78ddadc93cdb8615708f425c116c8a909ec584ff9b632054ad6917fd96741db1",
+   "source": {
+    "source_id": "theblock_all",
+    "name": "The Block",
+    "tier": "T2",
+    "type": "PUBLISHER_RSS",
+    "feed_url": "https://www.theblock.co/rss.xml"
+   },
+   "source_item_id": "1f022c30-f6fb-5856-80d4-326d6a632934",
+   "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+   "summary": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
+   "publisher": "The Block",
+   "author": "Kyle Baird",
+   "original_url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+   "canonical_url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+   "published_at_raw": "Thu, 24 Dec 2026 17:01:02 +0000",
+   "published_at_utc": "2026-12-24T17:01:02Z",
+   "first_seen_at_utc": "2026-12-24T21:15:04Z",
+   "fetched_at_utc": "2026-12-24T21:15:04Z",
+   "feed_categories": [
+    "Companies",
+    "Crypto Ecosystems",
+    "DeFi",
+    "Funds",
+    "Markets",
+    "Privacy",
+    "Hyperliquid",
+    "Solana ETF",
+    "XRP ETF",
+    "Zcash",
+    "News"
+   ],
+   "category_candidates": [
+    "ETF_INSTITUTIONAL",
+    "CRYPTO_INDUSTRY"
+   ],
+   "matched_keywords": [
+    "etf",
+    "etfs",
+    "altcoin"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:0bfdcdb735787444cb8e28cdcae36e3cd6a0bee414a383b89453cfacee19a420",
+   "source": {
+    "source_id": "theblock_all",
+    "name": "The Block",
+    "tier": "T2",
+    "type": "PUBLISHER_RSS",
+    "feed_url": "https://www.theblock.co/rss.xml"
+   },
+   "source_item_id": "75f1a7a3-84f3-52a2-a02d-5ad74ed95764",
+   "title": "One Token Is a Third of Tokenized Commodities",
+   "summary": "One Share, Two Formats SEC staff opened a path last week for the same security to exist as both a traditional share and a token, with investors free to switch between the two. The first letter came on Dec. 15. It lets WisdomTree offer tokenized and traditional shares inside a single ETF. The shares have […]",
+   "publisher": "The Block",
+   "author": "Ian Devendorf",
+   "original_url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
+   "canonical_url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
+   "published_at_raw": "Thu, 24 Dec 2026 17:00:00 +0000",
+   "published_at_utc": "2026-12-24T17:00:00Z",
+   "first_seen_at_utc": "2026-12-24T21:15:04Z",
+   "fetched_at_utc": "2026-12-24T21:15:04Z",
+   "feed_categories": [
+    "News"
+   ],
+   "category_candidates": [
+    "ETF_INSTITUTIONAL",
+    "REGULATION_LEGAL",
+    "CRYPTO_INDUSTRY"
+   ],
+   "matched_keywords": [
+    "etf",
+    "sec",
+    "token"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:9f9d44f462219d18b966bdd4730d286eb87159a8ad6dc04029a4a3e661e70c88",
    "source": {
     "source_id": "gn_btc_etf_institutional",
@@ -118661,126 +118818,6 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZmRBT0RTQlZobTd6SHFQajJFd2p3UnJhcHBha08wZzVwcWR0alVtdmJrNXZoMThEbmRjVFhRbEhqblp0cmxCNzBlTzNKWGFvN0huajg0dEhLZk1NTU8xQk9zXy1IT3AwMzFlQzNmR1lLUXhGZlI3OHU0Y0RyZGJoencydGJhQTVDRXJpamJkNFVkQ05JMDZkbUZpTU53aWxlazh4X3J6VklhWTdfeHdVdWRTeUw4UnNTb1RhS0Y4ZHQ2bjlSaW94cVhYd3kxcGU5TkktamotSXl5UGxzc2I1VWZPZV9UWUxfTHdMaEhQVjNsamtRYW9lY1VxS0J5Zw?oc=5",
    "published_at_raw": "Thu, 17 Dec 2026 16:00:00 GMT",
    "published_at_utc": "2026-12-17T16:00:00Z",
-   "first_seen_at_utc": "2026-12-17T16:52:52Z",
-   "fetched_at_utc": "2026-12-17T16:52:52Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "PROTOCOL_QUANTUM_SECURITY"
-   ],
-   "matched_keywords": [
-    "quantum",
-    "post-quantum"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
-  },
-  {
-   "schema_version": "1.0",
-   "item_id": "sha256:49d4d29b618c752c2258c4d6fd9798bd62422e74433a7f0a35076fa897b5a78c",
-   "source": {
-    "source_id": "gn_btc_protocol_quantum",
-    "name": "Google News — Bitcoin protocol, CVEs & quantum risk",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=%28Bitcoin%20OR%20cryptography%29%20%28%22consensus%20bug%22%20OR%20CVE%20OR%20BIP%20OR%20%22chain%20split%22%20OR%20%22quantum%20computing%22%20OR%20%22post-quantum%22%20OR%20ECDSA%29&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMi5AFBVV95cUxPLVh6UjJVdHBJVWlBUlhJMGRzUkotUUZoZUdzTmtVeHdEcVRuYS1sZDVKSUpqYnBmY1RJVjU4a3NJd2hZcHBqWWhTZGNTUGpYYjFJYUhmaEl1Y25QN3A4dFIyNFVxazBDMU1kaU00YjlPeGtSdUYxV094ZU9LUWlLRmJKWWV3YmhuaHplU0Vxb2tlQmUtbnBfV1B4V09RbDlkTlVBLXFZOUJtd0VQTVZ6eU1SQ01TY3hxNTNnV1ZNWjR6YWwyZ1VVbEpuLUJnSE8tMU1ORk5BaEkwdl96eURZYVUwLTE",
-   "title": "Greentech Quantum Safe Hydrogen Technology Platform Solutions - Fuel Cells Works",
-   "summary": null,
-   "publisher": "Fuel Cells Works",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPLVh6UjJVdHBJVWlBUlhJMGRzUkotUUZoZUdzTmtVeHdEcVRuYS1sZDVKSUpqYnBmY1RJVjU4a3NJd2hZcHBqWWhTZGNTUGpYYjFJYUhmaEl1Y25QN3A4dFIyNFVxazBDMU1kaU00YjlPeGtSdUYxV094ZU9LUWlLRmJKWWV3YmhuaHplU0Vxb2tlQmUtbnBfV1B4V09RbDlkTlVBLXFZOUJtd0VQTVZ6eU1SQ01TY3hxNTNnV1ZNWjR6YWwyZ1VVbEpuLUJnSE8tMU1ORk5BaEkwdl96eURZYVUwLTE?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPLVh6UjJVdHBJVWlBUlhJMGRzUkotUUZoZUdzTmtVeHdEcVRuYS1sZDVKSUpqYnBmY1RJVjU4a3NJd2hZcHBqWWhTZGNTUGpYYjFJYUhmaEl1Y25QN3A4dFIyNFVxazBDMU1kaU00YjlPeGtSdUYxV094ZU9LUWlLRmJKWWV3YmhuaHplU0Vxb2tlQmUtbnBfV1B4V09RbDlkTlVBLXFZOUJtd0VQTVZ6eU1SQ01TY3hxNTNnV1ZNWjR6YWwyZ1VVbEpuLUJnSE8tMU1ORk5BaEkwdl96eURZYVUwLTE?oc=5",
-   "published_at_raw": "Thu, 17 Dec 2026 15:55:00 GMT",
-   "published_at_utc": "2026-12-17T15:55:00Z",
-   "first_seen_at_utc": "2026-12-18T00:27:47Z",
-   "fetched_at_utc": "2026-12-18T00:27:47Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "PROTOCOL_QUANTUM_SECURITY"
-   ],
-   "matched_keywords": [
-    "quantum"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
-  },
-  {
-   "schema_version": "1.0",
-   "item_id": "sha256:40c7beac3d8626ab6bd60e4636bb964dc9a7e48e17eda86d81763ca4ff1277ab",
-   "source": {
-    "source_id": "gn_btc_protocol_quantum",
-    "name": "Google News — Bitcoin protocol, CVEs & quantum risk",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=%28Bitcoin%20OR%20cryptography%29%20%28%22consensus%20bug%22%20OR%20CVE%20OR%20BIP%20OR%20%22chain%20split%22%20OR%20%22quantum%20computing%22%20OR%20%22post-quantum%22%20OR%20ECDSA%29&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMivgFBVV95cUxPdUlFaHBJZkZIYWFMWU54SDhLZVp0blZOS1dEcm14dFRpOGktRmlKOWhUZmI3Y0dSUFFuSHpJdzBRNnVPQmpESVc5ajNseG1Wd0JRU09KVlh0VHYyZ2hYTEtiaWJnUDIyMXpRUmVIUUc2Y3FlM1BsREszdHE3LWVueGFXTzVBRDBmc2ttRm9xQ2ZtaU9idlhKMHdMTGZYN2dYcDRjcFFVZUszWFQ5UEVsM3NhOFFtSjZwZ3JPcDhn",
-   "title": "Strategy CEO Suggested That Bitcoin Could Transition To Post-Quantum Cryptography in Early 2027 - Incrypted",
-   "summary": null,
-   "publisher": "Incrypted",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdUlFaHBJZkZIYWFMWU54SDhLZVp0blZOS1dEcm14dFRpOGktRmlKOWhUZmI3Y0dSUFFuSHpJdzBRNnVPQmpESVc5ajNseG1Wd0JRU09KVlh0VHYyZ2hYTEtiaWJnUDIyMXpRUmVIUUc2Y3FlM1BsREszdHE3LWVueGFXTzVBRDBmc2ttRm9xQ2ZtaU9idlhKMHdMTGZYN2dYcDRjcFFVZUszWFQ5UEVsM3NhOFFtSjZwZ3JPcDhn?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdUlFaHBJZkZIYWFMWU54SDhLZVp0blZOS1dEcm14dFRpOGktRmlKOWhUZmI3Y0dSUFFuSHpJdzBRNnVPQmpESVc5ajNseG1Wd0JRU09KVlh0VHYyZ2hYTEtiaWJnUDIyMXpRUmVIUUc2Y3FlM1BsREszdHE3LWVueGFXTzVBRDBmc2ttRm9xQ2ZtaU9idlhKMHdMTGZYN2dYcDRjcFFVZUszWFQ5UEVsM3NhOFFtSjZwZ3JPcDhn?oc=5",
-   "published_at_raw": "Thu, 17 Dec 2026 15:52:56 GMT",
-   "published_at_utc": "2026-12-17T15:52:56Z",
-   "first_seen_at_utc": "2026-12-17T16:52:52Z",
-   "fetched_at_utc": "2026-12-17T16:52:52Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "BTC_MARKET",
-    "PROTOCOL_QUANTUM_SECURITY"
-   ],
-   "matched_keywords": [
-    "bitcoin",
-    "quantum",
-    "post-quantum"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": true,
-   "matched_commentary_terms": [
-    "could"
-   ]
-  },
-  {
-   "schema_version": "1.0",
-   "item_id": "sha256:32bc80dc4c69a3aeeca9a25145ceec5b4d441b1bf532d37f364516a3d27dde5f",
-   "source": {
-    "source_id": "gn_btc_protocol_quantum",
-    "name": "Google News — Bitcoin protocol, CVEs & quantum risk",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=%28Bitcoin%20OR%20cryptography%29%20%28%22consensus%20bug%22%20OR%20CVE%20OR%20BIP%20OR%20%22chain%20split%22%20OR%20%22quantum%20computing%22%20OR%20%22post-quantum%22%20OR%20ECDSA%29&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMiqwFBVV95cUxOb3ZHR185a0dTaFItWEdQT3VkWjVzNkNYRlMxdGZkNzJMdWxWTXlBY21oRlp0TlBQS0lES3NsU3A0M2pmYjZzWXdoRkhfQ19Yc1U1bXQxSHF5VTI0bGtXVnNqcFFYS0VYbnpxM3NIQ2ZzdEk5cXFaRDVFUnllOWJjSTdId3JsWDYzZElaRTlmSmk3Qy16d21wLURyV05ZZ2RHOW1VTU1RU2dDbVE",
-   "title": "4 safeguards to put in place while migrating to post-quantum encryption - SC Media",
-   "summary": null,
-   "publisher": "SC Media",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb3ZHR185a0dTaFItWEdQT3VkWjVzNkNYRlMxdGZkNzJMdWxWTXlBY21oRlp0TlBQS0lES3NsU3A0M2pmYjZzWXdoRkhfQ19Yc1U1bXQxSHF5VTI0bGtXVnNqcFFYS0VYbnpxM3NIQ2ZzdEk5cXFaRDVFUnllOWJjSTdId3JsWDYzZElaRTlmSmk3Qy16d21wLURyV05ZZ2RHOW1VTU1RU2dDbVE?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb3ZHR185a0dTaFItWEdQT3VkWjVzNkNYRlMxdGZkNzJMdWxWTXlBY21oRlp0TlBQS0lES3NsU3A0M2pmYjZzWXdoRkhfQ19Yc1U1bXQxSHF5VTI0bGtXVnNqcFFYS0VYbnpxM3NIQ2ZzdEk5cXFaRDVFUnllOWJjSTdId3JsWDYzZElaRTlmSmk3Qy16d21wLURyV05ZZ2RHOW1VTU1RU2dDbVE?oc=5",
-   "published_at_raw": "Thu, 17 Dec 2026 15:49:35 GMT",
-   "published_at_utc": "2026-12-17T15:49:35Z",
    "first_seen_at_utc": "2026-12-17T16:52:52Z",
    "fetched_at_utc": "2026-12-17T16:52:52Z",
    "feed_categories": [],
