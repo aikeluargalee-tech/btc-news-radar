@@ -2,8 +2,8 @@
  "schema_version": "1.0",
  "validators": {
   "aws_health_status": {
-   "etag": "\"e4eac069d9091456947b7935a9f23c52\"",
-   "last_modified": "Wed, 23 Dec 2026 21:38:16 GMT"
+   "etag": "\"d58ac2ebf6ba2b1ec90f30355012ae82\"",
+   "last_modified": "Thu, 24 Dec 2026 01:58:36 GMT"
   },
   "bitcoin_core_releases": {
    "etag": "\"6b0062d2-98a2c\"",
@@ -24,7 +24,7 @@
    "last_modified": "Wed, 23 Dec 2026 20:29:50 GMT"
   },
   "cloudflare_status": {
-   "last_modified": "Wed, 23 Dec 2026 18:46:16 GMT"
+   "last_modified": "Wed, 23 Dec 2026 22:48:53 GMT"
   },
   "coinbase_status": {
    "etag": "W/\"0c2c8d6b039c262afd5a7447a56822f8\""
@@ -34,8 +34,8 @@
    "last_modified": "Wed, 23 Dec 2026 12:56:21 GMT"
   },
   "doj_press": {
-   "etag": "\"1798041377\"",
-   "last_modified": "Wed, 23 Dec 2026 15:56:17 GMT"
+   "etag": "\"1798075456\"",
+   "last_modified": "Thu, 24 Dec 2026 01:24:16 GMT"
   },
   "fed_all_releases": {
    "etag": "W/\"3647f3478e91dd1:0\"",
@@ -46,25 +46,25 @@
    "last_modified": "Wed, 09 Dec 2026 19:00:03 GMT"
   },
   "gcp_status": {
-   "last_modified": "Wed, 23 Dec 2026 21:38:05 GMT"
+   "last_modified": "Thu, 24 Dec 2026 01:57:18 GMT"
   },
   "kraken_status": {
-   "etag": "W/\"7936e606a229ffd23fb20915cf20e430\""
+   "etag": "W/\"4f1230f2cbc0ff1ce4851e3bce01a64c\""
   },
   "ledger_status": {
-   "etag": "W/\"032959235b52c25bdefa0462b95ef94d\""
+   "etag": "W/\"3003230e16c1bdb90222c7524eac42bc\""
   },
   "nist_news": {
-   "etag": "\"1798061464-gzip\"",
-   "last_modified": "Wed, 23 Dec 2026 21:31:04 GMT"
+   "etag": "\"1798075862-gzip\"",
+   "last_modified": "Thu, 24 Dec 2026 01:31:02 GMT"
   },
   "sec_press_releases": {
-   "etag": "\"1798061306\"",
-   "last_modified": "Wed, 23 Dec 2026 21:28:26 GMT"
+   "etag": "\"1798073289\"",
+   "last_modified": "Thu, 24 Dec 2026 00:48:09 GMT"
   },
   "theblock_all": {
-   "etag": "W/\"705f5dc4ca3f846758aea7c1b3cb8834\"",
-   "last_modified": "Wed, 23 Dec 2026 21:12:47 GMT"
+   "etag": "W/\"be36f96a255ff55588b9a98ad26e6b63\"",
+   "last_modified": "Wed, 23 Dec 2026 23:31:02 GMT"
   }
  }
 }
