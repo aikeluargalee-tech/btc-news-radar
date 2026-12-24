@@ -2,8 +2,8 @@
  "schema_version": "1.0",
  "validators": {
   "aws_health_status": {
-   "etag": "\"786546a90974b950e0513a679e796d2a\"",
-   "last_modified": "Thu, 24 Dec 2026 08:41:16 GMT"
+   "etag": "\"d14c07b8f1464121096eac7e764b8d69\"",
+   "last_modified": "Thu, 24 Dec 2026 15:56:36 GMT"
   },
   "bitcoin_core_releases": {
    "etag": "\"6b0062d2-98a2c\"",
@@ -16,22 +16,22 @@
    "etag": "W/\"bf017c4716652c958503bfebd2387db7-ssl\""
   },
   "cftc_enforcement": {
-   "etag": "W/\"1798086596\"",
-   "last_modified": "Thu, 24 Dec 2026 04:29:56 GMT"
+   "etag": "W/\"1798127395\"",
+   "last_modified": "Thu, 24 Dec 2026 15:49:55 GMT"
   },
   "cftc_press_releases": {
-   "etag": "W/\"1798086439\"",
-   "last_modified": "Thu, 24 Dec 2026 04:27:19 GMT"
+   "etag": "W/\"1798127395\"",
+   "last_modified": "Thu, 24 Dec 2026 15:49:55 GMT"
   },
   "cloudflare_status": {
-   "last_modified": "Thu, 24 Dec 2026 07:01:16 GMT"
+   "last_modified": "Thu, 24 Dec 2026 15:00:21 GMT"
   },
   "coinbase_status": {
    "etag": "W/\"0c2c8d6b039c262afd5a7447a56822f8\""
   },
   "coindesk_all": {
-   "etag": "W/\"AfwgUSncvvkKRUfSqNg9W1_hOqN\"",
-   "last_modified": "Thu, 24 Dec 2026 07:41:12 GMT"
+   "etag": "W/\"8TPBl8dnJIz41Fmy8jBNJ_SyBPH\"",
+   "last_modified": "Thu, 24 Dec 2026 13:17:43 GMT"
   },
   "doj_press": {
    "etag": "\"1798081817\"",
@@ -46,25 +46,25 @@
    "last_modified": "Wed, 09 Dec 2026 19:00:03 GMT"
   },
   "gcp_status": {
-   "last_modified": "Thu, 24 Dec 2026 08:41:05 GMT"
+   "last_modified": "Thu, 24 Dec 2026 15:56:05 GMT"
   },
   "kraken_status": {
-   "etag": "W/\"af9dd4b713740168973e07f3fb5a2712\""
+   "etag": "W/\"165d5f4a89fc363593f80f43eb12d67d\""
   },
   "ledger_status": {
-   "etag": "W/\"1e8546adac908d71dcfda02cd064af04\""
+   "etag": "W/\"72e095cacad5f758569d88c69fac828d\""
   },
   "nist_news": {
-   "etag": "\"1798101077-gzip\"",
-   "last_modified": "Thu, 24 Dec 2026 08:31:17 GMT"
+   "etag": "\"1798126230-gzip\"",
+   "last_modified": "Thu, 24 Dec 2026 15:30:30 GMT"
   },
   "sec_press_releases": {
-   "etag": "\"1798073289\"",
-   "last_modified": "Thu, 24 Dec 2026 00:48:09 GMT"
+   "etag": "\"1798126392\"",
+   "last_modified": "Thu, 24 Dec 2026 15:33:12 GMT"
   },
   "theblock_all": {
-   "etag": "W/\"3f1478859b8a4486b0f79c58a1149b39\"",
-   "last_modified": "Thu, 24 Dec 2026 08:25:11 GMT"
+   "etag": "W/\"b9b04cc3674760fba74c72b83d56b9fc\"",
+   "last_modified": "Thu, 24 Dec 2026 14:01:02 GMT"
   }
  }
 }
