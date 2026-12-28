@@ -30,8 +30,16 @@ class RunResult:
 
 
 def sort_time(item: dict) -> str:
-    """Timestamp used to order items: publication time, else first-seen time (never invented)."""
-    return item.get("published_at_utc") or item["first_seen_at_utc"]
+    """Timestamp used to order items: publication time clamped to first-seen time.
+
+    Future-dated items (e.g. scheduled maintenance windows) stay in their own slot
+    instead of pinning permanently above real breaking news. Stored fields are unchanged.
+    """
+    pub = item.get("published_at_utc")
+    seen = item["first_seen_at_utc"]
+    if not pub or pub > seen:
+        return seen
+    return pub
 
 
 def sort_items(items: list[dict]) -> list[dict]:
@@ -195,6 +203,21 @@ def run_once(config: Config, now: datetime | None = None, client: HttpClient | N
     merged = sort_items(archive + new_items)
     merged = [i for i in merged
               if (parse_iso_z(sort_time(i)) or now) >= retention_cutoff]
+    # Per-source T3 cap prevents high-volume Google News feeds from evicting T1/T2 items.
+    t3_cap = s.get("retention", "t3_max_items_per_source")
+    if t3_cap is not None:
+        t3_counts: dict[str, int] = {}
+        capped: list[dict] = []
+        for it in merged:
+            src_obj = it.get("source") or {}
+            if src_obj.get("tier") == "T3":
+                sid = src_obj.get("source_id", "")
+                n = t3_counts.get(sid, 0)
+                if n >= int(t3_cap):
+                    continue
+                t3_counts[sid] = n + 1
+            capped.append(it)
+        merged = capped
     merged = merged[: int(s.get("retention", "archive_max_items"))]
     seen = prune_seen(seen, now, int(s.get("retention", "seen_id_days")), int(s.get("retention", "seen_id_max")))
 

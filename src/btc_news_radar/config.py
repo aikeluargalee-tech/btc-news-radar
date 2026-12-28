@@ -131,6 +131,9 @@ def validate_settings(raw: dict) -> None:
         _require(isinstance(ret.get(key), int) and ret[key] > 0, f"settings.yaml: retention.{key} must be a positive integer")
     _require(ret["seen_id_days"] >= ret["archive_days"],
              "settings.yaml: retention.seen_id_days must be >= archive_days (prevents re-collecting pruned items)")
+    if "t3_max_items_per_source" in ret:
+        _require(isinstance(ret["t3_max_items_per_source"], int) and ret["t3_max_items_per_source"] > 0,
+                 "settings.yaml: retention.t3_max_items_per_source must be a positive integer")
     base = raw["collection"].get("baseline_items_per_source")
     _require(isinstance(base, int) and 0 < base <= 100, "settings.yaml: collection.baseline_items_per_source must be 1-100")
     cats = raw["categories"]

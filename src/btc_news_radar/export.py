@@ -11,7 +11,7 @@ from btc_news_radar.config import Config
 from btc_news_radar.health import SourceRecord, status_message, summarise
 from btc_news_radar.normalise import iso_z, parse_iso_z
 
-SORTED_BY = "published_at_utc, else first_seen_at_utc (newest first)"
+SORTED_BY = "min(published_at_utc, first_seen_at_utc), else first_seen_at_utc (newest first)"
 PUBLIC_FILES = ("latest_news.json", "news_archive.json", "collector_status.json", "source_health.json")
 
 
@@ -37,7 +37,11 @@ def _public_item(item: dict) -> dict:
 
 
 def _sort_time(item: dict) -> str:
-    return item.get("published_at_utc") or item["first_seen_at_utc"]
+    pub = item.get("published_at_utc")
+    seen = item["first_seen_at_utc"]
+    if not pub or pub > seen:
+        return seen
+    return pub
 
 
 def _workflow_run_url() -> str | None:

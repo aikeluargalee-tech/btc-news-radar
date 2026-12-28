@@ -114,7 +114,7 @@ sources:
     name: "Google News â€” Crypto exchange risk"
     tier: T3
     type: GOOGLE_NEWS_RSS
-    query: "crypto exchange (insolvency OR bankruptcy OR \"withdrawals suspended\" OR hack OR exploit OR \"proof of reserves\" OR outage)"
+    query: "crypto exchange (insolvency OR bankruptcy OR \"withdrawals suspended\" OR hack OR exploit OR \"proof of reserves\" OR outage OR \"bad debt\" OR \"lending halt\" OR \"collateral call\")"
     enabled: true
     category_hints: [EXCHANGE_COUNTERPARTY]
     summary_max_chars: 0
@@ -223,7 +223,7 @@ sources:
     name: "Google News â€” Bitcoin treasury flows & forced selling"
     tier: T3
     type: GOOGLE_NEWS_RSS
-    query: "Bitcoin (\"Mt Gox\" OR \"DOJ\" OR \"seized bitcoin\" OR \"treasury reserve\" OR \"forced selling\" OR \"miner capitulation\" OR \"sovereign\" sell)"
+    query: "Bitcoin (\"Mt Gox\" OR \"DOJ\" OR \"seized bitcoin\" OR \"treasury reserve\" OR \"forced selling\" OR \"miner capitulation\" OR \"sovereign\" sell OR \"pledged bitcoin\" OR \"margin loan\" OR \"btc-backed loan\")"
     enabled: true
     category_hints: [WHALE_TREASURY_FLOWS, ETF_INSTITUTIONAL]
     summary_max_chars: 0
@@ -324,3 +324,40 @@ sources:
     status_note: DISABLED_PENDING_REVALIDATION
     category_hints: [PROTOCOL_QUANTUM_SECURITY]
     summary_max_chars: 350
+
+  # --- Targeted BTC 2027 audit gap-fill discovery feeds (T3) ------------------
+  - id: gn_fx_yen_boj
+    name: "Google News — Yen surge, BoJ & FX intervention"
+    tier: T3
+    type: GOOGLE_NEWS_RSS
+    query: "(\"Bank of Japan\" OR BoJ OR yen OR \"USD/JPY\") (\"rate hike\" OR intervention OR \"carry trade\" OR surge OR plunge OR Ueda)"
+    enabled: true
+    category_hints: [MACRO_POLICY, GEOPOLITICAL_SYSTEMIC]
+    summary_max_chars: 0
+
+  - id: gn_ai_tech_equity_stress
+    name: "Google News — AI & mega-cap tech equity stress"
+    tier: T3
+    type: GOOGLE_NEWS_RSS
+    query: "(\"AI stocks\" OR Nvidia OR Nasdaq OR hyperscaler) (selloff OR rout OR bubble OR crash OR capex)"
+    enabled: true
+    category_hints: [GEOPOLITICAL_SYSTEMIC]
+    summary_max_chars: 0
+
+  - id: gn_crypto_fake_announcements
+    name: "Google News — Fake announcements & compromised accounts"
+    tier: T3
+    type: GOOGLE_NEWS_RSS
+    query: "(Bitcoin OR crypto OR SEC OR exchange) (\"fake announcement\" OR hoax OR \"compromised account\" OR spoofed OR deepfake OR \"false report\")"
+    enabled: true
+    category_hints: [CUSTODY_CYBERSECURITY, EXCHANGE_COUNTERPARTY]
+    summary_max_chars: 0
+
+  - id: gn_btc_mining_disruption
+    name: "Google News — Bitcoin mining disruption & curtailment"
+    tier: T3
+    type: GOOGLE_NEWS_RSS
+    query: "Bitcoin (\"mining ban\" OR \"hashrate drop\" OR \"grid curtailment\" OR \"mining pool outage\" OR \"miner shutdown\")"
+    enabled: true
+    category_hints: [BTC_MARKET]
+    summary_max_chars: 0

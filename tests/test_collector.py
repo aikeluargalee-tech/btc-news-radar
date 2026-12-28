@@ -215,3 +215,43 @@ def test_commentary_style_tagging_is_non_destructive_and_respects_overrides():
     assert cat.classify_headline_style("CPI report in May 2027 comes in line") == (False, [])
     assert cat.classify_headline_style("Federal Reserve releases FOMC statement") == (False, [])
     assert cat.classify_headline_style(None) == (False, [])
+
+
+def test_future_dated_item_is_clamped_for_sorting_without_mutating_pub_date():
+    from btc_news_radar.collector import sort_items
+    future = {
+        "item_id": "sha256:" + "1" * 64,
+        "published_at_utc": "2027-01-26T07:00:00Z",
+        "first_seen_at_utc": "2026-12-27T01:00:00Z",
+    }
+    recent = {
+        "item_id": "sha256:" + "2" * 64,
+        "published_at_utc": "2026-12-28T05:00:00Z",
+        "first_seen_at_utc": "2026-12-28T05:30:00Z",
+    }
+    ordered = sort_items([future, recent])
+    assert [i["item_id"] for i in ordered] == [recent["item_id"], future["item_id"]]
+    assert future["published_at_utc"] == "2027-01-26T07:00:00Z"  # provenance preserved untouched
+
+
+def test_t3_per_source_cap_protects_t1_and_t2_items(project):
+    sources = [
+        {"id": "src_t1", "name": "Official", "tier": "T1", "type": "OFFICIAL_RSS",
+         "url": "https://feeds.example.test/atom.xml", "enabled": True,
+         "category_hints": [], "summary_max_chars": 350},
+        {"id": "src_t3", "name": "Discovery", "tier": "T3", "type": "GOOGLE_NEWS_RSS",
+         "query": "bitcoin", "enabled": True,
+         "category_hints": [], "summary_max_chars": 0},
+    ]
+    cfg = project(sources=sources, settings_patch={"retention": {"t3_max_items_per_source": 1, "archive_max_items": 10}})
+    t3_url = cfg.sources[1].url
+    routes = {
+        "https://feeds.example.test/atom.xml": [ok(fixture_bytes("atom_sample.xml"), **{"Content-Type": "application/atom+xml"})],
+        t3_url: [ok(fixture_bytes("google_news_sample.xml"))],
+    }
+    run(cfg, FakeNet(routes))
+    items = state_store.load_archive(cfg.archive_path)
+    t1_items = [i for i in items if i["source"]["source_id"] == "src_t1"]
+    t3_items = [i for i in items if i["source"]["source_id"] == "src_t3"]
+    assert len(t1_items) == 2   # both T1 items kept untouched
+    assert len(t3_items) == 1   # T3 capped to newest 1 item
