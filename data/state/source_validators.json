@@ -2,8 +2,8 @@
  "schema_version": "1.0",
  "validators": {
   "aws_health_status": {
-   "etag": "\"995680663922ff8446ba667d524001f9\"",
-   "last_modified": "Mon, 28 Dec 2026 05:57:36 GMT"
+   "etag": "\"9d1bca4fb4d331a286f1f1d1bcd09edb\"",
+   "last_modified": "Mon, 28 Dec 2026 07:26:36 GMT"
   },
   "bitcoin_core_releases": {
    "etag": "\"6b0062d2-98a2c\"",
@@ -30,12 +30,12 @@
    "etag": "W/\"601d09e8f62e5abe82e9c2a8265747dd\""
   },
   "coindesk_all": {
-   "etag": "W/\"HKgIcXTI7DVrrn5eVNXFAD2Og1J\"",
-   "last_modified": "Mon, 28 Dec 2026 05:31:28 GMT"
+   "etag": "W/\"msZfPSlAU3QkWlLE7pmTI0WEQHD\"",
+   "last_modified": "Mon, 28 Dec 2026 07:07:51 GMT"
   },
   "doj_press": {
-   "etag": "\"1798315097\"",
-   "last_modified": "Sat, 26 Dec 2026 19:58:17 GMT"
+   "etag": "\"1798362838\"",
+   "last_modified": "Sun, 27 Dec 2026 09:13:58 GMT"
   },
   "fed_all_releases": {
    "etag": "W/\"3647f3478e91dd1:0\"",
@@ -46,25 +46,25 @@
    "last_modified": "Wed, 09 Dec 2026 19:00:03 GMT"
   },
   "gcp_status": {
-   "last_modified": "Mon, 28 Dec 2026 05:57:13 GMT"
+   "last_modified": "Mon, 28 Dec 2026 07:26:06 GMT"
   },
   "kraken_status": {
-   "etag": "W/\"d9d21cc37f211f9e604c394a4e785fa5\""
+   "etag": "W/\"d4f58cfead98e8b67aedc8ffb2b87d6f\""
   },
   "ledger_status": {
-   "etag": "W/\"c9f64d5d43054e4e21c15f3a61b91b4d\""
+   "etag": "W/\"f7fb518c55aab472215e0be122fb78f4\""
   },
   "nist_news": {
-   "etag": "\"1798435863-gzip\"",
-   "last_modified": "Mon, 28 Dec 2026 05:31:03 GMT"
+   "etag": "\"1798441265-gzip\"",
+   "last_modified": "Mon, 28 Dec 2026 07:01:05 GMT"
   },
   "sec_press_releases": {
-   "etag": "\"1798436635\"",
-   "last_modified": "Mon, 28 Dec 2026 05:43:55 GMT"
+   "etag": "\"1798442781\"",
+   "last_modified": "Mon, 28 Dec 2026 07:26:21 GMT"
   },
   "theblock_all": {
-   "etag": "W/\"4c47b4bd19c64e9ab55354d5a2a3acf3\"",
-   "last_modified": "Mon, 28 Dec 2026 02:09:09 GMT"
+   "etag": "W/\"3b92a8639c60032eb702e93abf5c2645\"",
+   "last_modified": "Mon, 28 Dec 2026 07:01:42 GMT"
   }
  }
 }
