@@ -2,8 +2,8 @@
  "schema_version": "1.0",
  "validators": {
   "aws_health_status": {
-   "etag": "\"c274e22ccc878a9435fe916131ed01d1\"",
-   "last_modified": "Wed, 30 Dec 2026 22:55:36 GMT"
+   "etag": "\"856afef9cf1fd79c1d5671e8960e40ac\"",
+   "last_modified": "Thu, 31 Dec 2026 03:35:16 GMT"
   },
   "bitcoin_core_releases": {
    "etag": "\"6b0062d2-98a2c\"",
@@ -24,18 +24,18 @@
    "last_modified": "Wed, 30 Dec 2026 20:29:49 GMT"
   },
   "cloudflare_status": {
-   "last_modified": "Wed, 30 Dec 2026 14:07:14 GMT"
+   "last_modified": "Thu, 31 Dec 2026 02:23:31 GMT"
   },
   "coinbase_status": {
-   "etag": "W/\"b84a08632ba759c085140fd553a77e8e\""
+   "etag": "W/\"d139dbfd05c6f1add2957f7d93a49498\""
   },
   "coindesk_all": {
    "etag": "W/\"DLhpZaR-GRUvq3NkKsYhCcluwyk\"",
    "last_modified": "Wed, 30 Dec 2026 21:43:03 GMT"
   },
   "doj_press": {
-   "etag": "\"1798668383\"",
-   "last_modified": "Wed, 30 Dec 2026 22:06:23 GMT"
+   "etag": "\"1798673412\"",
+   "last_modified": "Wed, 30 Dec 2026 23:30:12 GMT"
   },
   "fed_all_releases": {
    "etag": "W/\"f834f939098dd1:0\"",
@@ -46,21 +46,21 @@
    "last_modified": "Wed, 30 Dec 2026 19:00:20 GMT"
   },
   "gcp_status": {
-   "last_modified": "Wed, 30 Dec 2026 22:55:42 GMT"
+   "last_modified": "Thu, 31 Dec 2026 03:35:05 GMT"
   },
   "kraken_status": {
-   "etag": "W/\"13904a6efa343fb663fec478bc901bea\""
+   "etag": "W/\"fb440107dd4179cb5164e945ae74b701\""
   },
   "ledger_status": {
-   "etag": "W/\"aef603d67d989c0be37978687b0ee9ba\""
+   "etag": "W/\"4c0b87b1a96f02f1c3162074ab6fe79f\""
   },
   "nist_news": {
-   "etag": "W/\"1798669867\"",
-   "last_modified": "Wed, 30 Dec 2026 22:31:07 GMT"
+   "etag": "W/\"1798687891\"",
+   "last_modified": "Thu, 31 Dec 2026 03:31:31 GMT"
   },
   "sec_press_releases": {
-   "etag": "\"1798671091\"",
-   "last_modified": "Wed, 30 Dec 2026 22:51:31 GMT"
+   "etag": "\"1798671507\"",
+   "last_modified": "Wed, 30 Dec 2026 22:58:27 GMT"
   },
   "theblock_all": {
    "etag": "W/\"d1040872849bbc75151fb7e1a173249c\"",
