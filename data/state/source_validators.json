@@ -2,8 +2,8 @@
  "schema_version": "1.0",
  "validators": {
   "aws_health_status": {
-   "etag": "\"3f05ce5758c42f69cc6f75ed8a3636ef\"",
-   "last_modified": "Sat, 02 Jan 2027 09:38:16 GMT"
+   "etag": "\"6aec5d92587f739d35e1b60308ba5348\"",
+   "last_modified": "Sat, 02 Jan 2027 09:52:16 GMT"
   },
   "bitcoin_core_releases": {
    "etag": "\"6b3825e8-994c1\"",
@@ -34,8 +34,8 @@
    "last_modified": "Sat, 02 Jan 2027 02:25:08 GMT"
   },
   "doj_press": {
-   "etag": "\"1798748774\"",
-   "last_modified": "Thu, 31 Dec 2026 20:26:14 GMT"
+   "etag": "\"1798827611\"",
+   "last_modified": "Fri, 01 Jan 2027 18:20:11 GMT"
   },
   "fed_all_releases": {
    "etag": "W/\"f834f939098dd1:0\"",
@@ -46,10 +46,10 @@
    "last_modified": "Wed, 30 Dec 2026 19:00:20 GMT"
   },
   "gcp_status": {
-   "last_modified": "Sat, 02 Jan 2027 09:38:06 GMT"
+   "last_modified": "Sat, 02 Jan 2027 09:51:09 GMT"
   },
   "kraken_status": {
-   "etag": "W/\"729083dc79601831389b2314948c0b9d\""
+   "etag": "W/\"9e7e4fb0d3750f2c902bd7978fc31237\""
   },
   "ledger_status": {
    "etag": "W/\"4b9baeb5d24581f261413db214c555d3\""
