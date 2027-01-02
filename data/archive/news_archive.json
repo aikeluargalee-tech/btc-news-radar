@@ -764,6 +764,45 @@
   },
   {
    "schema_version": "1.0",
+   "item_id": "sha256:850d0783b7efc2035d527cadae33272d221ea8c8a00ec1b66ebf14958f9144ed",
+   "source": {
+    "source_id": "gn_geopolitical_financial",
+    "name": "Google News â€” Geopolitical & financial-system stress",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28war%20OR%20airstrikes%20OR%20%22missile%20strike%22%20OR%20%22Strait%20of%20Hormuz%22%20OR%20geopolitical%20OR%20sanctions%20OR%20%22banking%20crisis%22%20OR%20%22bank%20failure%22%20OR%20%22sovereign%20debt%22%29%20%28markets%20OR%20oil%20OR%20Reuters%20OR%20Bloomberg%20OR%20AP%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMijAFBVV95cUxQQXFPdlFqWENIaW8zTFhuV0lrSEpnckVTZmxkWmFHUjV3UkFnQkpadnFUbGZnRXNHdFQtMHJfVkVpQ1J1eng4dXd5ZUZLZmVpdjF6Y2c4aW80Z0hPOHBqV0JpLWlqZzRLWVBCMHo1a0hpVE5YTkFzb3NTZ0pEcWFsbWpPR3FiNG9BNGNKcw",
+   "title": "Iran War Unlikely To End Soon. How Much Will It Cost Global Markets? - Yahoo Finance",
+   "summary": null,
+   "publisher": "Yahoo Finance",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQXFPdlFqWENIaW8zTFhuV0lrSEpnckVTZmxkWmFHUjV3UkFnQkpadnFUbGZnRXNHdFQtMHJfVkVpQ1J1eng4dXd5ZUZLZmVpdjF6Y2c4aW80Z0hPOHBqV0JpLWlqZzRLWVBCMHo1a0hpVE5YTkFzb3NTZ0pEcWFsbWpPR3FiNG9BNGNKcw?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQXFPdlFqWENIaW8zTFhuV0lrSEpnckVTZmxkWmFHUjV3UkFnQkpadnFUbGZnRXNHdFQtMHJfVkVpQ1J1eng4dXd5ZUZLZmVpdjF6Y2c4aW80Z0hPOHBqV0JpLWlqZzRLWVBCMHo1a0hpVE5YTkFzb3NTZ0pEcWFsbWpPR3FiNG9BNGNKcw?oc=5",
+   "published_at_raw": "Sat, 02 Jan 2027 15:51:37 GMT",
+   "published_at_utc": "2027-01-02T15:51:37Z",
+   "first_seen_at_utc": "2027-01-02T16:38:59Z",
+   "fetched_at_utc": "2027-01-02T16:38:59Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "GEOPOLITICAL_SYSTEMIC"
+   ],
+   "matched_keywords": [
+    "war",
+    "iran"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:d3fab6da2382555d69fa817421de0d3d55003e164383242624251f5f05fdb0c4",
    "source": {
     "source_id": "gn_geopolitical_financial",
@@ -11175,45 +11214,6 @@
    "author": null,
    "original_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeV9CWlpqNmhsaEdlS1lvZzY5eWJiMkVBRXNTa2pXUjJKNW9DY0xvODZNV2JaR2ZpV0xBNE1lYU4yZk1yeXZoV0s0MU1USW5pNGZpd0M5dnpDQkZ4aFlmSk9ZeDBtX0wyMEdadUo1T1RkemttYVNKd2lLLXBhT0VEU2dzWG5GSm93allhSkVfYzA1cEFxWld2X0lvSlV4MmswcXRtR2xqNXQ?oc=5",
    "canonical_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeV9CWlpqNmhsaEdlS1lvZzY5eWJiMkVBRXNTa2pXUjJKNW9DY0xvODZNV2JaR2ZpV0xBNE1lYU4yZk1yeXZoV0s0MU1USW5pNGZpd0M5dnpDQkZ4aFlmSk9ZeDBtX0wyMEdadUo1T1RkemttYVNKd2lLLXBhT0VEU2dzWG5GSm93allhSkVfYzA1cEFxWld2X0lvSlV4MmswcXRtR2xqNXQ?oc=5",
-   "published_at_raw": "Sat, 02 Jan 2027 00:00:00 GMT",
-   "published_at_utc": "2027-01-02T00:00:00Z",
-   "first_seen_at_utc": "2027-01-02T14:35:17Z",
-   "fetched_at_utc": "2027-01-02T14:35:17Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "GEOPOLITICAL_SYSTEMIC"
-   ],
-   "matched_keywords": [
-    "war",
-    "iran"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
-  },
-  {
-   "schema_version": "1.0",
-   "item_id": "sha256:1a924d59c2073728197c4dc0d5c2b11704d393880d70f06b8548cd93b9018eb0",
-   "source": {
-    "source_id": "gn_geopolitical_financial",
-    "name": "Google News â€” Geopolitical & financial-system stress",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=%28war%20OR%20airstrikes%20OR%20%22missile%20strike%22%20OR%20%22Strait%20of%20Hormuz%22%20OR%20geopolitical%20OR%20sanctions%20OR%20%22banking%20crisis%22%20OR%20%22bank%20failure%22%20OR%20%22sovereign%20debt%22%29%20%28markets%20OR%20oil%20OR%20Reuters%20OR%20Bloomberg%20OR%20AP%29&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMiogFBVV95cUxOXzRjSlY4aThJd1plNjk2aF9nY0FWcmtZUDQyeXJJYnBKWGlaUTRwNU1Nd3h0d3p2TEhJcURVRXBJdUJ5VjFRaS1TYm9NMV83eWUtNHRVWURGdWlkRGFGbTYxQmV6T1dQbTRlcUNPa2J6eUxUa214a09Ic3dFdk9ibk4wMDVDcEdreXZlc05xLUdXZWJ2SWQ4TUhTWjB5di1JeUE",
-   "title": "Watch Cancian Sees No Clear Path to Ending Iran War - Bloomberg",
-   "summary": null,
-   "publisher": "Bloomberg",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOXzRjSlY4aThJd1plNjk2aF9nY0FWcmtZUDQyeXJJYnBKWGlaUTRwNU1Nd3h0d3p2TEhJcURVRXBJdUJ5VjFRaS1TYm9NMV83eWUtNHRVWURGdWlkRGFGbTYxQmV6T1dQbTRlcUNPa2J6eUxUa214a09Ic3dFdk9ibk4wMDVDcEdreXZlc05xLUdXZWJ2SWQ4TUhTWjB5di1JeUE?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOXzRjSlY4aThJd1plNjk2aF9nY0FWcmtZUDQyeXJJYnBKWGlaUTRwNU1Nd3h0d3p2TEhJcURVRXBJdUJ5VjFRaS1TYm9NMV83eWUtNHRVWURGdWlkRGFGbTYxQmV6T1dQbTRlcUNPa2J6eUxUa214a09Ic3dFdk9ibk4wMDVDcEdreXZlc05xLUdXZWJ2SWQ4TUhTWjB5di1JeUE?oc=5",
    "published_at_raw": "Sat, 02 Jan 2027 00:00:00 GMT",
    "published_at_utc": "2027-01-02T00:00:00Z",
    "first_seen_at_utc": "2027-01-02T14:35:17Z",
