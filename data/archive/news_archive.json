@@ -3,6 +3,123 @@
  "items": [
   {
    "schema_version": "1.0",
+   "item_id": "sha256:da0823d95e0fe32002ba8f65ae11bb0f902d433fc5fbe1c2f0e94357e936f731",
+   "source": {
+    "source_id": "gn_btc_breaking",
+    "name": "Google News â€” Bitcoin developments",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMitAFBVV95cUxOaG5CMTZpRWt2SWJBNy1WcE1fckVOdFhRWElLR0hrVW1SdEEzRnRyT3JEaEptM3EzazlFMUgySmxKTDFLN3Rha3ltNXMyQ3VkZXpRSFpybVdiNVRnZkhPbkZoY245Q0N3aHZXbUR0RXJxem45YkJwRXlqVW9zVUlSWl92alB5bEloQ1NtTnVVRDZtemJQb2d3TjYtemFjbUZqMjhzSDJFbmpnS2Y4bFR1Unhnbmg",
+   "title": "BTC price range on Jan 2, 2027 at 3am EST Prediction Market - Robinhood",
+   "summary": null,
+   "publisher": "Robinhood",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaG5CMTZpRWt2SWJBNy1WcE1fckVOdFhRWElLR0hrVW1SdEEzRnRyT3JEaEptM3EzazlFMUgySmxKTDFLN3Rha3ltNXMyQ3VkZXpRSFpybVdiNVRnZkhPbkZoY245Q0N3aHZXbUR0RXJxem45YkJwRXlqVW9zVUlSWl92alB5bEloQ1NtTnVVRDZtemJQb2d3TjYtemFjbUZqMjhzSDJFbmpnS2Y4bFR1Unhnbmg?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaG5CMTZpRWt2SWJBNy1WcE1fckVOdFhRWElLR0hrVW1SdEEzRnRyT3JEaEptM3EzazlFMUgySmxKTDFLN3Rha3ltNXMyQ3VkZXpRSFpybVdiNVRnZkhPbkZoY245Q0N3aHZXbUR0RXJxem45YkJwRXlqVW9zVUlSWl92alB5bEloQ1NtTnVVRDZtemJQb2d3TjYtemFjbUZqMjhzSDJFbmpnS2Y4bFR1Unhnbmg?oc=5",
+   "published_at_raw": "Sat, 02 Jan 2027 07:03:29 GMT",
+   "published_at_utc": "2027-01-02T07:03:29Z",
+   "first_seen_at_utc": "2027-01-02T07:05:50Z",
+   "fetched_at_utc": "2027-01-02T07:05:50Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET"
+   ],
+   "matched_keywords": [
+    "btc price",
+    "btc"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": "cluster:16c2c6de3683f661",
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:01d25433185c22e1eb07012682a06b834b27964e38874a3ca2954ae68b3c34ca",
+   "source": {
+    "source_id": "gn_macro_fed",
+    "name": "Google News â€” Fed, rates & macro",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%22Federal%20Reserve%22%20OR%20FOMC%20OR%20%22interest%20rates%22%20OR%20inflation%20OR%20%22jobs%20report%22%20OR%20%22Treasury%20yields%22%20OR%20%22dollar%20liquidity%22&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMijwFBVV95cUxOYU4waHExM096MVU2RFNrZ0hwaGhfR3QxNFRjRVZQeGh3dnNEakdyQjJWTGYxcVJfS0Ita2FnVnNJcDBHblM1cWszYUFPSllMa1B0dXltbHpmU1l0b0xIcFRlRzFVVWEzTE05Zzl1UGxmWmstVkF0MkdnYjB2aWdfZjZ0c3B6UUprcVRhZ25oNA",
+   "title": "Inflation Is Running Hot. 3 Ways Retirees Can Protect Their Income in 2027. - Yahoo Finance",
+   "summary": null,
+   "publisher": "Yahoo Finance",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYU4waHExM096MVU2RFNrZ0hwaGhfR3QxNFRjRVZQeGh3dnNEakdyQjJWTGYxcVJfS0Ita2FnVnNJcDBHblM1cWszYUFPSllMa1B0dXltbHpmU1l0b0xIcFRlRzFVVWEzTE05Zzl1UGxmWmstVkF0MkdnYjB2aWdfZjZ0c3B6UUprcVRhZ25oNA?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYU4waHExM096MVU2RFNrZ0hwaGhfR3QxNFRjRVZQeGh3dnNEakdyQjJWTGYxcVJfS0Ita2FnVnNJcDBHblM1cWszYUFPSllMa1B0dXltbHpmU1l0b0xIcFRlRzFVVWEzTE05Zzl1UGxmWmstVkF0MkdnYjB2aWdfZjZ0c3B6UUprcVRhZ25oNA?oc=5",
+   "published_at_raw": "Sat, 02 Jan 2027 06:45:00 GMT",
+   "published_at_utc": "2027-01-02T06:45:00Z",
+   "first_seen_at_utc": "2027-01-02T07:05:50Z",
+   "fetched_at_utc": "2027-01-02T07:05:50Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "MACRO_DATA_RELEASE"
+   ],
+   "matched_keywords": [
+    "inflation"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": "cluster:6e6cb4f6dd96a569",
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:f2fa7a095f5f9b74bf5fca7d6955cecbd4930cd5b7a4eefa21c29b3e1ebfcf15",
+   "source": {
+    "source_id": "gn_btc_breaking",
+    "name": "Google News â€” Bitcoin developments",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMinAFBVV95cUxPbVJlNlJaTHotT1psNF82YUI4bGVqLXQtdmw1cnU1OEpPNU40WkxfT25vRzFCNXRyaGI3T0p6R20yM3ExbmlYQ1VDUFY0Y3NiYUZVUHlCeWdqbmpMX2FURmNfdXRCYnZnZmVZWkpER1VPZDBKMTFxVThHVi11VGtnblpUZ0xiZzVSbDhoM29KRFFmMnQ2UEhseV81U2s",
+   "title": "Alby Hub hack drains bitcoin and puts Lightning node owners on alert - Startup Fortune",
+   "summary": null,
+   "publisher": "Startup Fortune",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbVJlNlJaTHotT1psNF82YUI4bGVqLXQtdmw1cnU1OEpPNU40WkxfT25vRzFCNXRyaGI3T0p6R20yM3ExbmlYQ1VDUFY0Y3NiYUZVUHlCeWdqbmpMX2FURmNfdXRCYnZnZmVZWkpER1VPZDBKMTFxVThHVi11VGtnblpUZ0xiZzVSbDhoM29KRFFmMnQ2UEhseV81U2s?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbVJlNlJaTHotT1psNF82YUI4bGVqLXQtdmw1cnU1OEpPNU40WkxfT25vRzFCNXRyaGI3T0p6R20yM3ExbmlYQ1VDUFY0Y3NiYUZVUHlCeWdqbmpMX2FURmNfdXRCYnZnZmVZWkpER1VPZDBKMTFxVThHVi11VGtnblpUZ0xiZzVSbDhoM29KRFFmMnQ2UEhseV81U2s?oc=5",
+   "published_at_raw": "Sat, 02 Jan 2027 06:41:41 GMT",
+   "published_at_utc": "2027-01-02T06:41:41Z",
+   "first_seen_at_utc": "2027-01-02T07:05:50Z",
+   "fetched_at_utc": "2027-01-02T07:05:50Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET",
+    "CUSTODY_CYBERSECURITY"
+   ],
+   "matched_keywords": [
+    "bitcoin",
+    "hack"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:045166108aba3216e0e15ce7453faa13d4bd5bd78aa9524405511430aad7b79f",
    "source": {
     "source_id": "gn_btc_breaking",
@@ -45,6 +162,44 @@
   },
   {
    "schema_version": "1.0",
+   "item_id": "sha256:72399e1c41094dafa1767bfdc7ff65737bc9d876c523d435c00a2c75a48a5ab8",
+   "source": {
+    "source_id": "gn_btc_breaking",
+    "name": "Google News â€” Bitcoin developments",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMi1wFBVV95cUxQWlJSQnNuUkdvYzB6dktrZWpQOHdpenI0OENMaHpuV2hlN2t1V3Z6d1FvSENHTnhMdVpPWTdDUkYxNmtNeTVsaktRSHNlRmRGMDJvZWdOUXktLTBRTUxMbzR0TTMxTEIxQ2JhVFhxNzNvbGFlYV9SV1hFaGtUb1hyOVhVNHlyYkU5X0p5TVBUMDVzR2ppVkwyc2RmLUI1bVc0WmJ4QWt0NGJIT01VOXpnU2hka1dTQkJEYnhxN0MyY3ZhTDFfdnNrekdydjREWjNtLTg5SXlqVQ",
+   "title": "Escalation ‘upended outlook’: oil surges, bitcoin tumbles after strikes on Iran - South China Morning Post",
+   "summary": null,
+   "publisher": "South China Morning Post",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWlJSQnNuUkdvYzB6dktrZWpQOHdpenI0OENMaHpuV2hlN2t1V3Z6d1FvSENHTnhMdVpPWTdDUkYxNmtNeTVsaktRSHNlRmRGMDJvZWdOUXktLTBRTUxMbzR0TTMxTEIxQ2JhVFhxNzNvbGFlYV9SV1hFaGtUb1hyOVhVNHlyYkU5X0p5TVBUMDVzR2ppVkwyc2RmLUI1bVc0WmJ4QWt0NGJIT01VOXpnU2hka1dTQkJEYnhxN0MyY3ZhTDFfdnNrekdydjREWjNtLTg5SXlqVQ?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWlJSQnNuUkdvYzB6dktrZWpQOHdpenI0OENMaHpuV2hlN2t1V3Z6d1FvSENHTnhMdVpPWTdDUkYxNmtNeTVsaktRSHNlRmRGMDJvZWdOUXktLTBRTUxMbzR0TTMxTEIxQ2JhVFhxNzNvbGFlYV9SV1hFaGtUb1hyOVhVNHlyYkU5X0p5TVBUMDVzR2ppVkwyc2RmLUI1bVc0WmJ4QWt0NGJIT01VOXpnU2hka1dTQkJEYnhxN0MyY3ZhTDFfdnNrekdydjREWjNtLTg5SXlqVQ?oc=5",
+   "published_at_raw": "Sat, 02 Jan 2027 06:17:02 GMT",
+   "published_at_utc": "2027-01-02T06:17:02Z",
+   "first_seen_at_utc": "2027-01-02T07:05:50Z",
+   "fetched_at_utc": "2027-01-02T07:05:50Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET"
+   ],
+   "matched_keywords": [
+    "bitcoin"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": "cluster:d1b2da7b4d5865fa",
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:3602f0377811a0fe3588063e8a77c007a41529b0d4ae4945b60ffdda1ea741f5",
    "source": {
     "source_id": "gn_btc_breaking",
@@ -72,7 +227,7 @@
     "bitcoin"
    ],
    "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
+   "related_cluster_id": "cluster:d1b2da7b4d5865fa",
    "is_backfill": false,
    "first_run_baseline": false,
    "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
@@ -112,6 +267,47 @@
    ],
    "category_origin": "rule_based_heuristic",
    "related_cluster_id": "cluster:d93478e1440ca6c4",
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:98971b8ce0ffb4aec386522236da39016afe6b775484a9bc2ed84e002a81872b",
+   "source": {
+    "source_id": "gn_btc_breaking",
+    "name": "Google News â€” Bitcoin developments",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMigwFBVV95cUxQbHR3Vzg4bEliRlhEZlowTzRMTUY5TS1zd2NoUnlGNkxrcktqNEYtSjE4QWJfd3hTZ1UyTmlBa1dsd1d1WnJCV25OLUE3Y3lUMHBaUTBuUkRYblktWHZtc0RRTEhaazhuUkF1aldKU3lpWmRLUVFPRFJ2NVpwWG5NcUZpSQ",
+   "title": "CRYPTO MARKETS | Bitcoin Falls Below $47,000 as U.S. and Israel Strike Iran Again - BitKE",
+   "summary": null,
+   "publisher": "BitKE",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbHR3Vzg4bEliRlhEZlowTzRMTUY5TS1zd2NoUnlGNkxrcktqNEYtSjE4QWJfd3hTZ1UyTmlBa1dsd1d1WnJCV25OLUE3Y3lUMHBaUTBuUkRYblktWHZtc0RRTEhaazhuUkF1aldKU3lpWmRLUVFPRFJ2NVpwWG5NcUZpSQ?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbHR3Vzg4bEliRlhEZlowTzRMTUY5TS1zd2NoUnlGNkxrcktqNEYtSjE4QWJfd3hTZ1UyTmlBa1dsd1d1WnJCV25OLUE3Y3lUMHBaUTBuUkRYblktWHZtc0RRTEhaazhuUkF1aldKU3lpWmRLUVFPRFJ2NVpwWG5NcUZpSQ?oc=5",
+   "published_at_raw": "Sat, 02 Jan 2027 06:00:00 GMT",
+   "published_at_utc": "2027-01-02T06:00:00Z",
+   "first_seen_at_utc": "2027-01-02T07:05:50Z",
+   "fetched_at_utc": "2027-01-02T07:05:50Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET",
+    "CRYPTO_INDUSTRY"
+   ],
+   "matched_keywords": [
+    "bitcoin falls",
+    "bitcoin",
+    "crypto"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
    "is_backfill": false,
    "first_run_baseline": false,
    "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
@@ -280,6 +476,46 @@
   },
   {
    "schema_version": "1.0",
+   "item_id": "sha256:ded896f30bb77b30abe8471a1fe24fa54e21d204155e6ada6a6b42cc5698d613",
+   "source": {
+    "source_id": "gn_btc_breaking",
+    "name": "Google News â€” Bitcoin developments",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMipwFBVV95cUxQSEJWNXpKeGJNQVhRb1dta0tka0M1T0ROMDRlYnYwR0ZCdDVnN1Y2MTJYVEJGZ3hkZTN4b0p3Y3hUbFYtN2l2X1U0T0gwWlhNZGlQYXRHSVFTemlYa2hTLXRYZmxyeDZfSEpTb3JFYzhZMVRpenVrWG8wX2pGMW1ZVW8xZG1qNlo1S2dESTFIUXp3RGppVHNMNlpvaERzZDE5dXJTeU5fONIBrAFBVV95cUxQd1owMEJYXzF1YXJmWU94SmtFYkx6ek9UYi1sVXk4allzUVd4QnhUbjhhMFdNbDJmRU8zTkJXTmdXRTE0U0lPbkdxSV9kZVh2bGZiVEJuQk9mWjNTTmw1d2lvM2oyOVhZazlrcGZCOTVWS2lKUDFJV09hMkV1eTd1NVpnUzlKblhKakI1ZkhUYjVyYTFkSVpHWEp0RzJKeDVYLWNabU5kYTVqNEJv",
+   "title": "Bitcoin Creator Satoshi Nakamoto Could Be Unmasked By AI In 2027 - Coinpedia",
+   "summary": null,
+   "publisher": "Coinpedia",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSEJWNXpKeGJNQVhRb1dta0tka0M1T0ROMDRlYnYwR0ZCdDVnN1Y2MTJYVEJGZ3hkZTN4b0p3Y3hUbFYtN2l2X1U0T0gwWlhNZGlQYXRHSVFTemlYa2hTLXRYZmxyeDZfSEpTb3JFYzhZMVRpenVrWG8wX2pGMW1ZVW8xZG1qNlo1S2dESTFIUXp3RGppVHNMNlpvaERzZDE5dXJTeU5fONIBrAFBVV95cUxQd1owMEJYXzF1YXJmWU94SmtFYkx6ek9UYi1sVXk4allzUVd4QnhUbjhhMFdNbDJmRU8zTkJXTmdXRTE0U0lPbkdxSV9kZVh2bGZiVEJuQk9mWjNTTmw1d2lvM2oyOVhZazlrcGZCOTVWS2lKUDFJV09hMkV1eTd1NVpnUzlKblhKakI1ZkhUYjVyYTFkSVpHWEp0RzJKeDVYLWNabU5kYTVqNEJv?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSEJWNXpKeGJNQVhRb1dta0tka0M1T0ROMDRlYnYwR0ZCdDVnN1Y2MTJYVEJGZ3hkZTN4b0p3Y3hUbFYtN2l2X1U0T0gwWlhNZGlQYXRHSVFTemlYa2hTLXRYZmxyeDZfSEpTb3JFYzhZMVRpenVrWG8wX2pGMW1ZVW8xZG1qNlo1S2dESTFIUXp3RGppVHNMNlpvaERzZDE5dXJTeU5fONIBrAFBVV95cUxQd1owMEJYXzF1YXJmWU94SmtFYkx6ek9UYi1sVXk4allzUVd4QnhUbjhhMFdNbDJmRU8zTkJXTmdXRTE0U0lPbkdxSV9kZVh2bGZiVEJuQk9mWjNTTmw1d2lvM2oyOVhZazlrcGZCOTVWS2lKUDFJV09hMkV1eTd1NVpnUzlKblhKakI1ZkhUYjVyYTFkSVpHWEp0RzJKeDVYLWNabU5kYTVqNEJv?oc=5",
+   "published_at_raw": "Sat, 02 Jan 2027 05:00:03 GMT",
+   "published_at_utc": "2027-01-02T05:00:03Z",
+   "first_seen_at_utc": "2027-01-02T07:05:50Z",
+   "fetched_at_utc": "2027-01-02T07:05:50Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET"
+   ],
+   "matched_keywords": [
+    "bitcoin"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": true,
+   "matched_commentary_terms": [
+    "could"
+   ]
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:21bebfdf6bcd49eff8a44d2650db3e0c5b488c1cdddc45c33c1b176fa95cadae",
    "source": {
     "source_id": "gn_btc_breaking",
@@ -318,6 +554,48 @@
     "could",
     "may"
    ]
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:5936fde80556ce5af41eee56f8084316ea423f02514875857b2d39fb4be334c8",
+   "source": {
+    "source_id": "gn_btc_breaking",
+    "name": "Google News â€” Bitcoin developments",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMidkFVX3lxTE95bTZ6M3Z6cHUxMktFRHlUaDdTai03c3R4QWhkdHNDWGo4Wm16M3JXNjBqYmxjNDZVWl9ndFdOMDJBVEIxb3hpTHd4MnlVRE5hYkcxYmgybThHWXZCZWQ4NWhuODAwMmhFSEVrY0J5cHlaam5SU2c",
+   "title": "Bitcoin's 2027 Rebound Hinges on Fed Policy, Quantum Fixes and Real Adoption, Analysts Say - BigGo Finance",
+   "summary": null,
+   "publisher": "BigGo Finance",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95bTZ6M3Z6cHUxMktFRHlUaDdTai03c3R4QWhkdHNDWGo4Wm16M3JXNjBqYmxjNDZVWl9ndFdOMDJBVEIxb3hpTHd4MnlVRE5hYkcxYmgybThHWXZCZWQ4NWhuODAwMmhFSEVrY0J5cHlaam5SU2c?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95bTZ6M3Z6cHUxMktFRHlUaDdTai03c3R4QWhkdHNDWGo4Wm16M3JXNjBqYmxjNDZVWl9ndFdOMDJBVEIxb3hpTHd4MnlVRE5hYkcxYmgybThHWXZCZWQ4NWhuODAwMmhFSEVrY0J5cHlaam5SU2c?oc=5",
+   "published_at_raw": "Sat, 02 Jan 2027 04:55:00 GMT",
+   "published_at_utc": "2027-01-02T04:55:00Z",
+   "first_seen_at_utc": "2027-01-02T07:05:50Z",
+   "fetched_at_utc": "2027-01-02T07:05:50Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET",
+    "MACRO_POLICY",
+    "PROTOCOL_QUANTUM_SECURITY"
+   ],
+   "matched_keywords": [
+    "bitcoin",
+    "fed",
+    "quantum"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
   },
   {
    "schema_version": "1.0",
@@ -1367,7 +1645,7 @@
     "inflation"
    ],
    "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
+   "related_cluster_id": "cluster:6e6cb4f6dd96a569",
    "is_backfill": false,
    "first_run_baseline": false,
    "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
@@ -8655,82 +8933,6 @@
   },
   {
    "schema_version": "1.0",
-   "item_id": "sha256:780bf31559ba425dc04cb08bd8c8243f08528f6ed1e9d9016ee93631ccd0001f",
-   "source": {
-    "source_id": "gn_btc_breaking",
-    "name": "Google News â€” Bitcoin developments",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMickFVX3lxTFAxYllqZWsxd1NEZkwyMktXZERVVkFfdUJmWHoxTnpMQnl0TlZpRW52YnhpSWlnYW5wTlNPdGdLNVYxeERzc01hNTBLRGtpZ2w0YVd3OGNXZWxfd1BNTGgxSWlHZThvQi13M1pCNUJEcktHUQ",
-   "title": "When Will Bitcoin Recover? Two Reports Point to the Same Month - BeInCrypto",
-   "summary": null,
-   "publisher": "BeInCrypto",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxYllqZWsxd1NEZkwyMktXZERVVkFfdUJmWHoxTnpMQnl0TlZpRW52YnhpSWlnYW5wTlNPdGdLNVYxeERzc01hNTBLRGtpZ2w0YVd3OGNXZWxfd1BNTGgxSWlHZThvQi13M1pCNUJEcktHUQ?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxYllqZWsxd1NEZkwyMktXZERVVkFfdUJmWHoxTnpMQnl0TlZpRW52YnhpSWlnYW5wTlNPdGdLNVYxeERzc01hNTBLRGtpZ2w0YVd3OGNXZWxfd1BNTGgxSWlHZThvQi13M1pCNUJEcktHUQ?oc=5",
-   "published_at_raw": "Fri, 01 Jan 2027 08:15:24 GMT",
-   "published_at_utc": "2027-01-01T08:15:24Z",
-   "first_seen_at_utc": "2027-01-01T15:53:23Z",
-   "fetched_at_utc": "2027-01-01T15:53:23Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "BTC_MARKET"
-   ],
-   "matched_keywords": [
-    "bitcoin"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": "cluster:a9f5170ab50a45c5",
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
-  },
-  {
-   "schema_version": "1.0",
-   "item_id": "sha256:c802f7a82d4e95689ea94b2e28e95bcac1e2632c148cdc74b4a4cdac6c12309f",
-   "source": {
-    "source_id": "gn_btc_breaking",
-    "name": "Google News â€” Bitcoin developments",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMiiwFBVV95cUxQVUkzeEdudXVUZG5uZ1dWbVBxMk83ZXZIM21XVmxCM0JucUw2cGdwTjRJZjc5Unk1dmRiX0lPYUtsUks4QzNhNXd5M21sRlI1a2tlSWNxYWl5MU85VVRXaUJ5eFFVd29xbUszS0g2NTJZNVN5RVFDSllHYThqajQ1djZaQUtteG1YaFNr",
-   "title": "Brasil Bitcoin Pledges No User Losses After $6.7M Outflow - shattered.io",
-   "summary": null,
-   "publisher": "shattered.io",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVUkzeEdudXVUZG5uZ1dWbVBxMk83ZXZIM21XVmxCM0JucUw2cGdwTjRJZjc5Unk1dmRiX0lPYUtsUks4QzNhNXd5M21sRlI1a2tlSWNxYWl5MU85VVRXaUJ5eFFVd29xbUszS0g2NTJZNVN5RVFDSllHYThqajQ1djZaQUtteG1YaFNr?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVUkzeEdudXVUZG5uZ1dWbVBxMk83ZXZIM21XVmxCM0JucUw2cGdwTjRJZjc5Unk1dmRiX0lPYUtsUks4QzNhNXd5M21sRlI1a2tlSWNxYWl5MU85VVRXaUJ5eFFVd29xbUszS0g2NTJZNVN5RVFDSllHYThqajQ1djZaQUtteG1YaFNr?oc=5",
-   "published_at_raw": "Fri, 01 Jan 2027 08:14:45 GMT",
-   "published_at_utc": "2027-01-01T08:14:45Z",
-   "first_seen_at_utc": "2027-01-01T15:53:23Z",
-   "fetched_at_utc": "2027-01-01T15:53:23Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "BTC_MARKET"
-   ],
-   "matched_keywords": [
-    "bitcoin"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
-  },
-  {
-   "schema_version": "1.0",
    "item_id": "sha256:7337b0300dee7d570c975e33ae1d0ebac60c881459b59e4117587a0bb03ee82e",
    "source": {
     "source_id": "gn_crypto_regulation",
@@ -8804,165 +9006,6 @@
    "matched_commentary_terms": [
     "ahead of"
    ]
-  },
-  {
-   "schema_version": "1.0",
-   "item_id": "sha256:77ea4a7b1fa4e3c62325efce8cc86434360696389471c2d6e4ca5bf54c85730c",
-   "source": {
-    "source_id": "gn_btc_breaking",
-    "name": "Google News â€” Bitcoin developments",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMi0wFBVV95cUxOa1ZLVHZNR1BDVWdzNnluM3o3UDZST3RuM2o5UzZFS0ZMZ1FwV1dKWUJRQzA3ZzRNV0NkWUhQR2xXMlNPRE1xRDV1WHdRMWYzeTdLSXNhZGVUZE5xWWZlempWWEVZNzdqbGZMZ0QtcWpTdnkzYmZLbWRDVmtJaElNZFdFb0dqWE5QUURDRmxOSlhqZm9takFVUlBrVmdfRlFOR096MndwNkdaang0QkJFc1RhanpBbUIwVlFWT3BGMHVLQ05oWVRUSkF5emwxNGdNWFFz",
-   "title": "Understanding Cryptocurrency, Bitcoin & Digital Assets — Apr 20, 2027 - Community Impact",
-   "summary": null,
-   "publisher": "Community Impact",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOa1ZLVHZNR1BDVWdzNnluM3o3UDZST3RuM2o5UzZFS0ZMZ1FwV1dKWUJRQzA3ZzRNV0NkWUhQR2xXMlNPRE1xRDV1WHdRMWYzeTdLSXNhZGVUZE5xWWZlempWWEVZNzdqbGZMZ0QtcWpTdnkzYmZLbWRDVmtJaElNZFdFb0dqWE5QUURDRmxOSlhqZm9takFVUlBrVmdfRlFOR096MndwNkdaang0QkJFc1RhanpBbUIwVlFWT3BGMHVLQ05oWVRUSkF5emwxNGdNWFFz?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOa1ZLVHZNR1BDVWdzNnluM3o3UDZST3RuM2o5UzZFS0ZMZ1FwV1dKWUJRQzA3ZzRNV0NkWUhQR2xXMlNPRE1xRDV1WHdRMWYzeTdLSXNhZGVUZE5xWWZlempWWEVZNzdqbGZMZ0QtcWpTdnkzYmZLbWRDVmtJaElNZFdFb0dqWE5QUURDRmxOSlhqZm9takFVUlBrVmdfRlFOR096MndwNkdaang0QkJFc1RhanpBbUIwVlFWT3BGMHVLQ05oWVRUSkF5emwxNGdNWFFz?oc=5",
-   "published_at_raw": "Fri, 01 Jan 2027 08:03:11 GMT",
-   "published_at_utc": "2027-01-01T08:03:11Z",
-   "first_seen_at_utc": "2027-01-01T15:53:23Z",
-   "fetched_at_utc": "2027-01-01T15:53:23Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "BTC_MARKET",
-    "CRYPTO_INDUSTRY"
-   ],
-   "matched_keywords": [
-    "bitcoin",
-    "cryptocurrency"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
-  },
-  {
-   "schema_version": "1.0",
-   "item_id": "sha256:2228bf1edebabcdfa0a0f3c0349abd3d377e5d4ef0610b883e14698b4f668cb3",
-   "source": {
-    "source_id": "gn_btc_breaking",
-    "name": "Google News â€” Bitcoin developments",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMiiwFBVV95cUxOVzdKRVNZdHM2N2tJTzNCbUhQcHhrR1dsRUp3S3JJWlEwTE9pekdvVEpEbXMwa1VaNk1HTjZDN0EtdDJXbUhYX291ckt1VFo2aXppa3EwUkN3QmJpMllxMWRtSDZOLW1VempXUFF3akhFTnVwUi1YRmFzc1I4bTdxdzVTM0NpTzg1TF9v",
-   "title": "Bitcoin ends 2026 with its first back-to-back annual loss - PrimeXBT",
-   "summary": null,
-   "publisher": "PrimeXBT",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVzdKRVNZdHM2N2tJTzNCbUhQcHhrR1dsRUp3S3JJWlEwTE9pekdvVEpEbXMwa1VaNk1HTjZDN0EtdDJXbUhYX291ckt1VFo2aXppa3EwUkN3QmJpMllxMWRtSDZOLW1VempXUFF3akhFTnVwUi1YRmFzc1I4bTdxdzVTM0NpTzg1TF9v?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVzdKRVNZdHM2N2tJTzNCbUhQcHhrR1dsRUp3S3JJWlEwTE9pekdvVEpEbXMwa1VaNk1HTjZDN0EtdDJXbUhYX291ckt1VFo2aXppa3EwUkN3QmJpMllxMWRtSDZOLW1VempXUFF3akhFTnVwUi1YRmFzc1I4bTdxdzVTM0NpTzg1TF9v?oc=5",
-   "published_at_raw": "Fri, 01 Jan 2027 08:02:23 GMT",
-   "published_at_utc": "2027-01-01T08:02:23Z",
-   "first_seen_at_utc": "2027-01-01T15:53:23Z",
-   "fetched_at_utc": "2027-01-01T15:53:23Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "BTC_MARKET"
-   ],
-   "matched_keywords": [
-    "bitcoin"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
-  },
-  {
-   "schema_version": "1.0",
-   "item_id": "sha256:081ee65d7570223e42640eb8a7647ceba75c7c4333fbc8adc3719cf406003889",
-   "source": {
-    "source_id": "gn_btc_breaking",
-    "name": "Google News â€” Bitcoin developments",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMi3gFBVV95cUxON29WVGx5bHQ1aTRZSExNd3l6b05VVmpwc0JxYzd2VlJrX2NaR3doZmNXanE2RTZubmoyczdSZWFWZDlJQmtrZ3dFQm5zRjZoajdlZVJLeHNTa0NiMWFoUTdXcENqNEJ4b284WlB3emF6SldVd1FmUjNfU1ZQUkV5X051S2twOFZ3akJUQ3A1aE1JRWRqdXBRWU85REphZFlVa1VhX2JVcEtrUFB3T1h1Tm1vNmJ4ajBYY1cwZ09IbkM0N05abUstUkdsVFNUbjNWLTRNSXg1Z1JJQzZGWnc",
-   "title": "Key facts: Strategy pauses Bitcoin buys; adds 1,500 BTC; directs 7% of sales to Bitcoin - TradingView",
-   "summary": null,
-   "publisher": "TradingView",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxON29WVGx5bHQ1aTRZSExNd3l6b05VVmpwc0JxYzd2VlJrX2NaR3doZmNXanE2RTZubmoyczdSZWFWZDlJQmtrZ3dFQm5zRjZoajdlZVJLeHNTa0NiMWFoUTdXcENqNEJ4b284WlB3emF6SldVd1FmUjNfU1ZQUkV5X051S2twOFZ3akJUQ3A1aE1JRWRqdXBRWU85REphZFlVa1VhX2JVcEtrUFB3T1h1Tm1vNmJ4ajBYY1cwZ09IbkM0N05abUstUkdsVFNUbjNWLTRNSXg1Z1JJQzZGWnc?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxON29WVGx5bHQ1aTRZSExNd3l6b05VVmpwc0JxYzd2VlJrX2NaR3doZmNXanE2RTZubmoyczdSZWFWZDlJQmtrZ3dFQm5zRjZoajdlZVJLeHNTa0NiMWFoUTdXcENqNEJ4b284WlB3emF6SldVd1FmUjNfU1ZQUkV5X051S2twOFZ3akJUQ3A1aE1JRWRqdXBRWU85REphZFlVa1VhX2JVcEtrUFB3T1h1Tm1vNmJ4ajBYY1cwZ09IbkM0N05abUstUkdsVFNUbjNWLTRNSXg1Z1JJQzZGWnc?oc=5",
-   "published_at_raw": "Fri, 01 Jan 2027 08:00:00 GMT",
-   "published_at_utc": "2027-01-01T08:00:00Z",
-   "first_seen_at_utc": "2027-01-01T15:53:23Z",
-   "fetched_at_utc": "2027-01-01T15:53:23Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "BTC_MARKET"
-   ],
-   "matched_keywords": [
-    "btc",
-    "bitcoin"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
-  },
-  {
-   "schema_version": "1.0",
-   "item_id": "sha256:b9c74c9d6be5b090a8ee1a668b5b55cabb4a65277326fc0cb933767bb32128ec",
-   "source": {
-    "source_id": "gn_btc_breaking",
-    "name": "Google News â€” Bitcoin developments",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMilgFBVV95cUxNQzN6N29jLWJLbklzQ3dIYVJqaEU5SW9vVUl6N3RpYVJfM3VzRHpBWE9tMlkySk04TUdBenU2TzRfdEs4Qi02cVVYRmpVZF9vSHlhUDRnVDhJcjRzRnlRZGVjTmFTOFBXTWJHbVgzTUVOaGFsUTRVMnFEZmRVZTJxZXRkSU9KY0I4NzJXVFNXRFFfVzRaY3c",
-   "title": "Bitcoin Fell 44% in 2026. Here's What a Crypto Winter Means for Coinbase in 2027. - Yahoo Finance",
-   "summary": null,
-   "publisher": "Yahoo Finance",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQzN6N29jLWJLbklzQ3dIYVJqaEU5SW9vVUl6N3RpYVJfM3VzRHpBWE9tMlkySk04TUdBenU2TzRfdEs4Qi02cVVYRmpVZF9vSHlhUDRnVDhJcjRzRnlRZGVjTmFTOFBXTWJHbVgzTUVOaGFsUTRVMnFEZmRVZTJxZXRkSU9KY0I4NzJXVFNXRFFfVzRaY3c?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQzN6N29jLWJLbklzQ3dIYVJqaEU5SW9vVUl6N3RpYVJfM3VzRHpBWE9tMlkySk04TUdBenU2TzRfdEs4Qi02cVVYRmpVZF9vSHlhUDRnVDhJcjRzRnlRZGVjTmFTOFBXTWJHbVgzTUVOaGFsUTRVMnFEZmRVZTJxZXRkSU9KY0I4NzJXVFNXRFFfVzRaY3c?oc=5",
-   "published_at_raw": "Fri, 01 Jan 2027 07:53:01 GMT",
-   "published_at_utc": "2027-01-01T07:53:01Z",
-   "first_seen_at_utc": "2027-01-01T15:53:23Z",
-   "fetched_at_utc": "2027-01-01T15:53:23Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "BTC_MARKET",
-    "EXCHANGE_COUNTERPARTY",
-    "CRYPTO_INDUSTRY"
-   ],
-   "matched_keywords": [
-    "bitcoin",
-    "coinbase",
-    "crypto"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": "cluster:51fdb34de6f1a3c8",
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
   },
   {
    "schema_version": "1.0",
@@ -13690,42 +13733,6 @@
    "canonical_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA1OFhvNTgzcEFucFJSRlhHeUxnMHYxQXV3T0NCV2xVUnZaY2lDcEw1bUh2dUVRUGJVaE8tSVZoVWpLR3lsdlQ2QW9PS3BabjMtdmVJeEt5OEsweVg1NEFKbll6QUdvMzlydWRCNE8tcDh4WDlJaFd3dHUyOW9tZw?oc=5",
    "published_at_raw": "Thu, 31 Dec 2026 16:17:06 GMT",
    "published_at_utc": "2026-12-31T16:17:06Z",
-   "first_seen_at_utc": "2026-12-31T18:58:01Z",
-   "fetched_at_utc": "2026-12-31T18:58:01Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "GENERAL_UNCLASSIFIED"
-   ],
-   "matched_keywords": [],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
-  },
-  {
-   "schema_version": "1.0",
-   "item_id": "sha256:1d9e467548bc631b5245490269700b478dd0bf8715df4f0f16ac9b7abf42d027",
-   "source": {
-    "source_id": "gn_macro_fed",
-    "name": "Google News â€” Fed, rates & macro",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=%22Federal%20Reserve%22%20OR%20FOMC%20OR%20%22interest%20rates%22%20OR%20inflation%20OR%20%22jobs%20report%22%20OR%20%22Treasury%20yields%22%20OR%20%22dollar%20liquidity%22&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMisgFBVV95cUxNMll0QzRTRlA5VWt6ZWJ4VDBxNU55d2YyTVZhYlg0dmpsYVg0MWI1Ti1fX1J6ZXNFZ3VEWXRqMFVWcHBwZUp4dTdGMU1ESDYySk85bVRXckZsczE2VHJOTFVDZ2JpVWtxWGtland3TC14ME94Yi1jV0NqSjlXOHI5N0RtT2RNRlprSFlncHJJWkZyMElyOUFIOXVfbGNPUEVUaVR1RTFrODhzRE5lc2JnaWxR",
-   "title": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak - Bloomberg.com",
-   "summary": null,
-   "publisher": "Bloomberg.com",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMll0QzRTRlA5VWt6ZWJ4VDBxNU55d2YyTVZhYlg0dmpsYVg0MWI1Ti1fX1J6ZXNFZ3VEWXRqMFVWcHBwZUp4dTdGMU1ESDYySk85bVRXckZsczE2VHJOTFVDZ2JpVWtxWGtland3TC14ME94Yi1jV0NqSjlXOHI5N0RtT2RNRlprSFlncHJJWkZyMElyOUFIOXVfbGNPUEVUaVR1RTFrODhzRE5lc2JnaWxR?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMll0QzRTRlA5VWt6ZWJ4VDBxNU55d2YyTVZhYlg0dmpsYVg0MWI1Ti1fX1J6ZXNFZ3VEWXRqMFVWcHBwZUp4dTdGMU1ESDYySk85bVRXckZsczE2VHJOTFVDZ2JpVWtxWGtland3TC14ME94Yi1jV0NqSjlXOHI5N0RtT2RNRlprSFlncHJJWkZyMElyOUFIOXVfbGNPUEVUaVR1RTFrODhzRE5lc2JnaWxR?oc=5",
-   "published_at_raw": "Thu, 31 Dec 2026 16:03:55 GMT",
-   "published_at_utc": "2026-12-31T16:03:55Z",
    "first_seen_at_utc": "2026-12-31T18:58:01Z",
    "fetched_at_utc": "2026-12-31T18:58:01Z",
    "feed_categories": [],
