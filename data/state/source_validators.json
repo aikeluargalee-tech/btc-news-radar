@@ -2,8 +2,8 @@
  "schema_version": "1.0",
  "validators": {
   "aws_health_status": {
-   "etag": "\"30e61838f43e2171764eea408dbed826\"",
-   "last_modified": "Sat, 02 Jan 2027 02:38:36 GMT"
+   "etag": "\"94940d34ee5b23fe0cab131656923853\"",
+   "last_modified": "Sat, 02 Jan 2027 05:04:36 GMT"
   },
   "bitcoin_core_releases": {
    "etag": "\"6b3825e8-994c1\"",
@@ -16,12 +16,12 @@
    "etag": "W/\"13ae96cd1719455524a6d9c08f3e07a6-ssl\""
   },
   "cftc_enforcement": {
-   "etag": "W/\"1798835416\"",
-   "last_modified": "Fri, 01 Jan 2027 20:30:16 GMT"
+   "etag": "W/\"1798864217\"",
+   "last_modified": "Sat, 02 Jan 2027 04:30:17 GMT"
   },
   "cftc_press_releases": {
-   "etag": "W/\"1798834101\"",
-   "last_modified": "Fri, 01 Jan 2027 20:08:21 GMT"
+   "etag": "W/\"1798864214\"",
+   "last_modified": "Sat, 02 Jan 2027 04:30:14 GMT"
   },
   "cloudflare_status": {
    "last_modified": "Sat, 02 Jan 2027 00:01:28 GMT"
@@ -46,21 +46,21 @@
    "last_modified": "Wed, 30 Dec 2026 19:00:20 GMT"
   },
   "gcp_status": {
-   "last_modified": "Sat, 02 Jan 2027 02:38:07 GMT"
+   "last_modified": "Sat, 02 Jan 2027 05:05:05 GMT"
   },
   "kraken_status": {
-   "etag": "W/\"d47d312318bfdce492840ebea6277820\""
+   "etag": "W/\"9bc25445f4e2da905492e547b0f8609d\""
   },
   "ledger_status": {
-   "etag": "W/\"e8c9bfdeced9c9fa18d1e06e04275b05\""
+   "etag": "W/\"a329a9544b9a692c374eab13da6b0611\""
   },
   "nist_news": {
-   "etag": "W/\"1798857068\"",
-   "last_modified": "Sat, 02 Jan 2027 02:31:08 GMT"
+   "etag": "W/\"1798866079\"",
+   "last_modified": "Sat, 02 Jan 2027 05:01:19 GMT"
   },
   "sec_press_releases": {
-   "etag": "\"1798854300\"",
-   "last_modified": "Sat, 02 Jan 2027 01:45:00 GMT"
+   "etag": "\"1798862109\"",
+   "last_modified": "Sat, 02 Jan 2027 03:55:09 GMT"
   },
   "theblock_all": {
    "etag": "W/\"8100cb1739690e5adba7c214b1f56daa\"",
