@@ -3,6 +3,118 @@
  "items": [
   {
    "schema_version": "1.0",
+   "item_id": "sha256:2bc0d3b42b2ba67d737a805006416f9d9b7e0afe76d271680706af1c36b0e06d",
+   "source": {
+    "source_id": "gn_macro_fed",
+    "name": "Google News â€” Fed, rates & macro",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%22Federal%20Reserve%22%20OR%20FOMC%20OR%20%22interest%20rates%22%20OR%20inflation%20OR%20%22jobs%20report%22%20OR%20%22Treasury%20yields%22%20OR%20%22dollar%20liquidity%22&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMigwFBVV95cUxQMGR5OTg3VTc1Qmc2VWdGQ3QtdHFDbWZ3b1Fhblhhc0dSX2xtdTFIaWl4TnFKVm5xYlJZSkJpOWx5NXdMd0lMY0NIRnlEa1NsT0h5RFJwUkk0eTR3dE1sR2JITjNUNi1ZazFrQXlsbnpQZ0wtYU84MGwwLWFTZG1VbFdaYw",
+   "title": "Bank of England faces biggest credibility test among G7 central banks, former officials warn - The Guardian",
+   "summary": null,
+   "publisher": "The Guardian",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMGR5OTg3VTc1Qmc2VWdGQ3QtdHFDbWZ3b1Fhblhhc0dSX2xtdTFIaWl4TnFKVm5xYlJZSkJpOWx5NXdMd0lMY0NIRnlEa1NsT0h5RFJwUkk0eTR3dE1sR2JITjNUNi1ZazFrQXlsbnpQZ0wtYU84MGwwLWFTZG1VbFdaYw?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMGR5OTg3VTc1Qmc2VWdGQ3QtdHFDbWZ3b1Fhblhhc0dSX2xtdTFIaWl4TnFKVm5xYlJZSkJpOWx5NXdMd0lMY0NIRnlEa1NsT0h5RFJwUkk0eTR3dE1sR2JITjNUNi1ZazFrQXlsbnpQZ0wtYU84MGwwLWFTZG1VbFdaYw?oc=5",
+   "published_at_raw": "Sat, 02 Jan 2027 13:00:00 GMT",
+   "published_at_utc": "2027-01-02T13:00:00Z",
+   "first_seen_at_utc": "2027-01-02T13:05:19Z",
+   "fetched_at_utc": "2027-01-02T13:05:19Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "GENERAL_UNCLASSIFIED"
+   ],
+   "matched_keywords": [],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:5845b5d2dbdc50060a7b0a1cd8d529e37208448fcfa429aa2f0125b33cf37949",
+   "source": {
+    "source_id": "gn_ai_tech_equity_stress",
+    "name": "Google News — AI & mega-cap tech equity stress",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22AI%20stocks%22%20OR%20Nvidia%20OR%20Nasdaq%20OR%20hyperscaler%29%20%28selloff%20OR%20rout%20OR%20bubble%20OR%20crash%20OR%20capex%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMilAFBVV95cUxOUExscm5DUmk2QlE0eFNJd2l2MEtGTVJpSjRfOV9oRVAwLVFhSXdfWWgxQ0hWUE83cEM5RHowSHlhMEJCTnhpdVZjX1hVU2lfeWl0ZEdkeGRvak4zX0lmcXdubHRKS1F4LWdvUno2bjUtRTIydklfaVpUX3JEUlIyVnNhVnNuV2xrSXAzTEwxbFhqTG5O",
+   "title": "Alphabet: Buy The CapEx Fear For 40% Upside (NASDAQ:GOOG) - Seeking Alpha",
+   "summary": null,
+   "publisher": "Seeking Alpha",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUExscm5DUmk2QlE0eFNJd2l2MEtGTVJpSjRfOV9oRVAwLVFhSXdfWWgxQ0hWUE83cEM5RHowSHlhMEJCTnhpdVZjX1hVU2lfeWl0ZEdkeGRvak4zX0lmcXdubHRKS1F4LWdvUno2bjUtRTIydklfaVpUX3JEUlIyVnNhVnNuV2xrSXAzTEwxbFhqTG5O?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUExscm5DUmk2QlE0eFNJd2l2MEtGTVJpSjRfOV9oRVAwLVFhSXdfWWgxQ0hWUE83cEM5RHowSHlhMEJCTnhpdVZjX1hVU2lfeWl0ZEdkeGRvak4zX0lmcXdubHRKS1F4LWdvUno2bjUtRTIydklfaVpUX3JEUlIyVnNhVnNuV2xrSXAzTEwxbFhqTG5O?oc=5",
+   "published_at_raw": "Sat, 02 Jan 2027 12:42:52 GMT",
+   "published_at_utc": "2027-01-02T12:42:52Z",
+   "first_seen_at_utc": "2027-01-02T13:05:19Z",
+   "fetched_at_utc": "2027-01-02T13:05:19Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "GENERAL_UNCLASSIFIED"
+   ],
+   "matched_keywords": [],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:3f4017599ece116198c9d8b5c9f3fa4adeb84e49e3d28571ed990cce1d3ac424",
+   "source": {
+    "source_id": "gn_geopolitical_financial",
+    "name": "Google News â€” Geopolitical & financial-system stress",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28war%20OR%20airstrikes%20OR%20%22missile%20strike%22%20OR%20%22Strait%20of%20Hormuz%22%20OR%20geopolitical%20OR%20sanctions%20OR%20%22banking%20crisis%22%20OR%20%22bank%20failure%22%20OR%20%22sovereign%20debt%22%29%20%28markets%20OR%20oil%20OR%20Reuters%20OR%20Bloomberg%20OR%20AP%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMifEFVX3lxTE5xNmxGNlVQRUd3UGxaaTlZSzI4bjZ4WWpLTzViYjhHYWJiM3BfNEwyMWhaQWNjY1JtWWtDam94OVV6M0o1SUY3VS04TnNzdzlRTFVlSFlEQ09reDREUFdPbkoxdmlQdUpzMS1lVi1qWlN5RnRoM3U5d000NDA",
+   "title": "PODCAST: US and Israel reignite war on Iran - Reuters",
+   "summary": null,
+   "publisher": "Reuters",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xNmxGNlVQRUd3UGxaaTlZSzI4bjZ4WWpLTzViYjhHYWJiM3BfNEwyMWhaQWNjY1JtWWtDam94OVV6M0o1SUY3VS04TnNzdzlRTFVlSFlEQ09reDREUFdPbkoxdmlQdUpzMS1lVi1qWlN5RnRoM3U5d000NDA?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xNmxGNlVQRUd3UGxaaTlZSzI4bjZ4WWpLTzViYjhHYWJiM3BfNEwyMWhaQWNjY1JtWWtDam94OVV6M0o1SUY3VS04TnNzdzlRTFVlSFlEQ09reDREUFdPbkoxdmlQdUpzMS1lVi1qWlN5RnRoM3U5d000NDA?oc=5",
+   "published_at_raw": "Sat, 02 Jan 2027 12:40:27 GMT",
+   "published_at_utc": "2027-01-02T12:40:27Z",
+   "first_seen_at_utc": "2027-01-02T13:05:19Z",
+   "fetched_at_utc": "2027-01-02T13:05:19Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "GEOPOLITICAL_SYSTEMIC"
+   ],
+   "matched_keywords": [
+    "war",
+    "iran",
+    "israel"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:8ff21829ff066f6ae069d1a2767a8b329b7a25722452542437686cfb033ca472",
    "source": {
     "source_id": "gn_btc_breaking",
@@ -122,6 +234,45 @@
   },
   {
    "schema_version": "1.0",
+   "item_id": "sha256:cfa1604a3599e218cfc4a7065b08d75894c4ff96f5a06553d4c493e38316a4ad",
+   "source": {
+    "source_id": "gn_geopolitical_financial",
+    "name": "Google News â€” Geopolitical & financial-system stress",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28war%20OR%20airstrikes%20OR%20%22missile%20strike%22%20OR%20%22Strait%20of%20Hormuz%22%20OR%20geopolitical%20OR%20sanctions%20OR%20%22banking%20crisis%22%20OR%20%22bank%20failure%22%20OR%20%22sovereign%20debt%22%29%20%28markets%20OR%20oil%20OR%20Reuters%20OR%20Bloomberg%20OR%20AP%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMixAFBVV95cUxNRDhYVkM0OWNvLVJFSF9OQlpPaHplclRKYnRhUURTTkVKVTlzcUlxVlcyaEJQMHN5elF3YUw5ZU8xNFNvWE9jd2Q3Y1o1UERTRnktNUpTZDhfZ1A4UUllXzU0bDJJNVdtaXVXWXJLdVFsUmROXzdzcW5QUjB0VVRnUk55cEQyX0pGaXdZM1pBcklOYW1SWHBNZzNFUUJCenU0SXVuN2lvTWZjSHU3UVlXT2FBSW5ud3VPV05hMUVXcm94X1VY0gHLAUFVX3lxTE9OLUNER183Z3FsYWdpX1Ezc1d0LThTWkFEbzdfNFZRd012aDJ6S0JRTlhIM3MyT2dJWGRDX1hRbVd6VUtDVWRkZWNkVzZyWURFNFFzMXM1Ylp6dDhmYzlsOFJxcmQ0cWZ5b0RHQzVOWTFEU3F0X2VWUUk4cUpwajhuUnN5b0c5Tk9hQnI4QVhxRi1DNjdWY0lydjBsRnVJcTJTT1BuTGtDOEI3c1Y5TzhhdFB0VFpfQS12REdsZWlRbk1IVDIxUnIzUXhz",
+   "title": "US-Iran war escalates again: What it means for India’s oil, gas supplies - The Financial Express",
+   "summary": null,
+   "publisher": "The Financial Express",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRDhYVkM0OWNvLVJFSF9OQlpPaHplclRKYnRhUURTTkVKVTlzcUlxVlcyaEJQMHN5elF3YUw5ZU8xNFNvWE9jd2Q3Y1o1UERTRnktNUpTZDhfZ1A4UUllXzU0bDJJNVdtaXVXWXJLdVFsUmROXzdzcW5QUjB0VVRnUk55cEQyX0pGaXdZM1pBcklOYW1SWHBNZzNFUUJCenU0SXVuN2lvTWZjSHU3UVlXT2FBSW5ud3VPV05hMUVXcm94X1VY0gHLAUFVX3lxTE9OLUNER183Z3FsYWdpX1Ezc1d0LThTWkFEbzdfNFZRd012aDJ6S0JRTlhIM3MyT2dJWGRDX1hRbVd6VUtDVWRkZWNkVzZyWURFNFFzMXM1Ylp6dDhmYzlsOFJxcmQ0cWZ5b0RHQzVOWTFEU3F0X2VWUUk4cUpwajhuUnN5b0c5Tk9hQnI4QVhxRi1DNjdWY0lydjBsRnVJcTJTT1BuTGtDOEI3c1Y5TzhhdFB0VFpfQS12REdsZWlRbk1IVDIxUnIzUXhz?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRDhYVkM0OWNvLVJFSF9OQlpPaHplclRKYnRhUURTTkVKVTlzcUlxVlcyaEJQMHN5elF3YUw5ZU8xNFNvWE9jd2Q3Y1o1UERTRnktNUpTZDhfZ1A4UUllXzU0bDJJNVdtaXVXWXJLdVFsUmROXzdzcW5QUjB0VVRnUk55cEQyX0pGaXdZM1pBcklOYW1SWHBNZzNFUUJCenU0SXVuN2lvTWZjSHU3UVlXT2FBSW5ud3VPV05hMUVXcm94X1VY0gHLAUFVX3lxTE9OLUNER183Z3FsYWdpX1Ezc1d0LThTWkFEbzdfNFZRd012aDJ6S0JRTlhIM3MyT2dJWGRDX1hRbVd6VUtDVWRkZWNkVzZyWURFNFFzMXM1Ylp6dDhmYzlsOFJxcmQ0cWZ5b0RHQzVOWTFEU3F0X2VWUUk4cUpwajhuUnN5b0c5Tk9hQnI4QVhxRi1DNjdWY0lydjBsRnVJcTJTT1BuTGtDOEI3c1Y5TzhhdFB0VFpfQS12REdsZWlRbk1IVDIxUnIzUXhz?oc=5",
+   "published_at_raw": "Sat, 02 Jan 2027 12:28:23 GMT",
+   "published_at_utc": "2027-01-02T12:28:23Z",
+   "first_seen_at_utc": "2027-01-02T13:05:19Z",
+   "fetched_at_utc": "2027-01-02T13:05:19Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "GEOPOLITICAL_SYSTEMIC"
+   ],
+   "matched_keywords": [
+    "war",
+    "iran"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:cbb7134f6f73716607dc479e8afbbb7f511e46307fe34d9004b6b62e15f3d8a7",
    "source": {
     "source_id": "gn_crypto_regulation",
@@ -161,6 +312,45 @@
    "matched_commentary_terms": [
     "could"
    ]
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:8dd623553ccd8f218f33b0a36dfcaebfa5d9e60d8d04c4fc759df04ee458e853",
+   "source": {
+    "source_id": "gn_geopolitical_financial",
+    "name": "Google News â€” Geopolitical & financial-system stress",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28war%20OR%20airstrikes%20OR%20%22missile%20strike%22%20OR%20%22Strait%20of%20Hormuz%22%20OR%20geopolitical%20OR%20sanctions%20OR%20%22banking%20crisis%22%20OR%20%22bank%20failure%22%20OR%20%22sovereign%20debt%22%29%20%28markets%20OR%20oil%20OR%20Reuters%20OR%20Bloomberg%20OR%20AP%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMihwFBVV95cUxPd0pRSERHMXBiR2FWOHJCSXJ2ZjFfVlRlUVdqc19OWkFFaUR3ajljTTBZZUs2WG1kZG90N1BpTUI2QWxtNmJqa3paajNESEVjUEJfOXpfVmhZMFAyY3lsbjRBYlpQZnRsRnhxaURzQldaMjZYNlBiMm5sYjB3YnNqNU5vNHliMUE",
+   "title": "When will the Iran war end? The terms of both sides, the mediators and the signs to watch - globaloilshock.com",
+   "summary": null,
+   "publisher": "globaloilshock.com",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPd0pRSERHMXBiR2FWOHJCSXJ2ZjFfVlRlUVdqc19OWkFFaUR3ajljTTBZZUs2WG1kZG90N1BpTUI2QWxtNmJqa3paajNESEVjUEJfOXpfVmhZMFAyY3lsbjRBYlpQZnRsRnhxaURzQldaMjZYNlBiMm5sYjB3YnNqNU5vNHliMUE?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPd0pRSERHMXBiR2FWOHJCSXJ2ZjFfVlRlUVdqc19OWkFFaUR3ajljTTBZZUs2WG1kZG90N1BpTUI2QWxtNmJqa3paajNESEVjUEJfOXpfVmhZMFAyY3lsbjRBYlpQZnRsRnhxaURzQldaMjZYNlBiMm5sYjB3YnNqNU5vNHliMUE?oc=5",
+   "published_at_raw": "Sat, 02 Jan 2027 12:15:58 GMT",
+   "published_at_utc": "2027-01-02T12:15:58Z",
+   "first_seen_at_utc": "2027-01-02T13:05:19Z",
+   "fetched_at_utc": "2027-01-02T13:05:19Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "GEOPOLITICAL_SYSTEMIC"
+   ],
+   "matched_keywords": [
+    "war",
+    "iran"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
   },
   {
    "schema_version": "1.0",
@@ -463,6 +653,45 @@
    ],
    "matched_keywords": [
     "bitcoin"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:eca561196f763759467aedecfc9cbe193c843d8b6fd89368c1f4017569653dae",
+   "source": {
+    "source_id": "gn_geopolitical_financial",
+    "name": "Google News â€” Geopolitical & financial-system stress",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28war%20OR%20airstrikes%20OR%20%22missile%20strike%22%20OR%20%22Strait%20of%20Hormuz%22%20OR%20geopolitical%20OR%20sanctions%20OR%20%22banking%20crisis%22%20OR%20%22bank%20failure%22%20OR%20%22sovereign%20debt%22%29%20%28markets%20OR%20oil%20OR%20Reuters%20OR%20Bloomberg%20OR%20AP%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMiqgFBVV95cUxPbk9NdFhyMnF4a2wzY1ZzZHNrbWhzMEFVREx2dEUzR2hUVlpfNWRhLWU4MlBBN1VaXzFZb2hoQktjOVlYOS1JZFUwMzE4QkNseGcxLTJnenpESHpzTC1nNXVObzJ2U19XYm91aHBhYnV3NUtUOEVKeUwzYUlVaC1sOGlQa2xxUWFqQVFUYmt2WVhpbmVTdk1wd2NLc05QeWR3R2I0R0ZycnJZQQ",
+   "title": "War on Iran tests Nigeria’s 2027 budget math as crude tops $90 a barrel - Nairametrics",
+   "summary": null,
+   "publisher": "Nairametrics",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbk9NdFhyMnF4a2wzY1ZzZHNrbWhzMEFVREx2dEUzR2hUVlpfNWRhLWU4MlBBN1VaXzFZb2hoQktjOVlYOS1JZFUwMzE4QkNseGcxLTJnenpESHpzTC1nNXVObzJ2U19XYm91aHBhYnV3NUtUOEVKeUwzYUlVaC1sOGlQa2xxUWFqQVFUYmt2WVhpbmVTdk1wd2NLc05QeWR3R2I0R0ZycnJZQQ?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbk9NdFhyMnF4a2wzY1ZzZHNrbWhzMEFVREx2dEUzR2hUVlpfNWRhLWU4MlBBN1VaXzFZb2hoQktjOVlYOS1JZFUwMzE4QkNseGcxLTJnenpESHpzTC1nNXVObzJ2U19XYm91aHBhYnV3NUtUOEVKeUwzYUlVaC1sOGlQa2xxUWFqQVFUYmt2WVhpbmVTdk1wd2NLc05QeWR3R2I0R0ZycnJZQQ?oc=5",
+   "published_at_raw": "Sat, 02 Jan 2027 11:39:19 GMT",
+   "published_at_utc": "2027-01-02T11:39:19Z",
+   "first_seen_at_utc": "2027-01-02T13:05:19Z",
+   "fetched_at_utc": "2027-01-02T13:05:19Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "GEOPOLITICAL_SYSTEMIC"
+   ],
+   "matched_keywords": [
+    "war",
+    "iran"
    ],
    "category_origin": "rule_based_heuristic",
    "related_cluster_id": null,
@@ -6792,6 +7021,85 @@
   },
   {
    "schema_version": "1.0",
+   "item_id": "sha256:90b8631822e9f1ecd0e024642dc97597dc418fbc971ee645b27c5a461f9866fe",
+   "source": {
+    "source_id": "gn_geopolitical_financial",
+    "name": "Google News â€” Geopolitical & financial-system stress",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28war%20OR%20airstrikes%20OR%20%22missile%20strike%22%20OR%20%22Strait%20of%20Hormuz%22%20OR%20geopolitical%20OR%20sanctions%20OR%20%22banking%20crisis%22%20OR%20%22bank%20failure%22%20OR%20%22sovereign%20debt%22%29%20%28markets%20OR%20oil%20OR%20Reuters%20OR%20Bloomberg%20OR%20AP%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMiqAFBVV95cUxNTlRnUzBxOVB6QWFtTEZ6djl4WVI1OElMQjJ5SEh2c3N2QUxZNmRkZVVVTFAtZFlCekVKSVh4emFFMGFPcThNZTlPTlFEQW94SEc0MkladFg4VHp2VjVicU1TX2FHVVFTNEQxN1ZWZ1Q3ZzhxY2lBOGJwQTBwRUY4S0szSUQxUE5UWE5iU2ZmRjA2ZU5CTU1iNUVEV0MyNjNvVVJCbGVGa2I",
+   "title": "Watch Iran War Escalation Clouds Prospects for Diplomacy - Bloomberg",
+   "summary": null,
+   "publisher": "Bloomberg",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTlRnUzBxOVB6QWFtTEZ6djl4WVI1OElMQjJ5SEh2c3N2QUxZNmRkZVVVTFAtZFlCekVKSVh4emFFMGFPcThNZTlPTlFEQW94SEc0MkladFg4VHp2VjVicU1TX2FHVVFTNEQxN1ZWZ1Q3ZzhxY2lBOGJwQTBwRUY4S0szSUQxUE5UWE5iU2ZmRjA2ZU5CTU1iNUVEV0MyNjNvVVJCbGVGa2I?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTlRnUzBxOVB6QWFtTEZ6djl4WVI1OElMQjJ5SEh2c3N2QUxZNmRkZVVVTFAtZFlCekVKSVh4emFFMGFPcThNZTlPTlFEQW94SEc0MkladFg4VHp2VjVicU1TX2FHVVFTNEQxN1ZWZ1Q3ZzhxY2lBOGJwQTBwRUY4S0szSUQxUE5UWE5iU2ZmRjA2ZU5CTU1iNUVEV0MyNjNvVVJCbGVGa2I?oc=5",
+   "published_at_raw": "Sat, 02 Jan 2027 00:00:00 GMT",
+   "published_at_utc": "2027-01-02T00:00:00Z",
+   "first_seen_at_utc": "2027-01-02T13:05:19Z",
+   "fetched_at_utc": "2027-01-02T13:05:19Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "GEOPOLITICAL_SYSTEMIC"
+   ],
+   "matched_keywords": [
+    "war",
+    "iran"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:3e074091beee9a8c635aed6f42b4a41c824cb227cf4c076065b4cacd7d58bea9",
+   "source": {
+    "source_id": "gn_crypto_regulation",
+    "name": "Google News â€” Crypto regulation & legal",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28Bitcoin%20OR%20crypto%29%20%28regulation%20OR%20SEC%20OR%20CFTC%20OR%20%22court%20ruling%22%20OR%20lawsuit%20OR%20legislation%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMinAFBVV95cUxQaWJZd1RaQXEyTnNZSjFyNVNTTmxaOVI4VnZHbHJEVFJJT0hKUm1xSFhNMEh3LTBZcmh2X2FTRHpuQ0pKTHRiTlhiLTdYekZHemxGaHBpRXJ1Si1WT04tUFpQYl9LcXNLc3QtSTVqM1NjOFVNelNvRnEwOFRuNGNieTkzMzRLTkFxTDd6UnVfLXFIRWk1ZXp2T0NoSFc",
+   "title": "Robert Kiyosaki Told Followers to Buy the Dip—Then Dumped All His Crypto in 2026 - Bitcoin News",
+   "summary": null,
+   "publisher": "Bitcoin News",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaWJZd1RaQXEyTnNZSjFyNVNTTmxaOVI4VnZHbHJEVFJJT0hKUm1xSFhNMEh3LTBZcmh2X2FTRHpuQ0pKTHRiTlhiLTdYekZHemxGaHBpRXJ1Si1WT04tUFpQYl9LcXNLc3QtSTVqM1NjOFVNelNvRnEwOFRuNGNieTkzMzRLTkFxTDd6UnVfLXFIRWk1ZXp2T0NoSFc?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaWJZd1RaQXEyTnNZSjFyNVNTTmxaOVI4VnZHbHJEVFJJT0hKUm1xSFhNMEh3LTBZcmh2X2FTRHpuQ0pKTHRiTlhiLTdYekZHemxGaHBpRXJ1Si1WT04tUFpQYl9LcXNLc3QtSTVqM1NjOFVNelNvRnEwOFRuNGNieTkzMzRLTkFxTDd6UnVfLXFIRWk1ZXp2T0NoSFc?oc=5",
+   "published_at_raw": "Sat, 02 Jan 2027 00:00:00 GMT",
+   "published_at_utc": "2027-01-02T00:00:00Z",
+   "first_seen_at_utc": "2027-01-02T13:05:19Z",
+   "fetched_at_utc": "2027-01-02T13:05:19Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET",
+    "CRYPTO_INDUSTRY"
+   ],
+   "matched_keywords": [
+    "bitcoin",
+    "crypto"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:ea8cc0588ae5727197d2bea66885b55c81582598b81521a86a08a24b2ef5e5b1",
    "source": {
     "source_id": "gn_macro_fed",
@@ -11179,6 +11487,46 @@
   },
   {
    "schema_version": "1.0",
+   "item_id": "sha256:1f90fd412319d09081a841b81b99872d23f604e9aaa2d5c40293c7d25ed5dfbd",
+   "source": {
+    "source_id": "gn_crypto_exchange_risk",
+    "name": "Google News â€” Crypto exchange risk",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=crypto%20exchange%20%28insolvency%20OR%20bankruptcy%20OR%20%22withdrawals%20suspended%22%20OR%20hack%20OR%20exploit%20OR%20%22proof%20of%20reserves%22%20OR%20outage%20OR%20%22bad%20debt%22%20OR%20%22lending%20halt%22%20OR%20%22collateral%20call%22%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMijAJBVV95cUxObHFTMXFJcVBQc2oxcEdGdlZNeWpKdlkzcFNwX0cwUlBhZnI3Y0hIMjZFOGwyV1F3Y1hkam1XQXAtMzd4djVlMGphelBXcGJVUmlURXJFenlYVzJJbjJNYUF1c3g1RUE2aG1TcE5IaWs3aGdPYWFtUjhHUk5VTVNhb2JjSUlia1U1QTBFZkJmQ1hyS1lkUzFyVlZnVGRPSS00M0o2YXpVRWFoNV9aVUJJd3lGMml5NWNzSjBsa1kwYTF6QWhTc1dsalNscnpXUWJOMGN4cmZjaGYyQUhlYlh5ZW5yaUVSaDNzRERZMmE1em5BQTNvRmJoQjZFNENWVG4yWkg4UVhHQmpEY3ZU0gGSAkFVX3lxTE1HdlAxY1JVQ3BiRnFwcjhYSUlpVjRPRXV0aE5mNHh4T2p3eWJVY2x1aXZIcENfNWM4b2JMbVJFcnY4clJjaDJIRWstMzlNNXNRT2k0aV9DUy1jTG9zMlE5RXZoSlE0VjF2aDQ2ZXVLSDR3My0tc1lXVEVBS2N4emJSVTFETGgtaTlrTnNlUkpNM2llWEI4NXVmR2s5dF9Ub040WFUydklCWGg2Q09CaURJYWRZcnZFVHdXZXEwNEFNZEJ4N0RCMVhwajlsdEdvRm9kTm5sTllZRkFLaHZydlJPQWtkVHZvWFJpV2xzLWR4UHZrTHVxM1ZCeVVlSFlIVnR2c2x2ZG96cUpVUFQ3U0tnTUE",
+   "title": "World's largest cryptocurrency exchange’s wallet service suspends operations after hacking incident - The Times of India",
+   "summary": null,
+   "publisher": "The Times of India",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxObHFTMXFJcVBQc2oxcEdGdlZNeWpKdlkzcFNwX0cwUlBhZnI3Y0hIMjZFOGwyV1F3Y1hkam1XQXAtMzd4djVlMGphelBXcGJVUmlURXJFenlYVzJJbjJNYUF1c3g1RUE2aG1TcE5IaWs3aGdPYWFtUjhHUk5VTVNhb2JjSUlia1U1QTBFZkJmQ1hyS1lkUzFyVlZnVGRPSS00M0o2YXpVRWFoNV9aVUJJd3lGMml5NWNzSjBsa1kwYTF6QWhTc1dsalNscnpXUWJOMGN4cmZjaGYyQUhlYlh5ZW5yaUVSaDNzRERZMmE1em5BQTNvRmJoQjZFNENWVG4yWkg4UVhHQmpEY3ZU0gGSAkFVX3lxTE1HdlAxY1JVQ3BiRnFwcjhYSUlpVjRPRXV0aE5mNHh4T2p3eWJVY2x1aXZIcENfNWM4b2JMbVJFcnY4clJjaDJIRWstMzlNNXNRT2k0aV9DUy1jTG9zMlE5RXZoSlE0VjF2aDQ2ZXVLSDR3My0tc1lXVEVBS2N4emJSVTFETGgtaTlrTnNlUkpNM2llWEI4NXVmR2s5dF9Ub040WFUydklCWGg2Q09CaURJYWRZcnZFVHdXZXEwNEFNZEJ4N0RCMVhwajlsdEdvRm9kTm5sTllZRkFLaHZydlJPQWtkVHZvWFJpV2xzLWR4UHZrTHVxM1ZCeVVlSFlIVnR2c2x2ZG96cUpVUFQ3U0tnTUE?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxObHFTMXFJcVBQc2oxcEdGdlZNeWpKdlkzcFNwX0cwUlBhZnI3Y0hIMjZFOGwyV1F3Y1hkam1XQXAtMzd4djVlMGphelBXcGJVUmlURXJFenlYVzJJbjJNYUF1c3g1RUE2aG1TcE5IaWs3aGdPYWFtUjhHUk5VTVNhb2JjSUlia1U1QTBFZkJmQ1hyS1lkUzFyVlZnVGRPSS00M0o2YXpVRWFoNV9aVUJJd3lGMml5NWNzSjBsa1kwYTF6QWhTc1dsalNscnpXUWJOMGN4cmZjaGYyQUhlYlh5ZW5yaUVSaDNzRERZMmE1em5BQTNvRmJoQjZFNENWVG4yWkg4UVhHQmpEY3ZU0gGSAkFVX3lxTE1HdlAxY1JVQ3BiRnFwcjhYSUlpVjRPRXV0aE5mNHh4T2p3eWJVY2x1aXZIcENfNWM4b2JMbVJFcnY4clJjaDJIRWstMzlNNXNRT2k0aV9DUy1jTG9zMlE5RXZoSlE0VjF2aDQ2ZXVLSDR3My0tc1lXVEVBS2N4emJSVTFETGgtaTlrTnNlUkpNM2llWEI4NXVmR2s5dF9Ub040WFUydklCWGg2Q09CaURJYWRZcnZFVHdXZXEwNEFNZEJ4N0RCMVhwajlsdEdvRm9kTm5sTllZRkFLaHZydlJPQWtkVHZvWFJpV2xzLWR4UHZrTHVxM1ZCeVVlSFlIVnR2c2x2ZG96cUpVUFQ3U0tnTUE?oc=5",
+   "published_at_raw": "Fri, 01 Jan 2027 13:13:00 GMT",
+   "published_at_utc": "2027-01-01T13:13:00Z",
+   "first_seen_at_utc": "2027-01-02T13:05:19Z",
+   "fetched_at_utc": "2027-01-02T13:05:19Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "EXCHANGE_COUNTERPARTY",
+    "CRYPTO_INDUSTRY"
+   ],
+   "matched_keywords": [
+    "exchange",
+    "cryptocurrency"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:cd0ebf3e019c9c7ed69098f93e1eb026dedea2311a118d7c6136820b4654afdb",
    "source": {
     "source_id": "gn_btc_protocol_quantum",
@@ -15480,6 +15828,48 @@
   },
   {
    "schema_version": "1.0",
+   "item_id": "sha256:f803b9d5fa15324a5e6199d34efb86eeeae8ccc591da2aa31b36b9a55de82a31",
+   "source": {
+    "source_id": "gn_crypto_exchange_risk",
+    "name": "Google News â€” Crypto exchange risk",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=crypto%20exchange%20%28insolvency%20OR%20bankruptcy%20OR%20%22withdrawals%20suspended%22%20OR%20hack%20OR%20exploit%20OR%20%22proof%20of%20reserves%22%20OR%20outage%20OR%20%22bad%20debt%22%20OR%20%22lending%20halt%22%20OR%20%22collateral%20call%22%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMijwFBVV95cUxNcU4wemxET3dLU1VmaTVIeF8xZllKaWt3cmlVQjl0d0QzNXVvNC1pZzQtVHRybDUwaHdkYU1FVVcxYVd0RUctRHhxc0ZqaUtiM3FqTi1OVjZFaXVsRjRNaHlJTzJmU3dSRDE2bGtTWGp2OEZ2N0VIWkgwWGdiNldCeTFSalNkNERUZEljSTNnaw",
+   "title": "The Biggest Crypto Heists of 2026, Led by Binance's Record $6.3B Loss - Bitcoin News",
+   "summary": null,
+   "publisher": "Bitcoin News",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcU4wemxET3dLU1VmaTVIeF8xZllKaWt3cmlVQjl0d0QzNXVvNC1pZzQtVHRybDUwaHdkYU1FVVcxYVd0RUctRHhxc0ZqaUtiM3FqTi1OVjZFaXVsRjRNaHlJTzJmU3dSRDE2bGtTWGp2OEZ2N0VIWkgwWGdiNldCeTFSalNkNERUZEljSTNnaw?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcU4wemxET3dLU1VmaTVIeF8xZllKaWt3cmlVQjl0d0QzNXVvNC1pZzQtVHRybDUwaHdkYU1FVVcxYVd0RUctRHhxc0ZqaUtiM3FqTi1OVjZFaXVsRjRNaHlJTzJmU3dSRDE2bGtTWGp2OEZ2N0VIWkgwWGdiNldCeTFSalNkNERUZEljSTNnaw?oc=5",
+   "published_at_raw": "Thu, 31 Dec 2026 20:00:00 GMT",
+   "published_at_utc": "2026-12-31T20:00:00Z",
+   "first_seen_at_utc": "2027-01-02T13:05:19Z",
+   "fetched_at_utc": "2027-01-02T13:05:19Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET",
+    "EXCHANGE_COUNTERPARTY",
+    "CRYPTO_INDUSTRY"
+   ],
+   "matched_keywords": [
+    "bitcoin",
+    "binance",
+    "crypto"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:f134cb16064acbd5fe35247eb22d99be7124d674bfe89118f55800b988963641",
    "source": {
     "source_id": "gn_geopolitical_financial",
@@ -15744,6 +16134,46 @@
    ],
    "matched_keywords": [
     "downgrade"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:2bd7cf1c6eb599476a4e7ed106fbcfd36f522ef4eae78035b18844bc1e066dbd",
+   "source": {
+    "source_id": "gn_crypto_exchange_risk",
+    "name": "Google News â€” Crypto exchange risk",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=crypto%20exchange%20%28insolvency%20OR%20bankruptcy%20OR%20%22withdrawals%20suspended%22%20OR%20hack%20OR%20exploit%20OR%20%22proof%20of%20reserves%22%20OR%20outage%20OR%20%22bad%20debt%22%20OR%20%22lending%20halt%22%20OR%20%22collateral%20call%22%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMioAFBVV95cUxQYnVncUVLUFNMZ1hpQ3NoTlFJUWlGOTFWRXFQNDdRUGhtbHlfMVM3NnpGZVVYVHFKSzlCWERFaUVQdGtSdS00Yno1MEt2R3R6aGtXUC1SWEp0cU81N3g0cTNFWjVEQkJGWm1sNklfZm1hNVROOWxPV3MtVUJGYUlfTnVuYnRZRGpiU3ptNktaVUdra3g0VnRYZ21mWC1wYkVD",
+   "title": "Crypto Hack Losses Tripled to Record $10 Billion in 2026 - PYMNTS.com",
+   "summary": null,
+   "publisher": "PYMNTS.com",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYnVncUVLUFNMZ1hpQ3NoTlFJUWlGOTFWRXFQNDdRUGhtbHlfMVM3NnpGZVVYVHFKSzlCWERFaUVQdGtSdS00Yno1MEt2R3R6aGtXUC1SWEp0cU81N3g0cTNFWjVEQkJGWm1sNklfZm1hNVROOWxPV3MtVUJGYUlfTnVuYnRZRGpiU3ptNktaVUdra3g0VnRYZ21mWC1wYkVD?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYnVncUVLUFNMZ1hpQ3NoTlFJUWlGOTFWRXFQNDdRUGhtbHlfMVM3NnpGZVVYVHFKSzlCWERFaUVQdGtSdS00Yno1MEt2R3R6aGtXUC1SWEp0cU81N3g0cTNFWjVEQkJGWm1sNklfZm1hNVROOWxPV3MtVUJGYUlfTnVuYnRZRGpiU3ptNktaVUdra3g0VnRYZ21mWC1wYkVD?oc=5",
+   "published_at_raw": "Thu, 31 Dec 2026 19:09:54 GMT",
+   "published_at_utc": "2026-12-31T19:09:54Z",
+   "first_seen_at_utc": "2027-01-02T13:05:19Z",
+   "fetched_at_utc": "2027-01-02T13:05:19Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "CUSTODY_CYBERSECURITY",
+    "CRYPTO_INDUSTRY"
+   ],
+   "matched_keywords": [
+    "hack",
+    "crypto"
    ],
    "category_origin": "rule_based_heuristic",
    "related_cluster_id": null,
@@ -17207,44 +17637,6 @@
    "matched_commentary_terms": [
     "could"
    ]
-  },
-  {
-   "schema_version": "1.0",
-   "item_id": "sha256:c8c1024526f4c7cd2f69dfd145e051acbd38bf51d51a9625bc5d661a72c3b60d",
-   "source": {
-    "source_id": "gn_macro_fed",
-    "name": "Google News â€” Fed, rates & macro",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=%22Federal%20Reserve%22%20OR%20FOMC%20OR%20%22interest%20rates%22%20OR%20inflation%20OR%20%22jobs%20report%22%20OR%20%22Treasury%20yields%22%20OR%20%22dollar%20liquidity%22&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMi5wFBVV95cUxOZWR4Rld3N2luTHZTdll3RnN3elFucGI2Q05fR1ExTEJzMG5TOTRqSjhuQ3I3UVBmdjQ2R3dUOWFQTzBNSFMwVHdrZEVmclZqVUJ6YVo2WXZqSmZ6bkFiaE5Xb0hDWEd1c1dPbFpBcmlScWtTZ2lKZy01NXhjYVljaFRObmJtLXBMWFFjQ2ZRNEd2SExvTWI0YUlTSVZrYUFYMk94cDloRWxNbW5xelNjbGpLbnV4eXRaUUU2a2k5VzBKQk15U2plR1g2ODZoS3lYRjBEaHNvMWpzdjBYMEZBMjZhVjJRUlE",
-   "title": "Federal Student Loan Borrowers Have Until Today to Lower Interest Rates Through Autopay - exploreJefferson",
-   "summary": null,
-   "publisher": "exploreJefferson",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZWR4Rld3N2luTHZTdll3RnN3elFucGI2Q05fR1ExTEJzMG5TOTRqSjhuQ3I3UVBmdjQ2R3dUOWFQTzBNSFMwVHdrZEVmclZqVUJ6YVo2WXZqSmZ6bkFiaE5Xb0hDWEd1c1dPbFpBcmlScWtTZ2lKZy01NXhjYVljaFRObmJtLXBMWFFjQ2ZRNEd2SExvTWI0YUlTSVZrYUFYMk94cDloRWxNbW5xelNjbGpLbnV4eXRaUUU2a2k5VzBKQk15U2plR1g2ODZoS3lYRjBEaHNvMWpzdjBYMEZBMjZhVjJRUlE?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZWR4Rld3N2luTHZTdll3RnN3elFucGI2Q05fR1ExTEJzMG5TOTRqSjhuQ3I3UVBmdjQ2R3dUOWFQTzBNSFMwVHdrZEVmclZqVUJ6YVo2WXZqSmZ6bkFiaE5Xb0hDWEd1c1dPbFpBcmlScWtTZ2lKZy01NXhjYVljaFRObmJtLXBMWFFjQ2ZRNEd2SExvTWI0YUlTSVZrYUFYMk94cDloRWxNbW5xelNjbGpLbnV4eXRaUUU2a2k5VzBKQk15U2plR1g2ODZoS3lYRjBEaHNvMWpzdjBYMEZBMjZhVjJRUlE?oc=5",
-   "published_at_raw": "Thu, 31 Dec 2026 16:41:44 GMT",
-   "published_at_utc": "2026-12-31T16:41:44Z",
-   "first_seen_at_utc": "2026-12-31T18:58:01Z",
-   "fetched_at_utc": "2026-12-31T18:58:01Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "MACRO_POLICY"
-   ],
-   "matched_keywords": [
-    "interest rates"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
   },
   {
    "schema_version": "1.0",
@@ -29283,6 +29675,44 @@
   },
   {
    "schema_version": "1.0",
+   "item_id": "sha256:57b9d64c85c04d3a23b597eb4ce4e94d35f46210bca2a997a3837a148ec625f2",
+   "source": {
+    "source_id": "gn_crypto_exchange_risk",
+    "name": "Google News â€” Crypto exchange risk",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=crypto%20exchange%20%28insolvency%20OR%20bankruptcy%20OR%20%22withdrawals%20suspended%22%20OR%20hack%20OR%20exploit%20OR%20%22proof%20of%20reserves%22%20OR%20outage%20OR%20%22bad%20debt%22%20OR%20%22lending%20halt%22%20OR%20%22collateral%20call%22%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMiswFBVV95cUxNb3BIRjZSRlZheWtDUzA0LXJ4ZnJ2bHdTUXEtS09RRmtlQUlnUmc3TERObFlyMXhQM2V4bDBMVGFaOC1oVWhETlFwbWRyOXNxLVJRS1U4OFowV1p4dWlyYW1ZTTQwdWZmbjNYemh3SnRfZGhnMk9DeE1aQ2NCSzhTNTJDeDlaTzljek9BUFVmYlRUbGVTSHMySjRBY19UZDhUSndpZjRSOXhhNnVCT2VyUEhLWQ",
+   "title": "North Korea stole record $7 billion in cryptocurrency in 2026: Seoul - France 24",
+   "summary": null,
+   "publisher": "France 24",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb3BIRjZSRlZheWtDUzA0LXJ4ZnJ2bHdTUXEtS09RRmtlQUlnUmc3TERObFlyMXhQM2V4bDBMVGFaOC1oVWhETlFwbWRyOXNxLVJRS1U4OFowV1p4dWlyYW1ZTTQwdWZmbjNYemh3SnRfZGhnMk9DeE1aQ2NCSzhTNTJDeDlaTzljek9BUFVmYlRUbGVTSHMySjRBY19UZDhUSndpZjRSOXhhNnVCT2VyUEhLWQ?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb3BIRjZSRlZheWtDUzA0LXJ4ZnJ2bHdTUXEtS09RRmtlQUlnUmc3TERObFlyMXhQM2V4bDBMVGFaOC1oVWhETlFwbWRyOXNxLVJRS1U4OFowV1p4dWlyYW1ZTTQwdWZmbjNYemh3SnRfZGhnMk9DeE1aQ2NCSzhTNTJDeDlaTzljek9BUFVmYlRUbGVTSHMySjRBY19UZDhUSndpZjRSOXhhNnVCT2VyUEhLWQ?oc=5",
+   "published_at_raw": "Wed, 30 Dec 2026 05:06:03 GMT",
+   "published_at_utc": "2026-12-30T05:06:03Z",
+   "first_seen_at_utc": "2027-01-02T13:05:19Z",
+   "fetched_at_utc": "2027-01-02T13:05:19Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "CRYPTO_INDUSTRY"
+   ],
+   "matched_keywords": [
+    "cryptocurrency"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:97dbbab18489560e93f4c4e0bc2e7fa724505bdb5a2c4350475ea7e364a2ec8a",
    "source": {
     "source_id": "coindesk_all",
@@ -34516,44 +34946,6 @@
     "bitcoin",
     "bip",
     "quantum"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
-  },
-  {
-   "schema_version": "1.0",
-   "item_id": "sha256:796029e204339d558a624fc93a7501fa6433ce9e32fd93a4ddb87608d1febd42",
-   "source": {
-    "source_id": "gn_crypto_regulation",
-    "name": "Google News â€” Crypto regulation & legal",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=%28Bitcoin%20OR%20crypto%29%20%28regulation%20OR%20SEC%20OR%20CFTC%20OR%20%22court%20ruling%22%20OR%20lawsuit%20OR%20legislation%29&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMikgFBVV95cUxNdDVYNk1PdWc2WXduanFkUEJyOVJ3eHJxTGNnR1IzampFOEFJZW4temhqNWhEV2pMdlRnSnMwTmVxTkRaVms2bzlycnVBSEtBZm8xTzMwSUtjMWZsN2tpX0FuSHBJS29idlowNlNaOWdIdlZmd2ZCdVg2MVhhN2V4TEJUTGllT0h6SXZ2c3NFaEhLdw",
-   "title": "CLARITY Act stalls as US regulators set crypto rules for 2027 - PrimeXBT",
-   "summary": null,
-   "publisher": "PrimeXBT",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdDVYNk1PdWc2WXduanFkUEJyOVJ3eHJxTGNnR1IzampFOEFJZW4temhqNWhEV2pMdlRnSnMwTmVxTkRaVms2bzlycnVBSEtBZm8xTzMwSUtjMWZsN2tpX0FuSHBJS29idlowNlNaOWdIdlZmd2ZCdVg2MVhhN2V4TEJUTGllT0h6SXZ2c3NFaEhLdw?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdDVYNk1PdWc2WXduanFkUEJyOVJ3eHJxTGNnR1IzampFOEFJZW4temhqNWhEV2pMdlRnSnMwTmVxTkRaVms2bzlycnVBSEtBZm8xTzMwSUtjMWZsN2tpX0FuSHBJS29idlowNlNaOWdIdlZmd2ZCdVg2MVhhN2V4TEJUTGllT0h6SXZ2c3NFaEhLdw?oc=5",
-   "published_at_raw": "Tue, 29 Dec 2026 14:02:20 GMT",
-   "published_at_utc": "2026-12-29T14:02:20Z",
-   "first_seen_at_utc": "2026-12-29T15:59:09Z",
-   "fetched_at_utc": "2026-12-29T15:59:09Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "CRYPTO_INDUSTRY"
-   ],
-   "matched_keywords": [
-    "crypto"
    ],
    "category_origin": "rule_based_heuristic",
    "related_cluster_id": null,
@@ -40295,44 +40687,6 @@
   },
   {
    "schema_version": "1.0",
-   "item_id": "sha256:9d419706f57513aeb983649f4cb1d6a8f90633e10d35e65b241566735b82fbc3",
-   "source": {
-    "source_id": "gn_geopolitical_financial",
-    "name": "Google News â€” Geopolitical & financial-system stress",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=%28war%20OR%20airstrikes%20OR%20%22missile%20strike%22%20OR%20%22Strait%20of%20Hormuz%22%20OR%20geopolitical%20OR%20sanctions%20OR%20%22banking%20crisis%22%20OR%20%22bank%20failure%22%20OR%20%22sovereign%20debt%22%29%20%28markets%20OR%20oil%20OR%20Reuters%20OR%20Bloomberg%20OR%20AP%29&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMinwFBVV95cUxPTFhwMnpJTWZoN2NGSHdnaTRfb0Nmdzc5OTdlSXpWeWFKZUF6eVJ1d0w4YkMxaVpHel9KUng4bnVFZDN0bTIzM004QVp6R2VDeURjN0VHVjdENzRDNk5maVNubV9KUjFJY3Bfd2dTVUI5a2o0dmIzcVpQUmxJVzBlS2FGX2JRUjVWYW95eFR4c2Z3VmRQbUpBYWM4c3pyRDQ",
-   "title": "Viktor Shvets on Investing in a World at War - Bloomberg",
-   "summary": null,
-   "publisher": "Bloomberg",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTFhwMnpJTWZoN2NGSHdnaTRfb0Nmdzc5OTdlSXpWeWFKZUF6eVJ1d0w4YkMxaVpHel9KUng4bnVFZDN0bTIzM004QVp6R2VDeURjN0VHVjdENzRDNk5maVNubV9KUjFJY3Bfd2dTVUI5a2o0dmIzcVpQUmxJVzBlS2FGX2JRUjVWYW95eFR4c2Z3VmRQbUpBYWM4c3pyRDQ?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTFhwMnpJTWZoN2NGSHdnaTRfb0Nmdzc5OTdlSXpWeWFKZUF6eVJ1d0w4YkMxaVpHel9KUng4bnVFZDN0bTIzM004QVp6R2VDeURjN0VHVjdENzRDNk5maVNubV9KUjFJY3Bfd2dTVUI5a2o0dmIzcVpQUmxJVzBlS2FGX2JRUjVWYW95eFR4c2Z3VmRQbUpBYWM4c3pyRDQ?oc=5",
-   "published_at_raw": "Mon, 28 Dec 2026 15:15:02 GMT",
-   "published_at_utc": "2026-12-28T15:15:02Z",
-   "first_seen_at_utc": "2027-01-02T09:53:23Z",
-   "fetched_at_utc": "2027-01-02T09:53:23Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "GEOPOLITICAL_SYSTEMIC"
-   ],
-   "matched_keywords": [
-    "war"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
-  },
-  {
-   "schema_version": "1.0",
    "item_id": "sha256:e3167b6892adcaf54e5ed4b2c613fdbed064e0de186dabd4b7110963e370548f",
    "source": {
     "source_id": "gn_btc_protocol_quantum",
@@ -40474,50 +40828,6 @@
    "matched_keywords": [
     "quantum",
     "post-quantum"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
-  },
-  {
-   "schema_version": "1.0",
-   "item_id": "sha256:7db778f7720ff248188a37f41960529bed82565c8269ba52b3327b7db392d02e",
-   "source": {
-    "source_id": "gn_geopolitical_financial",
-    "name": "Google News â€” Geopolitical & financial-system stress",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=geopolitical%20OR%20sanctions%20OR%20%22banking%20crisis%22%20OR%20%22bank%20failure%22%20OR%20%22sovereign%20debt%22%20financial%20markets&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMilwJBVV95cUxQMDFydlNGYk1GbzEwSlNCWHhEaDMzM2FnZmJZQ1pMUW9pcEFsMVIwM2E3TU9HTVluNWZXVE1lUG1ScHh2TTN4UzlMN0l5N3FlWjNUWmNZSGxRRjVCM0UwM2ZYcW14WGFPWWFoZmxpY3JjQlF6ZUg2TnNRbVJiRTlyeU5FUlFYc2JaVjYxQkpIcXhubWU1YWhoWG5QSC1GTkNYMjR1VjgtVFZnRURuSHEtQWxMLTNfRnR4RHdqek9hek1BakFUS3NjR1lwNDNNbEJMenY1UURFdDN0cUpRSndmT3NGaVN0SlBZV1R3R3ZjMGhxcnplWHFROFVwckJvVGVJLTFRR1dDcnpYTVlwWTA5M2xXTHo2RTDSAZwCQVVfeXFMTXdfcndKSURubkl1SGUtZDl5Q0hsc3Z3S0JKME04cGJFR04xeTlGTWJYbXpfX0tUT092QVNCdDNGal9ibzJoSEl5OHNrQllRaEU3Q2RHMS1MM3E0d0pmVGJoUmlIYmVQcks3Z1BKVU1sZlBBU2dxNU5zQ2VSRTJPc0xJNmFIaXZRdzZBUTFBTnhQbUtuOXFXeEk0X2dMN2JIeEsxOEJYamNlV0VKQXNyOEdmRFdPRlE2WGVNTWRrdnJFS0VCVlJ6S0hMNFdmazE5WnVjSTY1V2N1ZjZueDY1dFdlNGhjVzJlRVJoSTJEQkxTRlBHMXhOeTNQRTB0SVZxdS1HU2F4TzZHendMN3llMjEzWXM3YndzbzF0VVA",
-   "title": "Bitcoin slips below $49,000, Ethereum falls 3%; analysts flag geopolitical risks, thin year-end liquidity - The Economic Times",
-   "summary": null,
-   "publisher": "The Economic Times",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQMDFydlNGYk1GbzEwSlNCWHhEaDMzM2FnZmJZQ1pMUW9pcEFsMVIwM2E3TU9HTVluNWZXVE1lUG1ScHh2TTN4UzlMN0l5N3FlWjNUWmNZSGxRRjVCM0UwM2ZYcW14WGFPWWFoZmxpY3JjQlF6ZUg2TnNRbVJiRTlyeU5FUlFYc2JaVjYxQkpIcXhubWU1YWhoWG5QSC1GTkNYMjR1VjgtVFZnRURuSHEtQWxMLTNfRnR4RHdqek9hek1BakFUS3NjR1lwNDNNbEJMenY1UURFdDN0cUpRSndmT3NGaVN0SlBZV1R3R3ZjMGhxcnplWHFROFVwckJvVGVJLTFRR1dDcnpYTVlwWTA5M2xXTHo2RTDSAZwCQVVfeXFMTXdfcndKSURubkl1SGUtZDl5Q0hsc3Z3S0JKME04cGJFR04xeTlGTWJYbXpfX0tUT092QVNCdDNGal9ibzJoSEl5OHNrQllRaEU3Q2RHMS1MM3E0d0pmVGJoUmlIYmVQcks3Z1BKVU1sZlBBU2dxNU5zQ2VSRTJPc0xJNmFIaXZRdzZBUTFBTnhQbUtuOXFXeEk0X2dMN2JIeEsxOEJYamNlV0VKQXNyOEdmRFdPRlE2WGVNTWRrdnJFS0VCVlJ6S0hMNFdmazE5WnVjSTY1V2N1ZjZueDY1dFdlNGhjVzJlRVJoSTJEQkxTRlBHMXhOeTNQRTB0SVZxdS1HU2F4TzZHendMN3llMjEzWXM3YndzbzF0VVA?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQMDFydlNGYk1GbzEwSlNCWHhEaDMzM2FnZmJZQ1pMUW9pcEFsMVIwM2E3TU9HTVluNWZXVE1lUG1ScHh2TTN4UzlMN0l5N3FlWjNUWmNZSGxRRjVCM0UwM2ZYcW14WGFPWWFoZmxpY3JjQlF6ZUg2TnNRbVJiRTlyeU5FUlFYc2JaVjYxQkpIcXhubWU1YWhoWG5QSC1GTkNYMjR1VjgtVFZnRURuSHEtQWxMLTNfRnR4RHdqek9hek1BakFUS3NjR1lwNDNNbEJMenY1UURFdDN0cUpRSndmT3NGaVN0SlBZV1R3R3ZjMGhxcnplWHFROFVwckJvVGVJLTFRR1dDcnpYTVlwWTA5M2xXTHo2RTDSAZwCQVVfeXFMTXdfcndKSURubkl1SGUtZDl5Q0hsc3Z3S0JKME04cGJFR04xeTlGTWJYbXpfX0tUT092QVNCdDNGal9ibzJoSEl5OHNrQllRaEU3Q2RHMS1MM3E0d0pmVGJoUmlIYmVQcks3Z1BKVU1sZlBBU2dxNU5zQ2VSRTJPc0xJNmFIaXZRdzZBUTFBTnhQbUtuOXFXeEk0X2dMN2JIeEsxOEJYamNlV0VKQXNyOEdmRFdPRlE2WGVNTWRrdnJFS0VCVlJ6S0hMNFdmazE5WnVjSTY1V2N1ZjZueDY1dFdlNGhjVzJlRVJoSTJEQkxTRlBHMXhOeTNQRTB0SVZxdS1HU2F4TzZHendMN3llMjEzWXM3YndzbzF0VVA?oc=5",
-   "published_at_raw": "Mon, 28 Dec 2026 14:44:15 GMT",
-   "published_at_utc": "2026-12-28T14:44:15Z",
-   "first_seen_at_utc": "2026-12-28T16:17:11Z",
-   "fetched_at_utc": "2026-12-28T16:17:11Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "BTC_MARKET",
-    "MACRO_POLICY",
-    "GEOPOLITICAL_SYSTEMIC",
-    "CRYPTO_INDUSTRY"
-   ],
-   "matched_keywords": [
-    "bitcoin",
-    "liquidity",
-    "geopolitical",
-    "ethereum"
    ],
    "category_origin": "rule_based_heuristic",
    "related_cluster_id": null,
@@ -40755,46 +41065,6 @@
    "parse_status": "PARSED",
    "is_commentary_like": false,
    "matched_commentary_terms": []
-  },
-  {
-   "schema_version": "1.0",
-   "item_id": "sha256:2007d071a242cbeb2c1819f3214cc1b6423f4768e9dac313907fa7856f34f1b2",
-   "source": {
-    "source_id": "gn_geopolitical_financial",
-    "name": "Google News â€” Geopolitical & financial-system stress",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=geopolitical%20OR%20sanctions%20OR%20%22banking%20crisis%22%20OR%20%22bank%20failure%22%20OR%20%22sovereign%20debt%22%20financial%20markets&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMiY0FVX3lxTFA2a0JnVFFVQ2s4Q3lPYnVmQnpMLVBQb2drM0RobERFbFFFYWtGUjk5cWdSMWV0T2hyZ3BnUkxpY2FSUnV3WlNJdUQxaHFzNFhGMVhFZU1SX0hMekFlZEhvZ2dhZw",
-   "title": "US Strikes Cuba as Global Markets Slide on Geopolitical Fears - cwibc.co.id",
-   "summary": null,
-   "publisher": "cwibc.co.id",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2a0JnVFFVQ2s4Q3lPYnVmQnpMLVBQb2drM0RobERFbFFFYWtGUjk5cWdSMWV0T2hyZ3BnUkxpY2FSUnV3WlNJdUQxaHFzNFhGMVhFZU1SX0hMekFlZEhvZ2dhZw?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2a0JnVFFVQ2s4Q3lPYnVmQnpMLVBQb2drM0RobERFbFFFYWtGUjk5cWdSMWV0T2hyZ3BnUkxpY2FSUnV3WlNJdUQxaHFzNFhGMVhFZU1SX0hMekFlZEhvZ2dhZw?oc=5",
-   "published_at_raw": "Mon, 28 Dec 2026 13:50:04 GMT",
-   "published_at_utc": "2026-12-28T13:50:04Z",
-   "first_seen_at_utc": "2026-12-28T16:17:11Z",
-   "fetched_at_utc": "2026-12-28T16:17:11Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "GEOPOLITICAL_SYSTEMIC"
-   ],
-   "matched_keywords": [
-    "geopolitical"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": true,
-   "matched_commentary_terms": [
-    "fears"
-   ]
   },
   {
    "schema_version": "1.0",
@@ -41996,46 +42266,6 @@
   },
   {
    "schema_version": "1.0",
-   "item_id": "sha256:3b1ac8b47fb5c69308b85f4ff66e650aa18b60d0f75ba126a3d90252a33536b6",
-   "source": {
-    "source_id": "gn_geopolitical_financial",
-    "name": "Google News â€” Geopolitical & financial-system stress",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=geopolitical%20OR%20sanctions%20OR%20%22banking%20crisis%22%20OR%20%22bank%20failure%22%20OR%20%22sovereign%20debt%22%20financial%20markets&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMi4gFBVV95cUxQN3VselJONDNRemxteXc0NFpzZThkSXJDVFBMSnVtSk9qZWhqX0phU25MUWRJN0ExY2praEFoQmhrVWhyREo3bXdYejBib2UydDNLRk9XMFMxU0thVzFMRFByX1pIWWpoR0ZkbkxGYWsyRDZRdzU1OS1CZjd1WTlrMHhhcW12UTRsSGpCU3Z3UFhoMmp6ODctWXk5YUNJUGh6cmpBMGdWNlFkclZPNFRCMXQzcl9aOV9XbDlnaG9qczgtM00xckRpelMtbGVWQjlNTXJOZ1NBMGdxNGItYlp3S3hR0gHnAUFVX3lxTE9ZUkgzd24zQ2hhYkVxbHJxU0x2Y3gxeVIwY3RMMzR6RXI5c3Fvd2xNOXk3WGJ3RGZ2NGJWN0F0aFdUTXdlTFduV3VkLXJqQUV4anJiMUNCZ1VleGZMMkFTamFEQno3TW5WNDhMTURPV0c0WlJyRFR3ZngzLUdxd3ZrNHRHZExXMmd0YVpjQUMtSkFXNk83MWRhcmhuUnNrdFNqS0FEZHcyaEtxSzVUeWs0M0gxUXJYVTBnUk5hMWxoZWtoV0ZHVlFPWDJUenUzYkIycGtBMVYtUFRyTFJJdmlGQlpzbHczMA",
-   "title": "US Strikes Cuba: How Crude Oil, Gold, Sensex, Rupee, Bitcoin Reacted To Fresh Geopolitical Tensions - News18",
-   "summary": null,
-   "publisher": "News18",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQN3VselJONDNRemxteXc0NFpzZThkSXJDVFBMSnVtSk9qZWhqX0phU25MUWRJN0ExY2praEFoQmhrVWhyREo3bXdYejBib2UydDNLRk9XMFMxU0thVzFMRFByX1pIWWpoR0ZkbkxGYWsyRDZRdzU1OS1CZjd1WTlrMHhhcW12UTRsSGpCU3Z3UFhoMmp6ODctWXk5YUNJUGh6cmpBMGdWNlFkclZPNFRCMXQzcl9aOV9XbDlnaG9qczgtM00xckRpelMtbGVWQjlNTXJOZ1NBMGdxNGItYlp3S3hR0gHnAUFVX3lxTE9ZUkgzd24zQ2hhYkVxbHJxU0x2Y3gxeVIwY3RMMzR6RXI5c3Fvd2xNOXk3WGJ3RGZ2NGJWN0F0aFdUTXdlTFduV3VkLXJqQUV4anJiMUNCZ1VleGZMMkFTamFEQno3TW5WNDhMTURPV0c0WlJyRFR3ZngzLUdxd3ZrNHRHZExXMmd0YVpjQUMtSkFXNk83MWRhcmhuUnNrdFNqS0FEZHcyaEtxSzVUeWs0M0gxUXJYVTBnUk5hMWxoZWtoV0ZHVlFPWDJUenUzYkIycGtBMVYtUFRyTFJJdmlGQlpzbHczMA?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQN3VselJONDNRemxteXc0NFpzZThkSXJDVFBMSnVtSk9qZWhqX0phU25MUWRJN0ExY2praEFoQmhrVWhyREo3bXdYejBib2UydDNLRk9XMFMxU0thVzFMRFByX1pIWWpoR0ZkbkxGYWsyRDZRdzU1OS1CZjd1WTlrMHhhcW12UTRsSGpCU3Z3UFhoMmp6ODctWXk5YUNJUGh6cmpBMGdWNlFkclZPNFRCMXQzcl9aOV9XbDlnaG9qczgtM00xckRpelMtbGVWQjlNTXJOZ1NBMGdxNGItYlp3S3hR0gHnAUFVX3lxTE9ZUkgzd24zQ2hhYkVxbHJxU0x2Y3gxeVIwY3RMMzR6RXI5c3Fvd2xNOXk3WGJ3RGZ2NGJWN0F0aFdUTXdlTFduV3VkLXJqQUV4anJiMUNCZ1VleGZMMkFTamFEQno3TW5WNDhMTURPV0c0WlJyRFR3ZngzLUdxd3ZrNHRHZExXMmd0YVpjQUMtSkFXNk83MWRhcmhuUnNrdFNqS0FEZHcyaEtxSzVUeWs0M0gxUXJYVTBnUk5hMWxoZWtoV0ZHVlFPWDJUenUzYkIycGtBMVYtUFRyTFJJdmlGQlpzbHczMA?oc=5",
-   "published_at_raw": "Mon, 28 Dec 2026 09:45:33 GMT",
-   "published_at_utc": "2026-12-28T09:45:33Z",
-   "first_seen_at_utc": "2026-12-28T16:17:11Z",
-   "fetched_at_utc": "2026-12-28T16:17:11Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "BTC_MARKET",
-    "GEOPOLITICAL_SYSTEMIC"
-   ],
-   "matched_keywords": [
-    "bitcoin",
-    "geopolitical"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
-  },
-  {
-   "schema_version": "1.0",
    "item_id": "sha256:355460cca1aa895a33305b07824102002ce1665de99ce34be3e0a9c071684a42",
    "source": {
     "source_id": "gn_fx_yen_boj",
@@ -42703,44 +42933,6 @@
    "related_cluster_id": null,
    "is_backfill": true,
    "first_run_baseline": true,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
-  },
-  {
-   "schema_version": "1.0",
-   "item_id": "sha256:0c01a32cc4f0e67b2386f308515587dd42efed32f4a85c7f7ce219597dee4047",
-   "source": {
-    "source_id": "gn_geopolitical_financial",
-    "name": "Google News â€” Geopolitical & financial-system stress",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=geopolitical%20OR%20sanctions%20OR%20%22banking%20crisis%22%20OR%20%22bank%20failure%22%20OR%20%22sovereign%20debt%22%20financial%20markets&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMihgFBVV95cUxOMk41WnFjdlp4azNGeFZWdXhyWWMwM19kVDVfVVJGTjFpZnN4Q1Z3aHRJNFBvak5PWFBqUEVCdWZSREJrbDFGd0FNRnAxanloaUd1SExQcmFqOWdEa2RISXFVZkR3SldUNzRaWnBNbHVtVnd2ZjNhOXNqMlVnazJSejItYU5sdw",
-   "title": "Stock markets teeter between geopolitical tensions and a slowdown in the chip sector. Milan posts gains - Il Sole 24 ORE",
-   "summary": null,
-   "publisher": "Il Sole 24 ORE",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMk41WnFjdlp4azNGeFZWdXhyWWMwM19kVDVfVVJGTjFpZnN4Q1Z3aHRJNFBvak5PWFBqUEVCdWZSREJrbDFGd0FNRnAxanloaUd1SExQcmFqOWdEa2RISXFVZkR3SldUNzRaWnBNbHVtVnd2ZjNhOXNqMlVnazJSejItYU5sdw?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMk41WnFjdlp4azNGeFZWdXhyWWMwM19kVDVfVVJGTjFpZnN4Q1Z3aHRJNFBvak5PWFBqUEVCdWZSREJrbDFGd0FNRnAxanloaUd1SExQcmFqOWdEa2RISXFVZkR3SldUNzRaWnBNbHVtVnd2ZjNhOXNqMlVnazJSejItYU5sdw?oc=5",
-   "published_at_raw": "Mon, 28 Dec 2026 06:21:52 GMT",
-   "published_at_utc": "2026-12-28T06:21:52Z",
-   "first_seen_at_utc": "2026-12-28T16:17:11Z",
-   "fetched_at_utc": "2026-12-28T16:17:11Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "GEOPOLITICAL_SYSTEMIC"
-   ],
-   "matched_keywords": [
-    "geopolitical"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
    "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
    "ai_review_status": "NOT_REVIEWED",
    "parse_status": "PARSED",
@@ -49059,86 +49251,6 @@
   },
   {
    "schema_version": "1.0",
-   "item_id": "sha256:74d6f9a28f0993fd76c540c52382e7408879e10c65f475fde3f541ee1aa7c4ac",
-   "source": {
-    "source_id": "gn_crypto_exchange_risk",
-    "name": "Google News â€” Crypto exchange risk",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=crypto%20exchange%20%28insolvency%20OR%20bankruptcy%20OR%20%22withdrawals%20suspended%22%20OR%20hack%20OR%20exploit%20OR%20%22proof%20of%20reserves%22%20OR%20outage%29&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMibEFVX3lxTE56eHY4czQ1eXlxMjgzT3BsX2RqYlJJYW1Hb21iRW1HbTFvZmJiVGFpX3FFX3c2aGZMSWg1ZFFfNGJDcjh6WDhUX3JJXzJMYkZSUkdUdjcxRkU4ZlN4cGt0WFZSbk5QVGFJVE9tOQ",
-   "title": "Coinbase gets hacked on Christmas - roundtable.io",
-   "summary": null,
-   "publisher": "roundtable.io",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56eHY4czQ1eXlxMjgzT3BsX2RqYlJJYW1Hb21iRW1HbTFvZmJiVGFpX3FFX3c2aGZMSWg1ZFFfNGJDcjh6WDhUX3JJXzJMYkZSUkdUdjcxRkU4ZlN4cGt0WFZSbk5QVGFJVE9tOQ?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56eHY4czQ1eXlxMjgzT3BsX2RqYlJJYW1Hb21iRW1HbTFvZmJiVGFpX3FFX3c2aGZMSWg1ZFFfNGJDcjh6WDhUX3JJXzJMYkZSUkdUdjcxRkU4ZlN4cGt0WFZSbk5QVGFJVE9tOQ?oc=5",
-   "published_at_raw": "Fri, 25 Dec 2026 14:48:16 GMT",
-   "published_at_utc": "2026-12-25T14:48:16Z",
-   "first_seen_at_utc": "2026-12-25T15:37:52Z",
-   "fetched_at_utc": "2026-12-25T15:37:52Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "EXCHANGE_COUNTERPARTY",
-    "CUSTODY_CYBERSECURITY"
-   ],
-   "matched_keywords": [
-    "coinbase",
-    "hacked"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
-  },
-  {
-   "schema_version": "1.0",
-   "item_id": "sha256:d2e2cd1fb317b7a9f045ad38cd65d53503b5dbcc99dba760162fa97acff6344f",
-   "source": {
-    "source_id": "gn_crypto_exchange_risk",
-    "name": "Google News â€” Crypto exchange risk",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=crypto%20exchange%20%28insolvency%20OR%20bankruptcy%20OR%20%22withdrawals%20suspended%22%20OR%20hack%20OR%20exploit%20OR%20%22proof%20of%20reserves%22%20OR%20outage%29&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMif0FVX3lxTFBTa01iM3laeUFYemRvcDlSb0t3dF9YNS03UFNyN3FKekNPVzVKVEwtRExPUkxqSEFmckc3TVRZcE9fSHlkLVFERC16NjlfdHJYbWY1VjB0dEotMUdhNFJmRnR3dTlkcGVxTUFoWmtXNzZ0RndITjQ5T1g5TVNHZzg",
-   "title": "Coinbase gets hacked on Christmas - TheStreet",
-   "summary": null,
-   "publisher": "TheStreet",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTa01iM3laeUFYemRvcDlSb0t3dF9YNS03UFNyN3FKekNPVzVKVEwtRExPUkxqSEFmckc3TVRZcE9fSHlkLVFERC16NjlfdHJYbWY1VjB0dEotMUdhNFJmRnR3dTlkcGVxTUFoWmtXNzZ0RndITjQ5T1g5TVNHZzg?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTa01iM3laeUFYemRvcDlSb0t3dF9YNS03UFNyN3FKekNPVzVKVEwtRExPUkxqSEFmckc3TVRZcE9fSHlkLVFERC16NjlfdHJYbWY1VjB0dEotMUdhNFJmRnR3dTlkcGVxTUFoWmtXNzZ0RndITjQ5T1g5TVNHZzg?oc=5",
-   "published_at_raw": "Fri, 25 Dec 2026 14:38:39 GMT",
-   "published_at_utc": "2026-12-25T14:38:39Z",
-   "first_seen_at_utc": "2026-12-25T15:37:52Z",
-   "fetched_at_utc": "2026-12-25T15:37:52Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "EXCHANGE_COUNTERPARTY",
-    "CUSTODY_CYBERSECURITY"
-   ],
-   "matched_keywords": [
-    "coinbase",
-    "hacked"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
-  },
-  {
-   "schema_version": "1.0",
    "item_id": "sha256:fbd8957ce706160bbd8bfb7683e949f5a351042b11c07a330d41299d6d82d144",
    "source": {
     "source_id": "coindesk_all",
@@ -49171,89 +49283,6 @@
    "matched_keywords": [
     "coinbase",
     "exploited"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
-  },
-  {
-   "schema_version": "1.0",
-   "item_id": "sha256:5ae1fd80678ab95f94f3d40a0db84f365adf0beb705a700095f9b182b2dd1f38",
-   "source": {
-    "source_id": "gn_crypto_exchange_risk",
-    "name": "Google News â€” Crypto exchange risk",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=crypto%20exchange%20%28insolvency%20OR%20bankruptcy%20OR%20%22withdrawals%20suspended%22%20OR%20hack%20OR%20exploit%20OR%20%22proof%20of%20reserves%22%20OR%20outage%29&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMiiAFBVV95cUxNcTdsZ3o1WGpPVFEwMEg2SDhXdnBHX0JCd2dkZlN4bnRMVW9Fa0JUbmdSbVB5LXBnRmQwSHlYZTU3azNtS0hYUXQwaGhNTnl0Qm51U1RCRlY4QmR0M1JRUkt0NHJ5ZDNTODJvRnlIbFVLcW1VVzA1UHRMUXdLVjFZWmpPeWxMUnRQ",
-   "title": "Coinbase exploited for $80 million after attacker identifies bug at crypto exchange - CoinDesk",
-   "summary": null,
-   "publisher": "CoinDesk",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcTdsZ3o1WGpPVFEwMEg2SDhXdnBHX0JCd2dkZlN4bnRMVW9Fa0JUbmdSbVB5LXBnRmQwSHlYZTU3azNtS0hYUXQwaGhNTnl0Qm51U1RCRlY4QmR0M1JRUkt0NHJ5ZDNTODJvRnlIbFVLcW1VVzA1UHRMUXdLVjFZWmpPeWxMUnRQ?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcTdsZ3o1WGpPVFEwMEg2SDhXdnBHX0JCd2dkZlN4bnRMVW9Fa0JUbmdSbVB5LXBnRmQwSHlYZTU3azNtS0hYUXQwaGhNTnl0Qm51U1RCRlY4QmR0M1JRUkt0NHJ5ZDNTODJvRnlIbFVLcW1VVzA1UHRMUXdLVjFZWmpPeWxMUnRQ?oc=5",
-   "published_at_raw": "Fri, 25 Dec 2026 14:24:30 GMT",
-   "published_at_utc": "2026-12-25T14:24:30Z",
-   "first_seen_at_utc": "2026-12-25T15:37:52Z",
-   "fetched_at_utc": "2026-12-25T15:37:52Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "EXCHANGE_COUNTERPARTY",
-    "CUSTODY_CYBERSECURITY",
-    "CRYPTO_INDUSTRY"
-   ],
-   "matched_keywords": [
-    "exchange",
-    "coinbase",
-    "exploited",
-    "crypto"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
-  },
-  {
-   "schema_version": "1.0",
-   "item_id": "sha256:acc8ddba19ded130308e74e06c7a0b7e25d172593ebb4da7f78cc1d9e9596358",
-   "source": {
-    "source_id": "gn_crypto_exchange_risk",
-    "name": "Google News â€” Crypto exchange risk",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=crypto%20exchange%20%28insolvency%20OR%20bankruptcy%20OR%20%22withdrawals%20suspended%22%20OR%20hack%20OR%20exploit%20OR%20%22proof%20of%20reserves%22%20OR%20outage%29&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMiwAFBVV95cUxQeHJCZm05NVdSWjNPVlg5VG5MbkxITUpPbHNCSmZPaTg2bVhaZFZrc3p6THBUME5WNjF3S2pCQ0pVM3RFOXlhVFJLLUV5QjY0NHM4Q2tOSloxV2I0WlFTcUxvalNhT2Z0Rk9FWF9jZUcwbnR0blFDRk9FZTlkZWdkN1d4WkNFd2p3WUltNmxqcUNmaUlXanE5Wmd1UFdhRldHb0NkQk5PR2hfNHZqYXRaQktWcF8zN1c3a2VFSk52eVo",
-   "title": "Coinbase confirms exploit on Christmas, says user funds safe - TradingView",
-   "summary": null,
-   "publisher": "TradingView",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeHJCZm05NVdSWjNPVlg5VG5MbkxITUpPbHNCSmZPaTg2bVhaZFZrc3p6THBUME5WNjF3S2pCQ0pVM3RFOXlhVFJLLUV5QjY0NHM4Q2tOSloxV2I0WlFTcUxvalNhT2Z0Rk9FWF9jZUcwbnR0blFDRk9FZTlkZWdkN1d4WkNFd2p3WUltNmxqcUNmaUlXanE5Wmd1UFdhRldHb0NkQk5PR2hfNHZqYXRaQktWcF8zN1c3a2VFSk52eVo?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeHJCZm05NVdSWjNPVlg5VG5MbkxITUpPbHNCSmZPaTg2bVhaZFZrc3p6THBUME5WNjF3S2pCQ0pVM3RFOXlhVFJLLUV5QjY0NHM4Q2tOSloxV2I0WlFTcUxvalNhT2Z0Rk9FWF9jZUcwbnR0blFDRk9FZTlkZWdkN1d4WkNFd2p3WUltNmxqcUNmaUlXanE5Wmd1UFdhRldHb0NkQk5PR2hfNHZqYXRaQktWcF8zN1c3a2VFSk52eVo?oc=5",
-   "published_at_raw": "Fri, 25 Dec 2026 13:31:41 GMT",
-   "published_at_utc": "2026-12-25T13:31:41Z",
-   "first_seen_at_utc": "2026-12-25T15:37:52Z",
-   "fetched_at_utc": "2026-12-25T15:37:52Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "EXCHANGE_COUNTERPARTY",
-    "CUSTODY_CYBERSECURITY"
-   ],
-   "matched_keywords": [
-    "coinbase",
-    "exploit"
    ],
    "category_origin": "rule_based_heuristic",
    "related_cluster_id": null,
@@ -60744,42 +60773,6 @@
    "published_at_utc": "2026-12-18T08:00:00Z",
    "first_seen_at_utc": "2026-12-29T00:39:28Z",
    "fetched_at_utc": "2026-12-29T00:39:28Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "GENERAL_UNCLASSIFIED"
-   ],
-   "matched_keywords": [],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
-  },
-  {
-   "schema_version": "1.0",
-   "item_id": "sha256:f8aad6f700e0b0d07da02167aab1ba55096a8b97ed24c528e9c266be0e619e0c",
-   "source": {
-    "source_id": "gn_ai_tech_equity_stress",
-    "name": "Google News — AI & mega-cap tech equity stress",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=%28%22AI%20stocks%22%20OR%20Nvidia%20OR%20Nasdaq%20OR%20hyperscaler%29%20%28selloff%20OR%20rout%20OR%20bubble%20OR%20crash%20OR%20capex%29&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMimAFBVV95cUxQR0k2ZjRtcFRLQ1NIRmFMMEg3T1Z1Z013MGlTNUk3Nm9RR25pSEo5RGhobW0taEN5R2xVd3UxLWo3VWE4MmJUNjlDczExUXNaRGN0c0dFRzlGalk2c3VVWDdtdEljY0JhQnN6X3EtMXdPLXBEQVNUdjBxR2FVV3JSUXVnSE1NOHd4ZE1yazFFOGY3cVoyYjduLQ",
-   "title": "Will Netflix's Disciplined Capex Plans Keep Lifting the Stock in 2027? - Nasdaq",
-   "summary": null,
-   "publisher": "Nasdaq",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR0k2ZjRtcFRLQ1NIRmFMMEg3T1Z1Z013MGlTNUk3Nm9RR25pSEo5RGhobW0taEN5R2xVd3UxLWo3VWE4MmJUNjlDczExUXNaRGN0c0dFRzlGalk2c3VVWDdtdEljY0JhQnN6X3EtMXdPLXBEQVNUdjBxR2FVV3JSUXVnSE1NOHd4ZE1yazFFOGY3cVoyYjduLQ?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR0k2ZjRtcFRLQ1NIRmFMMEg3T1Z1Z013MGlTNUk3Nm9RR25pSEo5RGhobW0taEN5R2xVd3UxLWo3VWE4MmJUNjlDczExUXNaRGN0c0dFRzlGalk2c3VVWDdtdEljY0JhQnN6X3EtMXdPLXBEQVNUdjBxR2FVV3JSUXVnSE1NOHd4ZE1yazFFOGY3cVoyYjduLQ?oc=5",
-   "published_at_raw": "Thu, 17 Dec 2026 08:00:00 GMT",
-   "published_at_utc": "2026-12-17T08:00:00Z",
-   "first_seen_at_utc": "2027-01-01T00:15:48Z",
-   "fetched_at_utc": "2027-01-01T00:15:48Z",
    "feed_categories": [],
    "category_candidates": [
     "GENERAL_UNCLASSIFIED"
