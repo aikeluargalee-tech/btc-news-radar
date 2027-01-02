@@ -51,7 +51,7 @@ categories:
   CUSTODY_CYBERSECURITY: ["hack", "hacked", "exploit", "exploited", "breach", "stolen", "theft", "vulnerability", "custody", "custodian", "private keys", "phishing", "ransomware", "drained", "fake announcement", "compromised account", "hoax", "spoofed", "deepfake"]
   PROTOCOL_QUANTUM_SECURITY: ["bitcoin core", "consensus bug", "cve", "bip", "soft fork", "hard fork", "chain split", "inflation bug", "quantum", "post-quantum", "nist pqc", "ecdsa", "schnorr", "cryptographic break", "shor", "optech"]
   WHALE_TREASURY_FLOWS: ["mt gox", "mt. gox", "doj bitcoin", "seized bitcoin", "government transfer", "sovereign selling", "miner capitulation", "treasury selling", "whale transfer", "large transfer", "dormant wallet", "satoshi-era", "pledged bitcoin", "margin loan", "btc-backed loan"]
-  GEOPOLITICAL_SYSTEMIC: ["war", "sanction", "sanctions", "geopolitical", "banking crisis", "bank run", "bank failure", "sovereign debt", "debt ceiling", "tariff", "tariffs", "conflict", "financial crisis", "contagion", "recession", "private credit", "credit spread", "high yield", "downgrade", "margin call", "ai bubble", "nasdaq selloff"]
+  GEOPOLITICAL_SYSTEMIC: ["war", "airstrike", "airstrikes", "missile", "missiles", "missile strike", "ballistic missile", "strikes on", "strike on", "new strikes", "fresh strikes", "attacks on", "attacks against", "fresh attacks", "bombing", "bombed", "explosions", "iran", "israel", "tehran", "taiwan", "strait of hormuz", "hormuz", "blockade", "martial law", "nuclear strike", "oil surges", "oil jumps", "oil spike", "sanction", "sanctions", "geopolitical", "banking crisis", "bank run", "bank failure", "sovereign debt", "debt ceiling", "tariff", "tariffs", "conflict", "financial crisis", "contagion", "recession", "private credit", "credit spread", "high yield", "downgrade", "margin call", "ai bubble", "nasdaq selloff"]
   CRYPTO_INDUSTRY: ["crypto", "cryptocurrency", "blockchain", "ethereum", "solana", "defi", "token", "tokens", "altcoin", "web3", "nft", "layer 2"]
 
 # Non-destructive headline-style hints (never deletes or hides items, never issues trading verdicts).
@@ -85,4 +85,7 @@ commentary_filter:
     - "ecb president"
     - "lagarde"
     - "us president"
+    - "president trump"
     - "white house statement"
+    - "pentagon"
+    - "idf"
