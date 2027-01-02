@@ -61871,6 +61871,46 @@
   },
   {
    "schema_version": "1.0",
+   "item_id": "sha256:efda48423ef6ddc3cadb16b59b974a3f05850b0498817e8f604c4c395fe61b88",
+   "source": {
+    "source_id": "gn_btc_treasury_forced_selling",
+    "name": "Google News â€” Bitcoin treasury flows & forced selling",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20%28%22Mt%20Gox%22%20OR%20%22DOJ%22%20OR%20%22seized%20bitcoin%22%20OR%20%22treasury%20reserve%22%20OR%20%22forced%20selling%22%20OR%20%22miner%20capitulation%22%20OR%20%22sovereign%22%20sell%20OR%20%22pledged%20bitcoin%22%20OR%20%22margin%20loan%22%20OR%20%22btc-backed%20loan%22%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMivwFBVV95cUxQR2JtektVd3lDamk0Q0ktZXBialRlOGZTaHNkbE1vcEIyRjdLVFNyQXRtZlJBT014ckYxSzNjMUhoekhMcjdtNnloVHFjenNLa2U3dUtwTXVVazh4bkhsWFZMQTB1U1ZYRDdOR2FEZ2RGaTdIWmdoNGVOZUdMOVgzMU9HUkttc1FSZ1BxUjAwaEJMYklFb2w0WmtEU3BjN2pSV0kwdHVRVkRkRGFXSTdqVnBRSE5oQi0wU2RzMkotcw",
+   "title": "Why are stocks, gold and bitcoin all falling at once? Rate-hike bets and forced selling - Nacionale",
+   "summary": null,
+   "publisher": "Nacionale",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR2JtektVd3lDamk0Q0ktZXBialRlOGZTaHNkbE1vcEIyRjdLVFNyQXRtZlJBT014ckYxSzNjMUhoekhMcjdtNnloVHFjenNLa2U3dUtwTXVVazh4bkhsWFZMQTB1U1ZYRDdOR2FEZ2RGaTdIWmdoNGVOZUdMOVgzMU9HUkttc1FSZ1BxUjAwaEJMYklFb2w0WmtEU3BjN2pSV0kwdHVRVkRkRGFXSTdqVnBRSE5oQi0wU2RzMkotcw?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR2JtektVd3lDamk0Q0ktZXBialRlOGZTaHNkbE1vcEIyRjdLVFNyQXRtZlJBT014ckYxSzNjMUhoekhMcjdtNnloVHFjenNLa2U3dUtwTXVVazh4bkhsWFZMQTB1U1ZYRDdOR2FEZ2RGaTdIWmdoNGVOZUdMOVgzMU9HUkttc1FSZ1BxUjAwaEJMYklFb2w0WmtEU3BjN2pSV0kwdHVRVkRkRGFXSTdqVnBRSE5oQi0wU2RzMkotcw?oc=5",
+   "published_at_raw": "Fri, 20 Nov 2026 08:00:00 GMT",
+   "published_at_utc": "2026-11-20T08:00:00Z",
+   "first_seen_at_utc": "2027-01-02T09:54:07Z",
+   "fetched_at_utc": "2027-01-02T09:54:07Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET",
+    "ETF_INSTITUTIONAL"
+   ],
+   "matched_keywords": [
+    "bitcoin",
+    "forced selling"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:d7ff41f6652bfbefe6ff268c649a42b9dd00c577d785d02b77fa04c13e550303",
    "source": {
     "source_id": "gn_crypto_fake_announcements",
