@@ -3,6 +3,84 @@
  "items": [
   {
    "schema_version": "1.0",
+   "item_id": "sha256:49d50f84058d8dc23b410af2ef61ddd6d08ea00441413c111a68c4524d72f16b",
+   "source": {
+    "source_id": "coinbase_status",
+    "name": "Coinbase â€” Exchange & Custody Incident Status",
+    "tier": "T1",
+    "type": "OFFICIAL_RSS",
+    "feed_url": "https://status.coinbase.com/history.rss"
+   },
+   "source_item_id": "https://status.coinbase.com/incidents/p2x3qnpfzz7p",
+   "title": "Delayed Sends & Receives - VARA",
+   "summary": "Jan 1 , 21:44 PST Investigating - We are aware that users are experiencing delayed sends and receives for Vara (VARA). Buys, Sells, and Fiat withdrawals/deposits are not affected. We are investigating this issue and will provide an update shortly. Rest assured, your funds are safe.",
+   "publisher": "Coinbase â€” Exchange & Custody Incident Status",
+   "author": null,
+   "original_url": "https://status.coinbase.com/incidents/p2x3qnpfzz7p",
+   "canonical_url": "https://status.coinbase.com/incidents/p2x3qnpfzz7p",
+   "published_at_raw": "Fri, 01 Jan 2027 21:44:50 -0800",
+   "published_at_utc": "2027-01-02T05:44:50Z",
+   "first_seen_at_utc": "2027-01-02T06:05:52Z",
+   "fetched_at_utc": "2027-01-02T06:05:52Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "EXCHANGE_COUNTERPARTY"
+   ],
+   "matched_keywords": [
+    "withdrawals"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:fae2c7064269b110b72567debe8b118a3a20448a24a64e8e896574ba98e5b27c",
+   "source": {
+    "source_id": "gn_macro_fed",
+    "name": "Google News â€” Fed, rates & macro",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%22Federal%20Reserve%22%20OR%20FOMC%20OR%20%22interest%20rates%22%20OR%20inflation%20OR%20%22jobs%20report%22%20OR%20%22Treasury%20yields%22%20OR%20%22dollar%20liquidity%22&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMivgFBVV95cUxPeklFR0lsYzVqWUdLS2pDVjVKcXZRMnhzOGVtaDNhR2s3bmx4bjFGNENIUmdHLTJ5LVBQamxINzNNX2xhTjBUVWhuWldMakJyOEwydkZkOVdDVkFtbzNRZTZVMHZ1aDBuSW14UjVkeGpJVkJRWExfZkxyRFJVOHBDNGx0RjUxbmxVbjFIck05V2x4T1M3NEJ5YzNCUDNfN2QtTlpyeGNFZ1lKampSTUhJTG1kdEY4MkloWVFNSF9B",
+   "title": "Morici: Fed’s misplaced optimism on inflation - Toledo Blade",
+   "summary": null,
+   "publisher": "Toledo Blade",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeklFR0lsYzVqWUdLS2pDVjVKcXZRMnhzOGVtaDNhR2s3bmx4bjFGNENIUmdHLTJ5LVBQamxINzNNX2xhTjBUVWhuWldMakJyOEwydkZkOVdDVkFtbzNRZTZVMHZ1aDBuSW14UjVkeGpJVkJRWExfZkxyRFJVOHBDNGx0RjUxbmxVbjFIck05V2x4T1M3NEJ5YzNCUDNfN2QtTlpyeGNFZ1lKampSTUhJTG1kdEY4MkloWVFNSF9B?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeklFR0lsYzVqWUdLS2pDVjVKcXZRMnhzOGVtaDNhR2s3bmx4bjFGNENIUmdHLTJ5LVBQamxINzNNX2xhTjBUVWhuWldMakJyOEwydkZkOVdDVkFtbzNRZTZVMHZ1aDBuSW14UjVkeGpJVkJRWExfZkxyRFJVOHBDNGx0RjUxbmxVbjFIck05V2x4T1M3NEJ5YzNCUDNfN2QtTlpyeGNFZ1lKampSTUhJTG1kdEY4MkloWVFNSF9B?oc=5",
+   "published_at_raw": "Sat, 02 Jan 2027 05:09:03 GMT",
+   "published_at_utc": "2027-01-02T05:09:03Z",
+   "first_seen_at_utc": "2027-01-02T06:05:52Z",
+   "fetched_at_utc": "2027-01-02T06:05:52Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "MACRO_POLICY",
+    "MACRO_DATA_RELEASE"
+   ],
+   "matched_keywords": [
+    "fed",
+    "inflation"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:f7317075e8f5f7510a9810b7e05eccbd9c1a7f6957576a94359287c5b22d11fa",
    "source": {
     "source_id": "gn_btc_breaking",
@@ -268,6 +346,42 @@
    "matched_keywords": [
     "interest rates"
    ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:612e3f11c92079c2c79b12991c562d99bd954cc9880d0ffc7a594734d3aeaa2d",
+   "source": {
+    "source_id": "gn_ai_tech_equity_stress",
+    "name": "Google News — AI & mega-cap tech equity stress",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22AI%20stocks%22%20OR%20Nvidia%20OR%20Nasdaq%20OR%20hyperscaler%29%20%28selloff%20OR%20rout%20OR%20bubble%20OR%20crash%20OR%20capex%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMijgFBVV95cUxPYjdLNmlwbnREbTI4Ql8xR3R4a1QxX2NOUlBUTkVpNDFzQzhXNzdzTk9PaGN5bmpwSHVBWXJsbXNqdnZxVTU4SE50QkRfd0xJaFVvRThzOUs5WFVPUEhwb2FyVXhscE5ZaUJpMF9pN0t4ZUhrb2ZKQm9JSkRYSmtNdmx4WDBVcHhHX2pUZUhB",
+   "title": "Korean Stock Market Not a Bubble, U.S. Market Bubble Probability Over 70% - 조선일보",
+   "summary": null,
+   "publisher": "조선일보",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYjdLNmlwbnREbTI4Ql8xR3R4a1QxX2NOUlBUTkVpNDFzQzhXNzdzTk9PaGN5bmpwSHVBWXJsbXNqdnZxVTU4SE50QkRfd0xJaFVvRThzOUs5WFVPUEhwb2FyVXhscE5ZaUJpMF9pN0t4ZUhrb2ZKQm9JSkRYSmtNdmx4WDBVcHhHX2pUZUhB?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYjdLNmlwbnREbTI4Ql8xR3R4a1QxX2NOUlBUTkVpNDFzQzhXNzdzTk9PaGN5bmpwSHVBWXJsbXNqdnZxVTU4SE50QkRfd0xJaFVvRThzOUs5WFVPUEhwb2FyVXhscE5ZaUJpMF9pN0t4ZUhrb2ZKQm9JSkRYSmtNdmx4WDBVcHhHX2pUZUhB?oc=5",
+   "published_at_raw": "Sat, 02 Jan 2027 03:04:26 GMT",
+   "published_at_utc": "2027-01-02T03:04:26Z",
+   "first_seen_at_utc": "2027-01-02T06:05:52Z",
+   "fetched_at_utc": "2027-01-02T06:05:52Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "GENERAL_UNCLASSIFIED"
+   ],
+   "matched_keywords": [],
    "category_origin": "rule_based_heuristic",
    "related_cluster_id": null,
    "is_backfill": false,
@@ -1095,6 +1209,42 @@
    "matched_keywords": [
     "inflation"
    ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:58d9cfc51207e9ce3bddca81ba71b0b08a553fd0d4bc9b0d3e81230500af088e",
+   "source": {
+    "source_id": "gn_macro_fed",
+    "name": "Google News â€” Fed, rates & macro",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%22Federal%20Reserve%22%20OR%20FOMC%20OR%20%22interest%20rates%22%20OR%20inflation%20OR%20%22jobs%20report%22%20OR%20%22Treasury%20yields%22%20OR%20%22dollar%20liquidity%22&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMiuAFBVV95cUxQMHByUXpscWMzOGRsZjZOQzNkT1Atc0lGVjM0Z0FpVWZUbFM5VXljaWRFZFJ5dG1UT3VkMjJva3VaZkp4X0JOZjAxcWxyR0pWaUNUZmNjVjduU1hXOUlvQnJ5ZlFoRlB3UDNYdTFkSGNIT0NQSkRyM1hTRjQ5UG8yazBqSTlEN0FwQ3ZXQjlmbWNDVnNSU3ZWcTE3ZXpzbjlGVVlpaDhhNHRCMDNMdG12OTlzMm51ODJa",
+   "title": "Stocks close out year with worst final trading day since 2015 - New Hampshire Union Leader",
+   "summary": null,
+   "publisher": "New Hampshire Union Leader",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMHByUXpscWMzOGRsZjZOQzNkT1Atc0lGVjM0Z0FpVWZUbFM5VXljaWRFZFJ5dG1UT3VkMjJva3VaZkp4X0JOZjAxcWxyR0pWaUNUZmNjVjduU1hXOUlvQnJ5ZlFoRlB3UDNYdTFkSGNIT0NQSkRyM1hTRjQ5UG8yazBqSTlEN0FwQ3ZXQjlmbWNDVnNSU3ZWcTE3ZXpzbjlGVVlpaDhhNHRCMDNMdG12OTlzMm51ODJa?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMHByUXpscWMzOGRsZjZOQzNkT1Atc0lGVjM0Z0FpVWZUbFM5VXljaWRFZFJ5dG1UT3VkMjJva3VaZkp4X0JOZjAxcWxyR0pWaUNUZmNjVjduU1hXOUlvQnJ5ZlFoRlB3UDNYdTFkSGNIT0NQSkRyM1hTRjQ5UG8yazBqSTlEN0FwQ3ZXQjlmbWNDVnNSU3ZWcTE3ZXpzbjlGVVlpaDhhNHRCMDNMdG12OTlzMm51ODJa?oc=5",
+   "published_at_raw": "Sat, 02 Jan 2027 00:02:19 GMT",
+   "published_at_utc": "2027-01-02T00:02:19Z",
+   "first_seen_at_utc": "2027-01-02T06:05:52Z",
+   "fetched_at_utc": "2027-01-02T06:05:52Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "GENERAL_UNCLASSIFIED"
+   ],
+   "matched_keywords": [],
    "category_origin": "rule_based_heuristic",
    "related_cluster_id": null,
    "is_backfill": false,
@@ -2776,6 +2926,46 @@
    "parse_status": "PARSED",
    "is_commentary_like": false,
    "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:6dfdb7ec5ff663dc925eb13d8c43f965f4bdc5ebc663d087991a53a09de4bbf8",
+   "source": {
+    "source_id": "gn_btc_breaking",
+    "name": "Google News â€” Bitcoin developments",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMixAFBVV95cUxQRWczUDFJZXVwbG9hM2Y2SnVWdXhMQTkyeHlKbFlSTHFQd3VYSDdadnFibzJfUHlOSnN4M3ZhQmZiV3lLSFNkSkFzZ1d5RjVMUUJiWGdKYkhOVTl5YnplZ25yTDNYdGhtSmpYay1KQlQyOWV2Q05VbkZSWFF0ZkdRSnI2NmFCbFhQbGFKNVZHaXFOenVMcmR1Mmc4Q1JjWF9CaE9wSDlqOFFhTWFqaWFUN2ZpVTNJQ3hmSmtDM3dWemxKeGRx",
+   "title": "Bitcoin to Finally Reach $250,000 in 2027, Billionaire Draper Predicts - TradingView",
+   "summary": null,
+   "publisher": "TradingView",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRWczUDFJZXVwbG9hM2Y2SnVWdXhMQTkyeHlKbFlSTHFQd3VYSDdadnFibzJfUHlOSnN4M3ZhQmZiV3lLSFNkSkFzZ1d5RjVMUUJiWGdKYkhOVTl5YnplZ25yTDNYdGhtSmpYay1KQlQyOWV2Q05VbkZSWFF0ZkdRSnI2NmFCbFhQbGFKNVZHaXFOenVMcmR1Mmc4Q1JjWF9CaE9wSDlqOFFhTWFqaWFUN2ZpVTNJQ3hmSmtDM3dWemxKeGRx?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRWczUDFJZXVwbG9hM2Y2SnVWdXhMQTkyeHlKbFlSTHFQd3VYSDdadnFibzJfUHlOSnN4M3ZhQmZiV3lLSFNkSkFzZ1d5RjVMUUJiWGdKYkhOVTl5YnplZ25yTDNYdGhtSmpYay1KQlQyOWV2Q05VbkZSWFF0ZkdRSnI2NmFCbFhQbGFKNVZHaXFOenVMcmR1Mmc4Q1JjWF9CaE9wSDlqOFFhTWFqaWFUN2ZpVTNJQ3hmSmtDM3dWemxKeGRx?oc=5",
+   "published_at_raw": "Fri, 01 Jan 2027 19:47:44 GMT",
+   "published_at_utc": "2027-01-01T19:47:44Z",
+   "first_seen_at_utc": "2027-01-02T06:05:52Z",
+   "fetched_at_utc": "2027-01-02T06:05:52Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET"
+   ],
+   "matched_keywords": [
+    "bitcoin"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": true,
+   "matched_commentary_terms": [
+    "predicts"
+   ]
   },
   {
    "schema_version": "1.0",
@@ -6958,6 +7148,44 @@
   },
   {
    "schema_version": "1.0",
+   "item_id": "sha256:da356f3a8284f4c863433ed711909fe99f987db08946baa8f1c21f1be4a93740",
+   "source": {
+    "source_id": "gn_btc_breaking",
+    "name": "Google News â€” Bitcoin developments",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMinwFBVV95cUxOTmkxdkUtTkFaMTQxYjVQQ1B4WDBpa1ZJYUN0WVgyWkZqekFoMHk0S2ZHdVZ0Q2lZb3ZvTWczSFgtdWZFTTJ2WW9VNF9tSFRrNFBiLUVOVGFGZ0FMQ0oyR254dUhlSWNtbVY0WkRkZExfZHN4YzZiVUdSb3R6czg5QUlNTGN2WWdmeV9KckpXSE5ydDk3dFZtNnFMSUNhMTQ",
+   "title": "When Will Bitcoin Recover? Two Reports Point to the Same Month - Yahoo Finance",
+   "summary": null,
+   "publisher": "Yahoo Finance",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTmkxdkUtTkFaMTQxYjVQQ1B4WDBpa1ZJYUN0WVgyWkZqekFoMHk0S2ZHdVZ0Q2lZb3ZvTWczSFgtdWZFTTJ2WW9VNF9tSFRrNFBiLUVOVGFGZ0FMQ0oyR254dUhlSWNtbVY0WkRkZExfZHN4YzZiVUdSb3R6czg5QUlNTGN2WWdmeV9KckpXSE5ydDk3dFZtNnFMSUNhMTQ?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTmkxdkUtTkFaMTQxYjVQQ1B4WDBpa1ZJYUN0WVgyWkZqekFoMHk0S2ZHdVZ0Q2lZb3ZvTWczSFgtdWZFTTJ2WW9VNF9tSFRrNFBiLUVOVGFGZ0FMQ0oyR254dUhlSWNtbVY0WkRkZExfZHN4YzZiVUdSb3R6czg5QUlNTGN2WWdmeV9KckpXSE5ydDk3dFZtNnFMSUNhMTQ?oc=5",
+   "published_at_raw": "Fri, 01 Jan 2027 11:50:24 GMT",
+   "published_at_utc": "2027-01-01T11:50:24Z",
+   "first_seen_at_utc": "2027-01-02T06:05:52Z",
+   "fetched_at_utc": "2027-01-02T06:05:52Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET"
+   ],
+   "matched_keywords": [
+    "bitcoin"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": "cluster:a9f5170ab50a45c5",
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:9491ab1374a62cec6fd6babc19bfb8116edcc877dd4144cec78337441868282d",
    "source": {
     "source_id": "gn_crypto_regulation",
@@ -8256,7 +8484,7 @@
     "bitcoin"
    ],
    "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
+   "related_cluster_id": "cluster:a9f5170ab50a45c5",
    "is_backfill": false,
    "first_run_baseline": false,
    "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
@@ -8974,93 +9202,6 @@
    "parse_status": "PARSED",
    "is_commentary_like": false,
    "matched_commentary_terms": []
-  },
-  {
-   "schema_version": "1.0",
-   "item_id": "sha256:c79b52bea80a97e2b57c167f293bd7cf67a788edd651dd0acba33c8456481f75",
-   "source": {
-    "source_id": "gn_btc_breaking",
-    "name": "Google News â€” Bitcoin developments",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMirgFBVV95cUxPd3ZPdHV2OG5JQXlNZUMtbWNHTmIyYWhWNi1sYWhQdzFPLXZWVHBkcnNTa1dScnNCRk50MU4xSFh3UnRoMk80NFRrd2hvajRDRHJnMmhYUEgyRUJqQ2RBZTdfQXZ2UjlueTlYV0dNN1dYVmp4ZHdmZ2ROcG1PbzFFeDF4WEx2VDl1N1BscFcxQnlPWlB5NHJ5T1dmTjQyNHRlRkEtSUJMbE9JX1k4SWc",
-   "title": "BTC price at 3 AM EST on Jan 1, 2027 - Robinhood",
-   "summary": null,
-   "publisher": "Robinhood",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd3ZPdHV2OG5JQXlNZUMtbWNHTmIyYWhWNi1sYWhQdzFPLXZWVHBkcnNTa1dScnNCRk50MU4xSFh3UnRoMk80NFRrd2hvajRDRHJnMmhYUEgyRUJqQ2RBZTdfQXZ2UjlueTlYV0dNN1dYVmp4ZHdmZ2ROcG1PbzFFeDF4WEx2VDl1N1BscFcxQnlPWlB5NHJ5T1dmTjQyNHRlRkEtSUJMbE9JX1k4SWc?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd3ZPdHV2OG5JQXlNZUMtbWNHTmIyYWhWNi1sYWhQdzFPLXZWVHBkcnNTa1dScnNCRk50MU4xSFh3UnRoMk80NFRrd2hvajRDRHJnMmhYUEgyRUJqQ2RBZTdfQXZ2UjlueTlYV0dNN1dYVmp4ZHdmZ2ROcG1PbzFFeDF4WEx2VDl1N1BscFcxQnlPWlB5NHJ5T1dmTjQyNHRlRkEtSUJMbE9JX1k4SWc?oc=5",
-   "published_at_raw": "Fri, 01 Jan 2027 07:05:35 GMT",
-   "published_at_utc": "2027-01-01T07:05:35Z",
-   "first_seen_at_utc": "2027-01-01T07:11:16Z",
-   "fetched_at_utc": "2027-01-01T07:11:16Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "BTC_MARKET"
-   ],
-   "matched_keywords": [
-    "btc price",
-    "btc"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": "cluster:d93478e1440ca6c4",
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
-  },
-  {
-   "schema_version": "1.0",
-   "item_id": "sha256:8e816d771b817d73c0043ec1ccd4059c14ae2082b5efbe553717b46c7eb02d34",
-   "source": {
-    "source_id": "gn_btc_breaking",
-    "name": "Google News â€” Bitcoin developments",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMimgFBVV95cUxOQkJCc3B6T2xHY2lqaVZzQW04bkVYWWhpVGhXZlRhejBsaWV1NEFrQXY5TEF0RWhrNWVSZkw1UTdodTFhOVlPbjFuc1NXUEMzeHFNYzlGN0kxQ3hKQ3hjcFRidWo0UWhnY2NsUExQcUNQWER5ZWdVc0hrU2Q1eGI0NzJ3UDJsUnZQUVR4eVRLSjd0UmJSX0twNWlR",
-   "title": "Bitcoin (BTC) Price Prediction: $49,381 BTC steadies above short-term averages as post-quantum chatter and ETF flows collide - Blockchain News",
-   "summary": null,
-   "publisher": "Blockchain News",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQkJCc3B6T2xHY2lqaVZzQW04bkVYWWhpVGhXZlRhejBsaWV1NEFrQXY5TEF0RWhrNWVSZkw1UTdodTFhOVlPbjFuc1NXUEMzeHFNYzlGN0kxQ3hKQ3hjcFRidWo0UWhnY2NsUExQcUNQWER5ZWdVc0hrU2Q1eGI0NzJ3UDJsUnZQUVR4eVRLSjd0UmJSX0twNWlR?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQkJCc3B6T2xHY2lqaVZzQW04bkVYWWhpVGhXZlRhejBsaWV1NEFrQXY5TEF0RWhrNWVSZkw1UTdodTFhOVlPbjFuc1NXUEMzeHFNYzlGN0kxQ3hKQ3hjcFRidWo0UWhnY2NsUExQcUNQWER5ZWdVc0hrU2Q1eGI0NzJ3UDJsUnZQUVR4eVRLSjd0UmJSX0twNWlR?oc=5",
-   "published_at_raw": "Fri, 01 Jan 2027 07:02:48 GMT",
-   "published_at_utc": "2027-01-01T07:02:48Z",
-   "first_seen_at_utc": "2027-01-01T22:06:16Z",
-   "fetched_at_utc": "2027-01-01T22:06:16Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "BTC_MARKET",
-    "ETF_INSTITUTIONAL",
-    "PROTOCOL_QUANTUM_SECURITY",
-    "CRYPTO_INDUSTRY"
-   ],
-   "matched_keywords": [
-    "btc",
-    "bitcoin",
-    "etf",
-    "quantum",
-    "post-quantum",
-    "blockchain"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": true,
-   "matched_commentary_terms": [
-    "price prediction"
-   ]
   },
   {
    "schema_version": "1.0",
@@ -13684,82 +13825,6 @@
    ],
    "matched_keywords": [
     "crypto"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
-  },
-  {
-   "schema_version": "1.0",
-   "item_id": "sha256:4396092e5ded612f9f05421f9b998cf40d6eba29dd95169b8b60bd4ef549b4f6",
-   "source": {
-    "source_id": "gn_macro_fed",
-    "name": "Google News â€” Fed, rates & macro",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=%22Federal%20Reserve%22%20OR%20FOMC%20OR%20%22interest%20rates%22%20OR%20inflation%20OR%20%22jobs%20report%22%20OR%20%22Treasury%20yields%22%20OR%20%22dollar%20liquidity%22&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMidkFVX3lxTE1hT2hVd2V0NTFmWlhSbTA1NDU0TGpicFVXNFBOZmNoMTdZX245Zk5XVnZaS0FwblBRdU1xd0oxbDhTVTNZT3VQczd6YnNqczdYZkNfcUhoZ2lOQnl6a0tuRWI1eXFkeGJteUg3WWh1Z1dlS0lZcEE",
-   "title": "All officials at the US Fed backed hike, minutes show - Taipei Times",
-   "summary": null,
-   "publisher": "Taipei Times",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hT2hVd2V0NTFmWlhSbTA1NDU0TGpicFVXNFBOZmNoMTdZX245Zk5XVnZaS0FwblBRdU1xd0oxbDhTVTNZT3VQczd6YnNqczdYZkNfcUhoZ2lOQnl6a0tuRWI1eXFkeGJteUg3WWh1Z1dlS0lZcEE?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hT2hVd2V0NTFmWlhSbTA1NDU0TGpicFVXNFBOZmNoMTdZX245Zk5XVnZaS0FwblBRdU1xd0oxbDhTVTNZT3VQczd6YnNqczdYZkNfcUhoZ2lOQnl6a0tuRWI1eXFkeGJteUg3WWh1Z1dlS0lZcEE?oc=5",
-   "published_at_raw": "Thu, 31 Dec 2026 16:00:00 GMT",
-   "published_at_utc": "2026-12-31T16:00:00Z",
-   "first_seen_at_utc": "2026-12-31T18:58:01Z",
-   "fetched_at_utc": "2026-12-31T18:58:01Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "MACRO_POLICY"
-   ],
-   "matched_keywords": [
-    "fed"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
-  },
-  {
-   "schema_version": "1.0",
-   "item_id": "sha256:668b1f69d10dc8b355898d9512de61d88e5bcb6ff8aac170f95ad3700b13bc8f",
-   "source": {
-    "source_id": "gn_macro_fed",
-    "name": "Google News â€” Fed, rates & macro",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=%22Federal%20Reserve%22%20OR%20FOMC%20OR%20%22interest%20rates%22%20OR%20inflation%20OR%20%22jobs%20report%22%20OR%20%22Treasury%20yields%22%20OR%20%22dollar%20liquidity%22&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMijgFBVV95cUxOMjFMRHdZZ1I2SXp6emY3MHdkU3NwQnc2enhVeGdyWjl3dEx0ZF8tNHhWNjVJdktOQUJZRXFDbkRxY0NYRnNQODZiODVWVFhFT0ZXOXNxRHVDaWFqbng0VEZFMUp5Rzhpb3o4cWdOcTd0N0NxbjB3b3ZidXd3Mk5wdWtJakFpWHE5V1ZjSFNn",
-   "title": "Consumer Price Inflation Hits Three-Year High at 2.7% - 조선일보",
-   "summary": null,
-   "publisher": "조선일보",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMjFMRHdZZ1I2SXp6emY3MHdkU3NwQnc2enhVeGdyWjl3dEx0ZF8tNHhWNjVJdktOQUJZRXFDbkRxY0NYRnNQODZiODVWVFhFT0ZXOXNxRHVDaWFqbng0VEZFMUp5Rzhpb3o4cWdOcTd0N0NxbjB3b3ZidXd3Mk5wdWtJakFpWHE5V1ZjSFNn?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMjFMRHdZZ1I2SXp6emY3MHdkU3NwQnc2enhVeGdyWjl3dEx0ZF8tNHhWNjVJdktOQUJZRXFDbkRxY0NYRnNQODZiODVWVFhFT0ZXOXNxRHVDaWFqbng0VEZFMUp5Rzhpb3o4cWdOcTd0N0NxbjB3b3ZidXd3Mk5wdWtJakFpWHE5V1ZjSFNn?oc=5",
-   "published_at_raw": "Thu, 31 Dec 2026 15:55:02 GMT",
-   "published_at_utc": "2026-12-31T15:55:02Z",
-   "first_seen_at_utc": "2026-12-31T18:58:01Z",
-   "fetched_at_utc": "2026-12-31T18:58:01Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "MACRO_DATA_RELEASE"
-   ],
-   "matched_keywords": [
-    "inflation"
    ],
    "category_origin": "rule_based_heuristic",
    "related_cluster_id": null,
@@ -24527,6 +24592,42 @@
   },
   {
    "schema_version": "1.0",
+   "item_id": "sha256:3d44a569947bbe3061028f5bea8257e3f493279d085dc76027c013c9a620704e",
+   "source": {
+    "source_id": "gn_ai_tech_equity_stress",
+    "name": "Google News — AI & mega-cap tech equity stress",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22AI%20stocks%22%20OR%20Nvidia%20OR%20Nasdaq%20OR%20hyperscaler%29%20%28selloff%20OR%20rout%20OR%20bubble%20OR%20crash%20OR%20capex%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMihAFBVV95cUxNSlgzRlRjVkRuSU9fTHkwa0xZVkNGTjdNdmJDZ25PNVJ1bDdvaW5qbC1oV3RFd3RXXzdHVW9zZ2JJRzhfNUtzWnVWR05PQlAxemQwRTJxdDFOeDRDX3NPV1h5WGlEX2RnUTRpa3VQazd6U3FJbEJoeGpyMzdiWHpoMHJHLUU",
+   "title": "Five tech giants on track to spend $1.2tn next year as AI dominates Wall Street - Financial Times",
+   "summary": null,
+   "publisher": "Financial Times",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSlgzRlRjVkRuSU9fTHkwa0xZVkNGTjdNdmJDZ25PNVJ1bDdvaW5qbC1oV3RFd3RXXzdHVW9zZ2JJRzhfNUtzWnVWR05PQlAxemQwRTJxdDFOeDRDX3NPV1h5WGlEX2RnUTRpa3VQazd6U3FJbEJoeGpyMzdiWHpoMHJHLUU?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSlgzRlRjVkRuSU9fTHkwa0xZVkNGTjdNdmJDZ25PNVJ1bDdvaW5qbC1oV3RFd3RXXzdHVW9zZ2JJRzhfNUtzWnVWR05PQlAxemQwRTJxdDFOeDRDX3NPV1h5WGlEX2RnUTRpa3VQazd6U3FJbEJoeGpyMzdiWHpoMHJHLUU?oc=5",
+   "published_at_raw": "Wed, 30 Dec 2026 05:01:28 GMT",
+   "published_at_utc": "2026-12-30T05:01:28Z",
+   "first_seen_at_utc": "2027-01-02T06:05:52Z",
+   "fetched_at_utc": "2027-01-02T06:05:52Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "GENERAL_UNCLASSIFIED"
+   ],
+   "matched_keywords": [],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:ac1638646ba27ed8ee8536f8e843e1d271ed195bbab915c160243931143537ae",
    "source": {
     "source_id": "gn_btc_protocol_quantum",
@@ -28008,6 +28109,53 @@
    "is_commentary_like": true,
    "matched_commentary_terms": [
     "ahead of"
+   ]
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:e4b474c5bc47fb320b5691c5f87798c8d075cddb9845ec95493b63e8bf249046",
+   "source": {
+    "source_id": "gn_btc_etf_institutional",
+    "name": "Google News â€” Bitcoin ETF & institutional",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%22Bitcoin%20ETF%22%20OR%20%22spot%20Bitcoin%20ETF%22%20OR%20%22institutional%20Bitcoin%22%20OR%20%22Bitcoin%20ETF%20inflows%22%20OR%20%22Bitcoin%20ETF%20outflows%22&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMib0FVX3lxTE9iaW5LV0xkZzd5M25CdUdyZEx5cEZuRlhaTUV1TzctcmRiOWdRNl9IdlVmMXV4ZW1CcUNPOGtVWlRiNzc1VU5VNGZUc0gwTGs3V1AzZXRSMUk1Y0ZHWWtCZkdmQlVzeVFGQkFuWHlDaw",
+   "title": "Yen reversal could trigger institutional Bitcoin sell-offs heading into 2027, Global Settlement Network CEO warns - Crypto Briefing",
+   "summary": null,
+   "publisher": "Crypto Briefing",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9iaW5LV0xkZzd5M25CdUdyZEx5cEZuRlhaTUV1TzctcmRiOWdRNl9IdlVmMXV4ZW1CcUNPOGtVWlRiNzc1VU5VNGZUc0gwTGs3V1AzZXRSMUk1Y0ZHWWtCZkdmQlVzeVFGQkFuWHlDaw?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9iaW5LV0xkZzd5M25CdUdyZEx5cEZuRlhaTUV1TzctcmRiOWdRNl9IdlVmMXV4ZW1CcUNPOGtVWlRiNzc1VU5VNGZUc0gwTGs3V1AzZXRSMUk1Y0ZHWWtCZkdmQlVzeVFGQkFuWHlDaw?oc=5",
+   "published_at_raw": "Tue, 29 Dec 2026 17:38:26 GMT",
+   "published_at_utc": "2026-12-29T17:38:26Z",
+   "first_seen_at_utc": "2027-01-02T06:05:52Z",
+   "fetched_at_utc": "2027-01-02T06:05:52Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET",
+    "ETF_INSTITUTIONAL",
+    "REGULATION_LEGAL",
+    "CRYPTO_INDUSTRY"
+   ],
+   "matched_keywords": [
+    "bitcoin",
+    "institutional",
+    "settlement",
+    "crypto"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": true,
+   "matched_commentary_terms": [
+    "could",
+    "warns"
    ]
   },
   {
@@ -57442,47 +57590,6 @@
   },
   {
    "schema_version": "1.0",
-   "item_id": "sha256:481d7ae5086933f1a4c0d89e57228b3a3949be5ef4b87340e18363c9d2e29c5c",
-   "source": {
-    "source_id": "gn_btc_etf_institutional",
-    "name": "Google News â€” Bitcoin ETF & institutional",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=%22Bitcoin%20ETF%22%20OR%20%22spot%20Bitcoin%20ETF%22%20OR%20%22institutional%20Bitcoin%22%20OR%20%22Bitcoin%20ETF%20inflows%22%20OR%20%22Bitcoin%20ETF%20outflows%22&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMiWEFVX3lxTFBOSWY4eXJwM0tCcGpBMlBrMW9yalpKc2tsd1hWZkZZak03UUhnLTZKWHVXcjdzX0RKSDJTaVVKcWdKaE9SSjlsSWZHbVBFMy04b0JXbUltUV8",
-   "title": "Traders Are Shorting 51 Million Shares of BlackRock's Bitcoin ETF. What's Driving the Selling? - Webull",
-   "summary": null,
-   "publisher": "Webull",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOSWY4eXJwM0tCcGpBMlBrMW9yalpKc2tsd1hWZkZZak03UUhnLTZKWHVXcjdzX0RKSDJTaVVKcWdKaE9SSjlsSWZHbVBFMy04b0JXbUltUV8?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOSWY4eXJwM0tCcGpBMlBrMW9yalpKc2tsd1hWZkZZak03UUhnLTZKWHVXcjdzX0RKSDJTaVVKcWdKaE9SSjlsSWZHbVBFMy04b0JXbUltUV8?oc=5",
-   "published_at_raw": "Sun, 20 Dec 2026 19:46:46 GMT",
-   "published_at_utc": "2026-12-20T19:46:46Z",
-   "first_seen_at_utc": "2026-12-22T10:00:49Z",
-   "fetched_at_utc": "2026-12-22T10:00:49Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "BTC_MARKET",
-    "ETF_INSTITUTIONAL"
-   ],
-   "matched_keywords": [
-    "bitcoin",
-    "etf",
-    "blackrock"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
-  },
-  {
-   "schema_version": "1.0",
    "item_id": "sha256:a728e2661a635c00007bb4a1f08ad030c2320a75e88c40ea6c925942315df610",
    "source": {
     "source_id": "theblock_all",
@@ -58074,42 +58181,6 @@
   },
   {
    "schema_version": "1.0",
-   "item_id": "sha256:588257e9d8eabc4db91d0672f1ce4e3a442932629018deb8275e3d7218f2f2c4",
-   "source": {
-    "source_id": "gn_ai_tech_equity_stress",
-    "name": "Google News — AI & mega-cap tech equity stress",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=%28%22AI%20stocks%22%20OR%20Nvidia%20OR%20Nasdaq%20OR%20hyperscaler%29%20%28selloff%20OR%20rout%20OR%20bubble%20OR%20crash%20OR%20capex%29&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMiuwFBVV95cUxORTNqN2F0dHBuMVpIa29QVlJMUzhxYVBNM3BMRlRxX1JtdEg1R1F1VTV3YkNHSy1iYk9CdUpIRnZEdWpuV0hmc3RlYTBhWVRVSjJ0WnBwVGhIQ01waEpGQ2hCZU5Ec1M2V1hkeEFJc21ZOUpzemFzTGx1ZkFxZWhwU2N1d1NWUlVVQ3ItdFMwQVRBZmNXd2tjRXN5LWhFMG9XWHE1UWRFd1J5dDFfR1FxUWNaei00cUptOG5z",
-   "title": "AI Investment Nearly Doubled This Year. Investors Are Bracing for a Slowdown in 2027 - Morningstar",
-   "summary": null,
-   "publisher": "Morningstar",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORTNqN2F0dHBuMVpIa29QVlJMUzhxYVBNM3BMRlRxX1JtdEg1R1F1VTV3YkNHSy1iYk9CdUpIRnZEdWpuV0hmc3RlYTBhWVRVSjJ0WnBwVGhIQ01waEpGQ2hCZU5Ec1M2V1hkeEFJc21ZOUpzemFzTGx1ZkFxZWhwU2N1d1NWUlVVQ3ItdFMwQVRBZmNXd2tjRXN5LWhFMG9XWHE1UWRFd1J5dDFfR1FxUWNaei00cUptOG5z?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORTNqN2F0dHBuMVpIa29QVlJMUzhxYVBNM3BMRlRxX1JtdEg1R1F1VTV3YkNHSy1iYk9CdUpIRnZEdWpuV0hmc3RlYTBhWVRVSjJ0WnBwVGhIQ01waEpGQ2hCZU5Ec1M2V1hkeEFJc21ZOUpzemFzTGx1ZkFxZWhwU2N1d1NWUlVVQ3ItdFMwQVRBZmNXd2tjRXN5LWhFMG9XWHE1UWRFd1J5dDFfR1FxUWNaei00cUptOG5z?oc=5",
-   "published_at_raw": "Wed, 16 Dec 2026 08:00:00 GMT",
-   "published_at_utc": "2026-12-16T08:00:00Z",
-   "first_seen_at_utc": "2026-12-28T16:17:11Z",
-   "fetched_at_utc": "2026-12-28T16:17:11Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "GENERAL_UNCLASSIFIED"
-   ],
-   "matched_keywords": [],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
-  },
-  {
-   "schema_version": "1.0",
    "item_id": "sha256:022d83a7973f16343bf43f1516c2f28171215c75560be5a149938b451b6e4665",
    "source": {
     "source_id": "gn_crypto_fake_announcements",
@@ -58142,42 +58213,6 @@
    "related_cluster_id": null,
    "is_backfill": true,
    "first_run_baseline": true,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
-  },
-  {
-   "schema_version": "1.0",
-   "item_id": "sha256:8aa88e46525af05b458e03241d022306051b9378f84fa77f07a44235917e1be2",
-   "source": {
-    "source_id": "gn_ai_tech_equity_stress",
-    "name": "Google News — AI & mega-cap tech equity stress",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=%28%22AI%20stocks%22%20OR%20Nvidia%20OR%20Nasdaq%20OR%20hyperscaler%29%20%28selloff%20OR%20rout%20OR%20bubble%20OR%20crash%20OR%20capex%29&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMijwFBVV95cUxQelRyV1JNYjAzeE9DWDU2eTRVdjUtY09nRnpELVpfZ0ZlYlB5Sk9DanRLeURGcTlEYjg1SmFhdm1MRUd6VEI1d1dyZjBNcnhkbEFFeHpjbmJtaEtFSnlVQmRUV2ZkOU9saVAxLUZUb1kzY20zd01pRWtobEVtTnJFR1JjQW1JUGFXV3JrMXJWZw",
-   "title": "Wall Street falls as Nvidia, AI stocks lead market selloff - The Journal Record",
-   "summary": null,
-   "publisher": "The Journal Record",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQelRyV1JNYjAzeE9DWDU2eTRVdjUtY09nRnpELVpfZ0ZlYlB5Sk9DanRLeURGcTlEYjg1SmFhdm1MRUd6VEI1d1dyZjBNcnhkbEFFeHpjbmJtaEtFSnlVQmRUV2ZkOU9saVAxLUZUb1kzY20zd01pRWtobEVtTnJFR1JjQW1JUGFXV3JrMXJWZw?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQelRyV1JNYjAzeE9DWDU2eTRVdjUtY09nRnpELVpfZ0ZlYlB5Sk9DanRLeURGcTlEYjg1SmFhdm1MRUd6VEI1d1dyZjBNcnhkbEFFeHpjbmJtaEtFSnlVQmRUV2ZkOU9saVAxLUZUb1kzY20zd01pRWtobEVtTnJFR1JjQW1JUGFXV3JrMXJWZw?oc=5",
-   "published_at_raw": "Tue, 15 Dec 2026 19:52:56 GMT",
-   "published_at_utc": "2026-12-15T19:52:56Z",
-   "first_seen_at_utc": "2026-12-31T03:36:21Z",
-   "fetched_at_utc": "2026-12-31T03:36:21Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "GENERAL_UNCLASSIFIED"
-   ],
-   "matched_keywords": [],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
    "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
    "ai_review_status": "NOT_REVIEWED",
    "parse_status": "PARSED",
