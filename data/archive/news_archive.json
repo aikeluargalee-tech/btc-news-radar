@@ -58553,6 +58553,46 @@
   },
   {
    "schema_version": "1.0",
+   "item_id": "sha256:b646c4d3b34044ae2822a8758451f6fb359dac5c9da83841986ebf2ebe524f57",
+   "source": {
+    "source_id": "gn_crypto_fake_announcements",
+    "name": "Google News — Fake announcements & compromised accounts",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28Bitcoin%20OR%20crypto%20OR%20SEC%20OR%20exchange%29%20%28%22fake%20announcement%22%20OR%20hoax%20OR%20%22compromised%20account%22%20OR%20spoofed%20OR%20deepfake%20OR%20%22false%20report%22%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMinAFBVV95cUxNSHdFX3JBaHc4ZmtLa0RIQkVHXzZkRGZ6YXNEYk8xMWxKRGZRTkVTdEVxZjNLSmliZzQ3Z296VGQ2M0w3dnh5ZVc5ZDVqbXEwTmVIYXVfRzZLaW9FS1FkSzR5anY2dWh2ZnRybF9jRXN3UTVVck16UmZSRGNVZENkcXluYlRRRThzVmoybVhXWDlsalRHTUZHVlJqbFk",
+   "title": "Crypto investors hit in Coinbase spoof scam - Investment Executive",
+   "summary": null,
+   "publisher": "Investment Executive",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSHdFX3JBaHc4ZmtLa0RIQkVHXzZkRGZ6YXNEYk8xMWxKRGZRTkVTdEVxZjNLSmliZzQ3Z296VGQ2M0w3dnh5ZVc5ZDVqbXEwTmVIYXVfRzZLaW9FS1FkSzR5anY2dWh2ZnRybF9jRXN3UTVVck16UmZSRGNVZENkcXluYlRRRThzVmoybVhXWDlsalRHTUZHVlJqbFk?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSHdFX3JBaHc4ZmtLa0RIQkVHXzZkRGZ6YXNEYk8xMWxKRGZRTkVTdEVxZjNLSmliZzQ3Z296VGQ2M0w3dnh5ZVc5ZDVqbXEwTmVIYXVfRzZLaW9FS1FkSzR5anY2dWh2ZnRybF9jRXN3UTVVck16UmZSRGNVZENkcXluYlRRRThzVmoybVhXWDlsalRHTUZHVlJqbFk?oc=5",
+   "published_at_raw": "Thu, 03 Dec 2026 08:00:00 GMT",
+   "published_at_utc": "2026-12-03T08:00:00Z",
+   "first_seen_at_utc": "2027-01-02T09:39:14Z",
+   "fetched_at_utc": "2027-01-02T09:39:14Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "EXCHANGE_COUNTERPARTY",
+    "CRYPTO_INDUSTRY"
+   ],
+   "matched_keywords": [
+    "coinbase",
+    "crypto"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:e65a5a2872673773399e726745486dde84ed684581182bb6782309665160ef46",
    "source": {
     "source_id": "gn_crypto_fake_announcements",
@@ -58711,6 +58751,44 @@
   },
   {
    "schema_version": "1.0",
+   "item_id": "sha256:5d5bd4d903821c398c1bc9336aab1aeea64ea00e8748ae1e2831126ba933db18",
+   "source": {
+    "source_id": "gn_crypto_fake_announcements",
+    "name": "Google News — Fake announcements & compromised accounts",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28Bitcoin%20OR%20crypto%20OR%20SEC%20OR%20exchange%29%20%28%22fake%20announcement%22%20OR%20hoax%20OR%20%22compromised%20account%22%20OR%20spoofed%20OR%20deepfake%20OR%20%22false%20report%22%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMitAFBVV95cUxQdkhkeG04V2xzQjJfaFFWVkowR1hMR21VYUt6RzZjdmJ5VXdxbml1clc2WWhvR3VhYmR0bDFFbXhJWWlyRWszaEhBVW1ITXJRMEEzQXdjSFdXRURPOGRZeFNvRTlYcThPT2JaUlJFa3ppMXFPTTd1bDZwXzRiQzBKVnRwS29ZQ25rTU5LTnRnTC1ZS0FJVVJKX0QwUGc5c0ZCM3ZmcUVWTmVpV1JJbmlweVJ3d1M",
+   "title": "Quebec court authorizes class-action against Google over Carney 'deepfakes' - CTV News",
+   "summary": null,
+   "publisher": "CTV News",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdkhkeG04V2xzQjJfaFFWVkowR1hMR21VYUt6RzZjdmJ5VXdxbml1clc2WWhvR3VhYmR0bDFFbXhJWWlyRWszaEhBVW1ITXJRMEEzQXdjSFdXRURPOGRZeFNvRTlYcThPT2JaUlJFa3ppMXFPTTd1bDZwXzRiQzBKVnRwS29ZQ25rTU5LTnRnTC1ZS0FJVVJKX0QwUGc5c0ZCM3ZmcUVWTmVpV1JJbmlweVJ3d1M?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdkhkeG04V2xzQjJfaFFWVkowR1hMR21VYUt6RzZjdmJ5VXdxbml1clc2WWhvR3VhYmR0bDFFbXhJWWlyRWszaEhBVW1ITXJRMEEzQXdjSFdXRURPOGRZeFNvRTlYcThPT2JaUlJFa3ppMXFPTTd1bDZwXzRiQzBKVnRwS29ZQ25rTU5LTnRnTC1ZS0FJVVJKX0QwUGc5c0ZCM3ZmcUVWTmVpV1JJbmlweVJ3d1M?oc=5",
+   "published_at_raw": "Tue, 01 Dec 2026 08:00:00 GMT",
+   "published_at_utc": "2026-12-01T08:00:00Z",
+   "first_seen_at_utc": "2027-01-02T09:39:14Z",
+   "fetched_at_utc": "2027-01-02T09:39:14Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "REGULATION_LEGAL"
+   ],
+   "matched_keywords": [
+    "court"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:5941b1af80d3fd44a52340819bb0ec41f78cee14fcbf4f341832f81a4c00cd19",
    "source": {
     "source_id": "gn_crypto_fake_announcements",
@@ -58743,6 +58821,44 @@
    "related_cluster_id": null,
    "is_backfill": true,
    "first_run_baseline": true,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:cd9ad03333148c6cc1e817fdb13bb4f0af4da7fbc9798203782fb9fdbe7e1a6e",
+   "source": {
+    "source_id": "gn_crypto_fake_announcements",
+    "name": "Google News — Fake announcements & compromised accounts",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28Bitcoin%20OR%20crypto%20OR%20SEC%20OR%20exchange%29%20%28%22fake%20announcement%22%20OR%20hoax%20OR%20%22compromised%20account%22%20OR%20spoofed%20OR%20deepfake%20OR%20%22false%20report%22%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMidkFVX3lxTE05aG80dmlHZFo1blhKRnIxTWZtRU5JM0lrZEFLTE41MGg3N0RmbnBBb3hPYV8xamJQOWNGOXdFdEhRaGJoaHVPR09tcVlSY0x6djJrRXl3d3BNSHVpYTJ5RWtFTFJ6dlhudzB3MF9tSzdEelBYb1E",
+   "title": "Route-spoofing attack on Bitcoin mining network drains computing power from over 1,000 sites - BigGo Finance",
+   "summary": null,
+   "publisher": "BigGo Finance",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05aG80dmlHZFo1blhKRnIxTWZtRU5JM0lrZEFLTE41MGg3N0RmbnBBb3hPYV8xamJQOWNGOXdFdEhRaGJoaHVPR09tcVlSY0x6djJrRXl3d3BNSHVpYTJ5RWtFTFJ6dlhudzB3MF9tSzdEelBYb1E?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05aG80dmlHZFo1blhKRnIxTWZtRU5JM0lrZEFLTE41MGg3N0RmbnBBb3hPYV8xamJQOWNGOXdFdEhRaGJoaHVPR09tcVlSY0x6djJrRXl3d3BNSHVpYTJ5RWtFTFJ6dlhudzB3MF9tSzdEelBYb1E?oc=5",
+   "published_at_raw": "Fri, 27 Nov 2026 08:00:00 GMT",
+   "published_at_utc": "2026-11-27T08:00:00Z",
+   "first_seen_at_utc": "2027-01-02T09:39:14Z",
+   "fetched_at_utc": "2027-01-02T09:39:14Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET"
+   ],
+   "matched_keywords": [
+    "bitcoin"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
    "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
    "ai_review_status": "NOT_REVIEWED",
    "parse_status": "PARSED",
@@ -58816,6 +58932,44 @@
    ],
    "matched_keywords": [
     "deepfake"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:f166f9113167008f1258cc62bb04e77cd1bb0a149aa23f8a4264849216cdb641",
+   "source": {
+    "source_id": "gn_crypto_fake_announcements",
+    "name": "Google News — Fake announcements & compromised accounts",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28Bitcoin%20OR%20crypto%20OR%20SEC%20OR%20exchange%29%20%28%22fake%20announcement%22%20OR%20hoax%20OR%20%22compromised%20account%22%20OR%20spoofed%20OR%20deepfake%20OR%20%22false%20report%22%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMiswFBVV95cUxONHU3N1VLS0wxNk5XdVVPcnB2SmxzWWJlekpUXzJoSWlUaGNVVERuZkdSMHp3ZWxQYUszM0tXYnpSWWctaG1KT3hOVERyWl9hbHIzNHFZYXdSY0tTZGdIVE5hQm1Ja3NuclQ5ME94c3JhNFNFSnNJSE8wUUtJallPX2RFVXZCTk1CLW9ac3dQQ2hkd01uakM1bUF0N3VYM3ptdHBOTklVaS1jeHZsSUNtZXJlZw",
+   "title": "SEC will prioritize AI scams and spoofing in 2027 examinations - InvestmentNews",
+   "summary": null,
+   "publisher": "InvestmentNews",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONHU3N1VLS0wxNk5XdVVPcnB2SmxzWWJlekpUXzJoSWlUaGNVVERuZkdSMHp3ZWxQYUszM0tXYnpSWWctaG1KT3hOVERyWl9hbHIzNHFZYXdSY0tTZGdIVE5hQm1Ja3NuclQ5ME94c3JhNFNFSnNJSE8wUUtJallPX2RFVXZCTk1CLW9ac3dQQ2hkd01uakM1bUF0N3VYM3ptdHBOTklVaS1jeHZsSUNtZXJlZw?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONHU3N1VLS0wxNk5XdVVPcnB2SmxzWWJlekpUXzJoSWlUaGNVVERuZkdSMHp3ZWxQYUszM0tXYnpSWWctaG1KT3hOVERyWl9hbHIzNHFZYXdSY0tTZGdIVE5hQm1Ja3NuclQ5ME94c3JhNFNFSnNJSE8wUUtJallPX2RFVXZCTk1CLW9ac3dQQ2hkd01uakM1bUF0N3VYM3ptdHBOTklVaS1jeHZsSUNtZXJlZw?oc=5",
+   "published_at_raw": "Tue, 24 Nov 2026 08:00:00 GMT",
+   "published_at_utc": "2026-11-24T08:00:00Z",
+   "first_seen_at_utc": "2027-01-02T09:39:14Z",
+   "fetched_at_utc": "2027-01-02T09:39:14Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "REGULATION_LEGAL"
+   ],
+   "matched_keywords": [
+    "sec"
    ],
    "category_origin": "rule_based_heuristic",
    "related_cluster_id": null,
@@ -59153,6 +59307,168 @@
   },
   {
    "schema_version": "1.0",
+   "item_id": "sha256:15caf98412f43b622d651a2586de81e72955ced4644fbc1ee2e4e77aa267392a",
+   "source": {
+    "source_id": "gn_crypto_fake_announcements",
+    "name": "Google News — Fake announcements & compromised accounts",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28Bitcoin%20OR%20crypto%20OR%20SEC%20OR%20exchange%29%20%28%22fake%20announcement%22%20OR%20hoax%20OR%20%22compromised%20account%22%20OR%20spoofed%20OR%20deepfake%20OR%20%22false%20report%22%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMiigFBVV95cUxNLTNlNlVOZ1BNNDdkajB6NWJzZkdjYzFpdkVKMGd0QU5FaU5obzVibDJxOXYtbFZrTWZITDFDc01za0Z1VGoxREhZQV9yb0xNdGJqVXNManFpNXhIS2dhQXZMNXFtY055NUxiN1I0S2NVbHhTYzFZLTdJQ3BNV1Ntcmk4MFF2Y3kyZ2c",
+   "title": "Coinbase AI blocks $4.7M in Musk deepfake 'flying car' scam | AI Weekly - AI Weekly",
+   "summary": null,
+   "publisher": "AI Weekly",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLTNlNlVOZ1BNNDdkajB6NWJzZkdjYzFpdkVKMGd0QU5FaU5obzVibDJxOXYtbFZrTWZITDFDc01za0Z1VGoxREhZQV9yb0xNdGJqVXNManFpNXhIS2dhQXZMNXFtY055NUxiN1I0S2NVbHhTYzFZLTdJQ3BNV1Ntcmk4MFF2Y3kyZ2c?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLTNlNlVOZ1BNNDdkajB6NWJzZkdjYzFpdkVKMGd0QU5FaU5obzVibDJxOXYtbFZrTWZITDFDc01za0Z1VGoxREhZQV9yb0xNdGJqVXNManFpNXhIS2dhQXZMNXFtY055NUxiN1I0S2NVbHhTYzFZLTdJQ3BNV1Ntcmk4MFF2Y3kyZ2c?oc=5",
+   "published_at_raw": "Thu, 19 Nov 2026 08:00:00 GMT",
+   "published_at_utc": "2026-11-19T08:00:00Z",
+   "first_seen_at_utc": "2027-01-02T09:39:14Z",
+   "fetched_at_utc": "2027-01-02T09:39:14Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "EXCHANGE_COUNTERPARTY",
+    "CUSTODY_CYBERSECURITY"
+   ],
+   "matched_keywords": [
+    "coinbase",
+    "deepfake"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:93ca112fb2ae8b024c665d08f5428c9e283b52dfff13f902f4c99c13a165bf49",
+   "source": {
+    "source_id": "gn_crypto_fake_announcements",
+    "name": "Google News — Fake announcements & compromised accounts",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28Bitcoin%20OR%20crypto%20OR%20SEC%20OR%20exchange%29%20%28%22fake%20announcement%22%20OR%20hoax%20OR%20%22compromised%20account%22%20OR%20spoofed%20OR%20deepfake%20OR%20%22false%20report%22%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMiekFVX3lxTE5SeTJnS3RvZjhFSW1keTlBWW9BWTlueVJYbVY1blJtMGhYMkNoSUR5bXIwUHJKdWc5a1BVRV9WQUtTSFFETGxsbm9Na1VmUk5vVkF1dEtNbmJ2QzBMb1Z1S0d6QlJQTVJmUXc5OWhxbVVGdVZ1Vi1VUXdn",
+   "title": "Coinbase Says Its AI Blocked $4.7 Million in Deepfake Elon Musk Scam - Bitcoin Magazine",
+   "summary": null,
+   "publisher": "Bitcoin Magazine",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SeTJnS3RvZjhFSW1keTlBWW9BWTlueVJYbVY1blJtMGhYMkNoSUR5bXIwUHJKdWc5a1BVRV9WQUtTSFFETGxsbm9Na1VmUk5vVkF1dEtNbmJ2QzBMb1Z1S0d6QlJQTVJmUXc5OWhxbVVGdVZ1Vi1VUXdn?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SeTJnS3RvZjhFSW1keTlBWW9BWTlueVJYbVY1blJtMGhYMkNoSUR5bXIwUHJKdWc5a1BVRV9WQUtTSFFETGxsbm9Na1VmUk5vVkF1dEtNbmJ2QzBMb1Z1S0d6QlJQTVJmUXc5OWhxbVVGdVZ1Vi1VUXdn?oc=5",
+   "published_at_raw": "Wed, 18 Nov 2026 08:00:00 GMT",
+   "published_at_utc": "2026-11-18T08:00:00Z",
+   "first_seen_at_utc": "2027-01-02T09:39:14Z",
+   "fetched_at_utc": "2027-01-02T09:39:14Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET",
+    "EXCHANGE_COUNTERPARTY",
+    "CUSTODY_CYBERSECURITY"
+   ],
+   "matched_keywords": [
+    "bitcoin",
+    "coinbase",
+    "deepfake"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:8943a6b5b0aab5115d4137116b7a90fe967b512b3e923b553032404db64a76f7",
+   "source": {
+    "source_id": "gn_crypto_fake_announcements",
+    "name": "Google News — Fake announcements & compromised accounts",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28Bitcoin%20OR%20crypto%20OR%20SEC%20OR%20exchange%29%20%28%22fake%20announcement%22%20OR%20hoax%20OR%20%22compromised%20account%22%20OR%20spoofed%20OR%20deepfake%20OR%20%22false%20report%22%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMieEFVX3lxTE4xb1RSX29GRngyZG1VOTYyQWFyYTVPVVJXTTVJbXpJS2ljeHFFdTdxeVdWbXptdklWeWJpaXQ3b1czdkxiWVRSZ3MwWWp3cHAzeVFJQzQ1Y0VVemU2X1c0dmhYNU9DN1MxSVZkMjNibnNtTlgtZ0lQUw",
+   "title": "Coinbase AI blocks $4.7 million deepfake Elon Musk crypto scam - Yahoo Finance",
+   "summary": null,
+   "publisher": "Yahoo Finance",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xb1RSX29GRngyZG1VOTYyQWFyYTVPVVJXTTVJbXpJS2ljeHFFdTdxeVdWbXptdklWeWJpaXQ3b1czdkxiWVRSZ3MwWWp3cHAzeVFJQzQ1Y0VVemU2X1c0dmhYNU9DN1MxSVZkMjNibnNtTlgtZ0lQUw?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xb1RSX29GRngyZG1VOTYyQWFyYTVPVVJXTTVJbXpJS2ljeHFFdTdxeVdWbXptdklWeWJpaXQ3b1czdkxiWVRSZ3MwWWp3cHAzeVFJQzQ1Y0VVemU2X1c0dmhYNU9DN1MxSVZkMjNibnNtTlgtZ0lQUw?oc=5",
+   "published_at_raw": "Wed, 18 Nov 2026 08:00:00 GMT",
+   "published_at_utc": "2026-11-18T08:00:00Z",
+   "first_seen_at_utc": "2027-01-02T09:39:14Z",
+   "fetched_at_utc": "2027-01-02T09:39:14Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "EXCHANGE_COUNTERPARTY",
+    "CUSTODY_CYBERSECURITY",
+    "CRYPTO_INDUSTRY"
+   ],
+   "matched_keywords": [
+    "coinbase",
+    "deepfake",
+    "crypto"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:b7be92227a6a9684f21312616c2bae32280a9c4b66b7bc29fb53b450257515db",
+   "source": {
+    "source_id": "gn_crypto_fake_announcements",
+    "name": "Google News — Fake announcements & compromised accounts",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28Bitcoin%20OR%20crypto%20OR%20SEC%20OR%20exchange%29%20%28%22fake%20announcement%22%20OR%20hoax%20OR%20%22compromised%20account%22%20OR%20spoofed%20OR%20deepfake%20OR%20%22false%20report%22%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMiqAFBVV95cUxOUjJpcU5Dc09DZjl4U2g1TWtCc1BxQnMwVHRCN0pLMjc1OGdpZm9sWXpWRHFlU3VjYldEWGxEOWs0bTI3TEQwVUxfWTg2SlI2TEU0MmlMd3YzTWw5QkgtNHdaOFNBc2pmU0ladVhzZWgzYzFoanBKTGNVREE2YUk0U25fVFZqZTh4Q1kySlBqalF5bE1KOE1GVDB5SUZ5Y1hNYzZRVUk1MnY",
+   "title": "North Korean hackers steal faces for crypto fraud and cyberattacks - Biometric Update",
+   "summary": null,
+   "publisher": "Biometric Update",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUjJpcU5Dc09DZjl4U2g1TWtCc1BxQnMwVHRCN0pLMjc1OGdpZm9sWXpWRHFlU3VjYldEWGxEOWs0bTI3TEQwVUxfWTg2SlI2TEU0MmlMd3YzTWw5QkgtNHdaOFNBc2pmU0ladVhzZWgzYzFoanBKTGNVREE2YUk0U25fVFZqZTh4Q1kySlBqalF5bE1KOE1GVDB5SUZ5Y1hNYzZRVUk1MnY?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUjJpcU5Dc09DZjl4U2g1TWtCc1BxQnMwVHRCN0pLMjc1OGdpZm9sWXpWRHFlU3VjYldEWGxEOWs0bTI3TEQwVUxfWTg2SlI2TEU0MmlMd3YzTWw5QkgtNHdaOFNBc2pmU0ladVhzZWgzYzFoanBKTGNVREE2YUk0U25fVFZqZTh4Q1kySlBqalF5bE1KOE1GVDB5SUZ5Y1hNYzZRVUk1MnY?oc=5",
+   "published_at_raw": "Sat, 14 Nov 2026 08:00:00 GMT",
+   "published_at_utc": "2026-11-14T08:00:00Z",
+   "first_seen_at_utc": "2027-01-02T09:39:14Z",
+   "fetched_at_utc": "2027-01-02T09:39:14Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "CRYPTO_INDUSTRY"
+   ],
+   "matched_keywords": [
+    "crypto"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:467774c08d070ede99b6e3269172db5752797937f0f94e60d72ca7b0f4561052",
    "source": {
     "source_id": "gn_crypto_fake_announcements",
@@ -59234,6 +59550,48 @@
   },
   {
    "schema_version": "1.0",
+   "item_id": "sha256:9a9a96e71db30b372464d8507c04ba2376caed4dc3af21612e5c0ae585d3d0b4",
+   "source": {
+    "source_id": "gn_crypto_fake_announcements",
+    "name": "Google News — Fake announcements & compromised accounts",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28Bitcoin%20OR%20crypto%20OR%20SEC%20OR%20exchange%29%20%28%22fake%20announcement%22%20OR%20hoax%20OR%20%22compromised%20account%22%20OR%20spoofed%20OR%20deepfake%20OR%20%22false%20report%22%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMi1gFBVV95cUxNbDl1NEVzb24zamlLZDVQZHdVMTM4R3EzemNQbFRvZV9qdUpheV9CVGhROGRkc3J6MXhmOURPSEtHa05OZ292cjM2SlJ1X2dvUW1YS01MM2RvbU50ZkJiRVhPbGpMaTFNMDA3Z3laNEVfRS1Wb3pZMjZSUnNzaGQwd09QeUNRZi1DSFpmZWI5TVBCYUhYQ3YweXVmR0pzXzdFbmEteVVxbXdjdDgwOUJ6Q2E0VGxlZjJfX1lMSWw3RVlRdHBjN0VoT2hpTEczWnJ3S0pWZlpR",
+   "title": "US moves to seize $1.2 billion stolen in the Binance hack and says North Korea took $400 million via deepfake video calls - MLQ.ai",
+   "summary": null,
+   "publisher": "MLQ.ai",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbDl1NEVzb24zamlLZDVQZHdVMTM4R3EzemNQbFRvZV9qdUpheV9CVGhROGRkc3J6MXhmOURPSEtHa05OZ292cjM2SlJ1X2dvUW1YS01MM2RvbU50ZkJiRVhPbGpMaTFNMDA3Z3laNEVfRS1Wb3pZMjZSUnNzaGQwd09QeUNRZi1DSFpmZWI5TVBCYUhYQ3YweXVmR0pzXzdFbmEteVVxbXdjdDgwOUJ6Q2E0VGxlZjJfX1lMSWw3RVlRdHBjN0VoT2hpTEczWnJ3S0pWZlpR?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbDl1NEVzb24zamlLZDVQZHdVMTM4R3EzemNQbFRvZV9qdUpheV9CVGhROGRkc3J6MXhmOURPSEtHa05OZ292cjM2SlJ1X2dvUW1YS01MM2RvbU50ZkJiRVhPbGpMaTFNMDA3Z3laNEVfRS1Wb3pZMjZSUnNzaGQwd09QeUNRZi1DSFpmZWI5TVBCYUhYQ3YweXVmR0pzXzdFbmEteVVxbXdjdDgwOUJ6Q2E0VGxlZjJfX1lMSWw3RVlRdHBjN0VoT2hpTEczWnJ3S0pWZlpR?oc=5",
+   "published_at_raw": "Thu, 12 Nov 2026 08:00:00 GMT",
+   "published_at_utc": "2026-11-12T08:00:00Z",
+   "first_seen_at_utc": "2027-01-02T09:39:14Z",
+   "fetched_at_utc": "2027-01-02T09:39:14Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "EXCHANGE_COUNTERPARTY",
+    "CUSTODY_CYBERSECURITY"
+   ],
+   "matched_keywords": [
+    "binance",
+    "hack",
+    "stolen",
+    "deepfake"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:1957f3edb8c0b6761ac335074127ef163f3de4989f06b119ccf6acccd3105feb",
    "source": {
     "source_id": "gn_crypto_fake_announcements",
@@ -59260,6 +59618,44 @@
    ],
    "matched_keywords": [
     "deepfake",
+    "crypto"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:7d1dc17cb98b6bd8192cf3310cb5aa84d0a0890dbf9cc8e15fc1078e7fe4f86c",
+   "source": {
+    "source_id": "gn_crypto_fake_announcements",
+    "name": "Google News — Fake announcements & compromised accounts",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28Bitcoin%20OR%20crypto%20OR%20SEC%20OR%20exchange%29%20%28%22fake%20announcement%22%20OR%20hoax%20OR%20%22compromised%20account%22%20OR%20spoofed%20OR%20deepfake%20OR%20%22false%20report%22%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMib0FVX3lxTE84YmVNU2ZKbEpRLU91cjdVRkw4Qy1Vc2tkUVZfenJCNlBoVmRFLWxNZnZudEFJbDJwYmRJdm5QVVhRWTdTbWV5b1FsYUNKbzVTSV9jeUEzOS1fN28xdWw0SkZtTGt6MS1kblFpbkNrZw",
+   "title": "Jess Asato sues xAI over Grok deepfakes and consent violations - Crypto Briefing",
+   "summary": null,
+   "publisher": "Crypto Briefing",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84YmVNU2ZKbEpRLU91cjdVRkw4Qy1Vc2tkUVZfenJCNlBoVmRFLWxNZnZudEFJbDJwYmRJdm5QVVhRWTdTbWV5b1FsYUNKbzVTSV9jeUEzOS1fN28xdWw0SkZtTGt6MS1kblFpbkNrZw?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84YmVNU2ZKbEpRLU91cjdVRkw4Qy1Vc2tkUVZfenJCNlBoVmRFLWxNZnZudEFJbDJwYmRJdm5QVVhRWTdTbWV5b1FsYUNKbzVTSV9jeUEzOS1fN28xdWw0SkZtTGt6MS1kblFpbkNrZw?oc=5",
+   "published_at_raw": "Tue, 27 Oct 2026 07:00:00 GMT",
+   "published_at_utc": "2026-10-27T07:00:00Z",
+   "first_seen_at_utc": "2027-01-02T09:39:14Z",
+   "fetched_at_utc": "2027-01-02T09:39:14Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "CRYPTO_INDUSTRY"
+   ],
+   "matched_keywords": [
     "crypto"
    ],
    "category_origin": "rule_based_heuristic",
@@ -59312,6 +59708,80 @@
   },
   {
    "schema_version": "1.0",
+   "item_id": "sha256:7ed26ccea104a06e0fae116181d56b13782ca6706466f1ad7ecaa459e3b748db",
+   "source": {
+    "source_id": "gn_crypto_fake_announcements",
+    "name": "Google News — Fake announcements & compromised accounts",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28Bitcoin%20OR%20crypto%20OR%20SEC%20OR%20exchange%29%20%28%22fake%20announcement%22%20OR%20hoax%20OR%20%22compromised%20account%22%20OR%20spoofed%20OR%20deepfake%20OR%20%22false%20report%22%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMiiwFBVV95cUxPXzh5UVZhOXJMcHlEMWMyUlhjb1FDUjFpQVhLVUR3dG45QzIwYjY5alNWQUhEY0RWS25yMVNwWUlaV01oYm9FUlRrTUp4Ulh2NDB6NmhaZV9NUktrVFItMkhpWXJqbUtsQk9ENXJBX1RPLVBZSER1eXlBeE9MVnpTOFFfWS10S0trX09J",
+   "title": "World launches biometric checks on Zoom to tackle AI deepfakes - Crypto News",
+   "summary": null,
+   "publisher": "Crypto News",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPXzh5UVZhOXJMcHlEMWMyUlhjb1FDUjFpQVhLVUR3dG45QzIwYjY5alNWQUhEY0RWS25yMVNwWUlaV01oYm9FUlRrTUp4Ulh2NDB6NmhaZV9NUktrVFItMkhpWXJqbUtsQk9ENXJBX1RPLVBZSER1eXlBeE9MVnpTOFFfWS10S0trX09J?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPXzh5UVZhOXJMcHlEMWMyUlhjb1FDUjFpQVhLVUR3dG45QzIwYjY5alNWQUhEY0RWS25yMVNwWUlaV01oYm9FUlRrTUp4Ulh2NDB6NmhaZV9NUktrVFItMkhpWXJqbUtsQk9ENXJBX1RPLVBZSER1eXlBeE9MVnpTOFFfWS10S0trX09J?oc=5",
+   "published_at_raw": "Sun, 18 Oct 2026 07:00:00 GMT",
+   "published_at_utc": "2026-10-18T07:00:00Z",
+   "first_seen_at_utc": "2027-01-02T09:39:14Z",
+   "fetched_at_utc": "2027-01-02T09:39:14Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "CRYPTO_INDUSTRY"
+   ],
+   "matched_keywords": [
+    "crypto"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:689df2d0396e4f31f1e38f8091bffcd6953eaeb667bc3e9bca4bcbc0bef9c1c6",
+   "source": {
+    "source_id": "gn_crypto_fake_announcements",
+    "name": "Google News — Fake announcements & compromised accounts",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28Bitcoin%20OR%20crypto%20OR%20SEC%20OR%20exchange%29%20%28%22fake%20announcement%22%20OR%20hoax%20OR%20%22compromised%20account%22%20OR%20spoofed%20OR%20deepfake%20OR%20%22false%20report%22%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMiqgFBVV95cUxOSHQtMzZNMmJ1SDFCcEZmckJuTjVrWjE5WElZSUpPQjk4MXZVOEItTE4tM2xEb25qSUdPN3Y2R2gtQWpBVlptYmRlWFY5ZkFxVGVHTHpST0cxbWFxbnhDRGc1T1lyalhKak85M3ZDek92NHJOLWU4dE9XOGY5VzBxN1UxVTNEVFpiVk9IOTNnaWp2dUxQVFpYQUFuaVhCMWc5N1BuTDd6Znk3UQ",
+   "title": "World Pitches Banks a Bundle of Human-Verification Tools to Counter Deepfakes - unchainedcrypto.com",
+   "summary": null,
+   "publisher": "unchainedcrypto.com",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSHQtMzZNMmJ1SDFCcEZmckJuTjVrWjE5WElZSUpPQjk4MXZVOEItTE4tM2xEb25qSUdPN3Y2R2gtQWpBVlptYmRlWFY5ZkFxVGVHTHpST0cxbWFxbnhDRGc1T1lyalhKak85M3ZDek92NHJOLWU4dE9XOGY5VzBxN1UxVTNEVFpiVk9IOTNnaWp2dUxQVFpYQUFuaVhCMWc5N1BuTDd6Znk3UQ?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSHQtMzZNMmJ1SDFCcEZmckJuTjVrWjE5WElZSUpPQjk4MXZVOEItTE4tM2xEb25qSUdPN3Y2R2gtQWpBVlptYmRlWFY5ZkFxVGVHTHpST0cxbWFxbnhDRGc1T1lyalhKak85M3ZDek92NHJOLWU4dE9XOGY5VzBxN1UxVTNEVFpiVk9IOTNnaWp2dUxQVFpYQUFuaVhCMWc5N1BuTDd6Znk3UQ?oc=5",
+   "published_at_raw": "Sun, 18 Oct 2026 07:00:00 GMT",
+   "published_at_utc": "2026-10-18T07:00:00Z",
+   "first_seen_at_utc": "2027-01-02T09:39:14Z",
+   "fetched_at_utc": "2027-01-02T09:39:14Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "GENERAL_UNCLASSIFIED"
+   ],
+   "matched_keywords": [],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:dc88995d55225bf780199ec0d89caf4193d7f6059dfe1b1d65d8915d414e32a5",
    "source": {
     "source_id": "gn_geopolitical_financial",
@@ -59336,6 +59806,45 @@
     "GENERAL_UNCLASSIFIED"
    ],
    "matched_keywords": [],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:16a9713b6a3998178538c16f168ccbbc0dfd4b4d10bbcd44e2f0962ea0a0fa7b",
+   "source": {
+    "source_id": "gn_crypto_fake_announcements",
+    "name": "Google News — Fake announcements & compromised accounts",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=%28Bitcoin%20OR%20crypto%20OR%20SEC%20OR%20exchange%29%20%28%22fake%20announcement%22%20OR%20hoax%20OR%20%22compromised%20account%22%20OR%20spoofed%20OR%20deepfake%20OR%20%22false%20report%22%29&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMikwFBVV95cUxOS2RqV2J4c2U2X29oOE9ma0pqSWZPTkk4X25iaTBZWTFPZ1VBZGRuUGlFTjdqb2FCMk1hZjdBOWNzSEZvbjZZeUV1RTJpUkhZWkhVTjJkMXNKUzRUSTlxOW9JdTNwZDZmalR1MGtVQkttSE83QXhwYlRVbDBCZHBwV3RsdXFpc3NYMi1LWTc4OEphb2s",
+   "title": "Bitget Hack Drains $387.5 Million Through Spoofed Transfers - Safestate",
+   "summary": null,
+   "publisher": "Safestate",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS2RqV2J4c2U2X29oOE9ma0pqSWZPTkk4X25iaTBZWTFPZ1VBZGRuUGlFTjdqb2FCMk1hZjdBOWNzSEZvbjZZeUV1RTJpUkhZWkhVTjJkMXNKUzRUSTlxOW9JdTNwZDZmalR1MGtVQkttSE83QXhwYlRVbDBCZHBwV3RsdXFpc3NYMi1LWTc4OEphb2s?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS2RqV2J4c2U2X29oOE9ma0pqSWZPTkk4X25iaTBZWTFPZ1VBZGRuUGlFTjdqb2FCMk1hZjdBOWNzSEZvbjZZeUV1RTJpUkhZWkhVTjJkMXNKUzRUSTlxOW9JdTNwZDZmalR1MGtVQkttSE83QXhwYlRVbDBCZHBwV3RsdXFpc3NYMi1LWTc4OEphb2s?oc=5",
+   "published_at_raw": "Mon, 05 Oct 2026 07:00:00 GMT",
+   "published_at_utc": "2026-10-05T07:00:00Z",
+   "first_seen_at_utc": "2027-01-02T09:39:14Z",
+   "fetched_at_utc": "2027-01-02T09:39:14Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "CUSTODY_CYBERSECURITY"
+   ],
+   "matched_keywords": [
+    "hack",
+    "spoofed"
+   ],
    "category_origin": "rule_based_heuristic",
    "related_cluster_id": null,
    "is_backfill": false,
