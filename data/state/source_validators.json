@@ -2,12 +2,12 @@
  "schema_version": "1.0",
  "validators": {
   "aws_health_status": {
-   "etag": "\"1cba55d566468b81669be974daf6610f\"",
-   "last_modified": "Fri, 01 Jan 2027 22:06:16 GMT"
+   "etag": "\"30e61838f43e2171764eea408dbed826\"",
+   "last_modified": "Sat, 02 Jan 2027 02:38:36 GMT"
   },
   "bitcoin_core_releases": {
-   "etag": "\"6b0062d2-98a2c\"",
-   "last_modified": "Fri, 20 Nov 2026 15:10:10 GMT"
+   "etag": "\"6b3825e8-994c1\"",
+   "last_modified": "Fri, 01 Jan 2027 22:17:12 GMT"
   },
   "bitcoin_github_releases": {
    "etag": "W/\"0b09e30a4da8a51cc5ddab9f3b9d14f8\""
@@ -24,14 +24,14 @@
    "last_modified": "Fri, 01 Jan 2027 20:08:21 GMT"
   },
   "cloudflare_status": {
-   "last_modified": "Fri, 01 Jan 2027 20:36:00 GMT"
+   "last_modified": "Sat, 02 Jan 2027 00:01:28 GMT"
   },
   "coinbase_status": {
    "etag": "W/\"200e8e952ce500faedbbfe437cd78c2f\""
   },
   "coindesk_all": {
-   "etag": "W/\"Iz3u4iqK4RjIK8grouM91lwAaLK\"",
-   "last_modified": "Fri, 01 Jan 2027 16:13:16 GMT"
+   "etag": "W/\"eWcR6Mk3UeDgYsT2xlPN3OAn5Tx\"",
+   "last_modified": "Sat, 02 Jan 2027 02:25:08 GMT"
   },
   "doj_press": {
    "etag": "\"1798748774\"",
@@ -46,25 +46,25 @@
    "last_modified": "Wed, 30 Dec 2026 19:00:20 GMT"
   },
   "gcp_status": {
-   "last_modified": "Fri, 01 Jan 2027 22:05:07 GMT"
+   "last_modified": "Sat, 02 Jan 2027 02:38:07 GMT"
   },
   "kraken_status": {
-   "etag": "W/\"0cc01da9442e7ea6944905d5151306d8\""
+   "etag": "W/\"d47d312318bfdce492840ebea6277820\""
   },
   "ledger_status": {
-   "etag": "W/\"02a44eeb6aff4318206cde95b14edf56\""
+   "etag": "W/\"e8c9bfdeced9c9fa18d1e06e04275b05\""
   },
   "nist_news": {
-   "etag": "W/\"1798840865\"",
-   "last_modified": "Fri, 01 Jan 2027 22:01:05 GMT"
+   "etag": "W/\"1798857068\"",
+   "last_modified": "Sat, 02 Jan 2027 02:31:08 GMT"
   },
   "sec_press_releases": {
-   "etag": "\"1798832281\"",
-   "last_modified": "Fri, 01 Jan 2027 19:38:01 GMT"
+   "etag": "\"1798854300\"",
+   "last_modified": "Sat, 02 Jan 2027 01:45:00 GMT"
   },
   "theblock_all": {
-   "etag": "W/\"49cc54e4d985f0cfc229f088278125f2\"",
-   "last_modified": "Fri, 01 Jan 2027 20:04:02 GMT"
+   "etag": "W/\"8100cb1739690e5adba7c214b1f56daa\"",
+   "last_modified": "Fri, 01 Jan 2027 23:01:02 GMT"
   }
  }
 }
