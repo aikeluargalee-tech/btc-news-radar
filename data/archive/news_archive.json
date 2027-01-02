@@ -3,6 +3,49 @@
  "items": [
   {
    "schema_version": "1.0",
+   "item_id": "sha256:2fcd9377d6a69d388ac67beaa677c12a5329a1007e3ad611c8fbb7e8b6fb7159",
+   "source": {
+    "source_id": "gn_btc_breaking",
+    "name": "Google News â€” Bitcoin developments",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMibkFVX3lxTFBLYU13SkRxNHpNWTV6T3lzdTRRZ1NvUFN0WXcxaHpROXlHZWRFRkhBa2lmcHNzYjZIekdXTDVCcDdNcWlkcG1vdFdZbW9ZcnY3V2FROHpTeVNXanNZWmZpd1F5S3Q0N1NicTltRGF3",
+   "title": "Bitdeer sells 280.3 BTC as Bitcoin reserves stay empty - Crypto News",
+   "summary": null,
+   "publisher": "Crypto News",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLYU13SkRxNHpNWTV6T3lzdTRRZ1NvUFN0WXcxaHpROXlHZWRFRkhBa2lmcHNzYjZIekdXTDVCcDdNcWlkcG1vdFdZbW9ZcnY3V2FROHpTeVNXanNZWmZpd1F5S3Q0N1NicTltRGF3?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLYU13SkRxNHpNWTV6T3lzdTRRZ1NvUFN0WXcxaHpROXlHZWRFRkhBa2lmcHNzYjZIekdXTDVCcDdNcWlkcG1vdFdZbW9ZcnY3V2FROHpTeVNXanNZWmZpd1F5S3Q0N1NicTltRGF3?oc=5",
+   "published_at_raw": "Sat, 02 Jan 2027 07:09:00 GMT",
+   "published_at_utc": "2027-01-02T07:09:00Z",
+   "first_seen_at_utc": "2027-01-02T07:35:51Z",
+   "fetched_at_utc": "2027-01-02T07:35:51Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET",
+    "EXCHANGE_COUNTERPARTY",
+    "CRYPTO_INDUSTRY"
+   ],
+   "matched_keywords": [
+    "btc",
+    "bitcoin",
+    "reserves",
+    "crypto"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
    "item_id": "sha256:da0823d95e0fe32002ba8f65ae11bb0f902d433fc5fbe1c2f0e94357e936f731",
    "source": {
     "source_id": "gn_btc_breaking",
@@ -39,6 +82,53 @@
    "parse_status": "PARSED",
    "is_commentary_like": false,
    "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:f86e67b2e54fc9224039a61a2e2dc9f05bff62c2f6ed5fd64f757f33b6d0c210",
+   "source": {
+    "source_id": "gn_btc_breaking",
+    "name": "Google News â€” Bitcoin developments",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMimAFBVV95cUxPcmhMaWtPMndfd3BtakpkbDJFeFg1and1VFJZeDJrN3Fabl9YUndKdTFwWlVFbTVQVHJaTXZVYUZacWVLejVQM0RLcEZSUTRRemtKY1BaVEdTbFdsd195SXRWbk5zZ0hDQUVxMkN6M2ZSMURob2QweEpGampQUzZmOWNRam9TS015TzB5S0t3NGlLMnpsb2Frag",
+   "title": "Bitcoin (BTC) Price Prediction: Bitcoin slips to $46,901 as Waystone quantum upgrade draft and ETF flows compete with weak momentum - blockchain.news",
+   "summary": null,
+   "publisher": "blockchain.news",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcmhMaWtPMndfd3BtakpkbDJFeFg1and1VFJZeDJrN3Fabl9YUndKdTFwWlVFbTVQVHJaTXZVYUZacWVLejVQM0RLcEZSUTRRemtKY1BaVEdTbFdsd195SXRWbk5zZ0hDQUVxMkN6M2ZSMURob2QweEpGampQUzZmOWNRam9TS015TzB5S0t3NGlLMnpsb2Frag?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcmhMaWtPMndfd3BtakpkbDJFeFg1and1VFJZeDJrN3Fabl9YUndKdTFwWlVFbTVQVHJaTXZVYUZacWVLejVQM0RLcEZSUTRRemtKY1BaVEdTbFdsd195SXRWbk5zZ0hDQUVxMkN6M2ZSMURob2QweEpGampQUzZmOWNRam9TS015TzB5S0t3NGlLMnpsb2Frag?oc=5",
+   "published_at_raw": "Sat, 02 Jan 2027 07:02:24 GMT",
+   "published_at_utc": "2027-01-02T07:02:24Z",
+   "first_seen_at_utc": "2027-01-02T07:35:51Z",
+   "fetched_at_utc": "2027-01-02T07:35:51Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET",
+    "ETF_INSTITUTIONAL",
+    "PROTOCOL_QUANTUM_SECURITY",
+    "CRYPTO_INDUSTRY"
+   ],
+   "matched_keywords": [
+    "btc",
+    "bitcoin",
+    "etf",
+    "quantum",
+    "blockchain"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": true,
+   "matched_commentary_terms": [
+    "price prediction"
+   ]
   },
   {
    "schema_version": "1.0",
@@ -107,6 +197,44 @@
    "matched_keywords": [
     "bitcoin",
     "hack"
+   ],
+   "category_origin": "rule_based_heuristic",
+   "related_cluster_id": null,
+   "is_backfill": false,
+   "first_run_baseline": false,
+   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
+   "ai_review_status": "NOT_REVIEWED",
+   "parse_status": "PARSED",
+   "is_commentary_like": false,
+   "matched_commentary_terms": []
+  },
+  {
+   "schema_version": "1.0",
+   "item_id": "sha256:8ed964902d8cfd3edd6a3789ab4ea5a1075cc5c5ac9b4ed69aa38d3e805ef6d5",
+   "source": {
+    "source_id": "gn_btc_breaking",
+    "name": "Google News â€” Bitcoin developments",
+    "tier": "T3",
+    "type": "GOOGLE_NEWS_RSS",
+    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
+   },
+   "source_item_id": "CBMiVEFVX3lxTE1XTWhVeXBsbEQyS3NtdmliUEFzdV9KZGlZaXpXb0xHdXlaY3MxaERlVHB4d2hhY0o3TER5SERfNzBrYUM1YVBJRDRfR2FRR3hXRnJLRQ",
+   "title": "Bitdeer Mines 280.3 Bitcoin This Week, Sells Entire Output - bloomingbit",
+   "summary": null,
+   "publisher": "bloomingbit",
+   "author": null,
+   "original_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1XTWhVeXBsbEQyS3NtdmliUEFzdV9KZGlZaXpXb0xHdXlaY3MxaERlVHB4d2hhY0o3TER5SERfNzBrYUM1YVBJRDRfR2FRR3hXRnJLRQ?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1XTWhVeXBsbEQyS3NtdmliUEFzdV9KZGlZaXpXb0xHdXlaY3MxaERlVHB4d2hhY0o3TER5SERfNzBrYUM1YVBJRDRfR2FRR3hXRnJLRQ?oc=5",
+   "published_at_raw": "Sat, 02 Jan 2027 06:33:30 GMT",
+   "published_at_utc": "2027-01-02T06:33:30Z",
+   "first_seen_at_utc": "2027-01-02T07:35:51Z",
+   "fetched_at_utc": "2027-01-02T07:35:51Z",
+   "feed_categories": [],
+   "category_candidates": [
+    "BTC_MARKET"
+   ],
+   "matched_keywords": [
+    "bitcoin"
    ],
    "category_origin": "rule_based_heuristic",
    "related_cluster_id": null,
@@ -8610,47 +8738,6 @@
   },
   {
    "schema_version": "1.0",
-   "item_id": "sha256:9d96c7ba1cc996013fbe9333774338617ab2194df84b5390e66139135298353b",
-   "source": {
-    "source_id": "gn_btc_breaking",
-    "name": "Google News â€” Bitcoin developments",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMi9gFBVV95cUxQRDlhT1hFdW0ydWI2U0NJUWp5ekMwQklvcUJlcVI3d2ROUGo3WkVJeWZIQmtUM1FVT2w4MGhsNXpJWjB2b0c1amM0SVQ2VlNuWVFRTGtRUTRSUXVaU3ZjWTlNVERjVGljTXVYSXVMbFJTQXpzRXNxVVRKcXBzakpId05ybl81b3dQNGJvYUlhUmI4ZHlDNlJtNEtMeHZ1aktZSlVqUTRyMlM5aWJCVWtkSVZVblIxbUNEZk9jOTY0a0ZiUUJqYnN3SFFuSVl6QUI0anE0ZnY2Vlp5VncxdWNVME5BclpaNVMybmhfV1hINDlUMnpObGc",
-   "title": "Anthony Scaramucci Sees Bitcoin Above $80,000 in 2027, Expects BTC Quantum Upgrade by June: ‘I’m Buying More’ - TradingView",
-   "summary": null,
-   "publisher": "TradingView",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRDlhT1hFdW0ydWI2U0NJUWp5ekMwQklvcUJlcVI3d2ROUGo3WkVJeWZIQmtUM1FVT2w4MGhsNXpJWjB2b0c1amM0SVQ2VlNuWVFRTGtRUTRSUXVaU3ZjWTlNVERjVGljTXVYSXVMbFJTQXpzRXNxVVRKcXBzakpId05ybl81b3dQNGJvYUlhUmI4ZHlDNlJtNEtMeHZ1aktZSlVqUTRyMlM5aWJCVWtkSVZVblIxbUNEZk9jOTY0a0ZiUUJqYnN3SFFuSVl6QUI0anE0ZnY2Vlp5VncxdWNVME5BclpaNVMybmhfV1hINDlUMnpObGc?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRDlhT1hFdW0ydWI2U0NJUWp5ekMwQklvcUJlcVI3d2ROUGo3WkVJeWZIQmtUM1FVT2w4MGhsNXpJWjB2b0c1amM0SVQ2VlNuWVFRTGtRUTRSUXVaU3ZjWTlNVERjVGljTXVYSXVMbFJTQXpzRXNxVVRKcXBzakpId05ybl81b3dQNGJvYUlhUmI4ZHlDNlJtNEtMeHZ1aktZSlVqUTRyMlM5aWJCVWtkSVZVblIxbUNEZk9jOTY0a0ZiUUJqYnN3SFFuSVl6QUI0anE0ZnY2Vlp5VncxdWNVME5BclpaNVMybmhfV1hINDlUMnpObGc?oc=5",
-   "published_at_raw": "Fri, 01 Jan 2027 09:18:21 GMT",
-   "published_at_utc": "2027-01-01T09:18:21Z",
-   "first_seen_at_utc": "2027-01-01T15:53:23Z",
-   "fetched_at_utc": "2027-01-01T15:53:23Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "BTC_MARKET",
-    "PROTOCOL_QUANTUM_SECURITY"
-   ],
-   "matched_keywords": [
-    "btc",
-    "bitcoin",
-    "quantum"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
-  },
-  {
-   "schema_version": "1.0",
    "item_id": "sha256:c7cd1fff9d1448fc9bd0b1c470f91a96e9e20460d967b0d3e8c4cd1a0a2d6f20",
    "source": {
     "source_id": "gn_macro_fed",
@@ -8678,46 +8765,6 @@
    "matched_keywords": [
     "interest rates",
     "inflation"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
-  },
-  {
-   "schema_version": "1.0",
-   "item_id": "sha256:a359d99dad2a9bbda1997742a19945c8e3b4c8b808a1ce233c075c5c0e1ff2f0",
-   "source": {
-    "source_id": "gn_btc_breaking",
-    "name": "Google News â€” Bitcoin developments",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMiS0FVX3lxTFBzMGhhUGtwNzZYcTUwWTNrOFRzQTNDdW9xUld4S0VVZVJHNEdpRzdVejltdUFrRDdvaU04dDJJbXFiUmZBaWF0NEpYWQ",
-   "title": "Can Sui price reclaim $1 in 2027 as Bitcoin-backed lending expands? - Crypto News",
-   "summary": null,
-   "publisher": "Crypto News",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzMGhhUGtwNzZYcTUwWTNrOFRzQTNDdW9xUld4S0VVZVJHNEdpRzdVejltdUFrRDdvaU04dDJJbXFiUmZBaWF0NEpYWQ?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzMGhhUGtwNzZYcTUwWTNrOFRzQTNDdW9xUld4S0VVZVJHNEdpRzdVejltdUFrRDdvaU04dDJJbXFiUmZBaWF0NEpYWQ?oc=5",
-   "published_at_raw": "Fri, 01 Jan 2027 09:09:44 GMT",
-   "published_at_utc": "2027-01-01T09:09:44Z",
-   "first_seen_at_utc": "2027-01-01T15:53:23Z",
-   "fetched_at_utc": "2027-01-01T15:53:23Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "BTC_MARKET",
-    "CRYPTO_INDUSTRY"
-   ],
-   "matched_keywords": [
-    "bitcoin",
-    "crypto"
    ],
    "category_origin": "rule_based_heuristic",
    "related_cluster_id": null,
@@ -8770,44 +8817,6 @@
    "matched_commentary_terms": [
     "fears"
    ]
-  },
-  {
-   "schema_version": "1.0",
-   "item_id": "sha256:37102b4a8ceb01ebe45ba1a83ddd7bf44889e89cf30777796e55e21628dcec28",
-   "source": {
-    "source_id": "gn_btc_breaking",
-    "name": "Google News â€” Bitcoin developments",
-    "tier": "T3",
-    "type": "GOOGLE_NEWS_RSS",
-    "feed_url": "https://news.google.com/rss/search?q=Bitcoin%20OR%20BTC&hl=en-US&gl=US&ceid=US:en"
-   },
-   "source_item_id": "CBMitAFBVV95cUxQT3hVSUY5LTdEY3RJX3lMbUFib1V0TWYyTXp2U0l4OW9MZWNDdEZ0Qkg2VFYtMWN1bkpWZHBReUdIaFktTXJmRDNGT20tOEdydGR0VDZUa2YtZDBvaERpZnRWOWtNUi1QUU1LX3NzUzd3dGdESXl3U0VpSGx5X2pFb19QeURvdTZIZHRQUmltX2x4V0RZQ3J2NTlrV3JnM0MxTGJyX2NLZTB2ZUZ1b3BsMUpUeW0",
-   "title": "Bitcoin pinned below $50k as 2027 heralds more rate pain - Investing.com",
-   "summary": null,
-   "publisher": "Investing.com",
-   "author": null,
-   "original_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT3hVSUY5LTdEY3RJX3lMbUFib1V0TWYyTXp2U0l4OW9MZWNDdEZ0Qkg2VFYtMWN1bkpWZHBReUdIaFktTXJmRDNGT20tOEdydGR0VDZUa2YtZDBvaERpZnRWOWtNUi1QUU1LX3NzUzd3dGdESXl3U0VpSGx5X2pFb19QeURvdTZIZHRQUmltX2x4V0RZQ3J2NTlrV3JnM0MxTGJyX2NLZTB2ZUZ1b3BsMUpUeW0?oc=5",
-   "canonical_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT3hVSUY5LTdEY3RJX3lMbUFib1V0TWYyTXp2U0l4OW9MZWNDdEZ0Qkg2VFYtMWN1bkpWZHBReUdIaFktTXJmRDNGT20tOEdydGR0VDZUa2YtZDBvaERpZnRWOWtNUi1QUU1LX3NzUzd3dGdESXl3U0VpSGx5X2pFb19QeURvdTZIZHRQUmltX2x4V0RZQ3J2NTlrV3JnM0MxTGJyX2NLZTB2ZUZ1b3BsMUpUeW0?oc=5",
-   "published_at_raw": "Fri, 01 Jan 2027 08:59:30 GMT",
-   "published_at_utc": "2027-01-01T08:59:30Z",
-   "first_seen_at_utc": "2027-01-01T15:53:23Z",
-   "fetched_at_utc": "2027-01-01T15:53:23Z",
-   "feed_categories": [],
-   "category_candidates": [
-    "BTC_MARKET"
-   ],
-   "matched_keywords": [
-    "bitcoin"
-   ],
-   "category_origin": "rule_based_heuristic",
-   "related_cluster_id": null,
-   "is_backfill": false,
-   "first_run_baseline": false,
-   "verification_status": "NOT_VERIFIED_BY_COLLECTOR",
-   "ai_review_status": "NOT_REVIEWED",
-   "parse_status": "PARSED",
-   "is_commentary_like": false,
-   "matched_commentary_terms": []
   },
   {
    "schema_version": "1.0",
